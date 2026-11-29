@@ -1,7 +1,8 @@
 # Heterodyne FM catalog
 
-Radio station lists for the [Heterodyne FM](https://github.com/krasotinpa/heterodyne-fm) Android app.
-The app takes only releases of this repository, never the `main` branch.
+FM station names and frequencies, organized by locality and area. This repository maintains the data, their sources and the tools to refresh, validate and publish them.
+
+Heterodyne FM owns the data-format requirements and the application logic for selecting and downloading regions. The current release format follows [Heterodyne FM ADR 0009](https://github.com/krasotinpa/heterodyne-fm/blob/main/docs/adr/0009-catalog-repository.md).
 
 ## Terms
 
@@ -10,8 +11,8 @@ The app takes only releases of this repository, never the `main` branch.
 | Catalog | The list of radio stations of one Region. |
 | Region | A geographic area with its own Catalog, for example Moscow. |
 | Station | A radio station with a name and an FM frequency. |
-| Revision | A date. A Region file and a Catalog set each have one. The app accepts a set only if its Revision is newer than the current one. |
-| Catalog set | A group of Region files with its own index. The app installs one set at a time. |
+| Revision | The version date of a Region file or Catalog set. |
+| Catalog set | A group of Region files with its own index. |
 
 ## Layout
 
@@ -27,11 +28,9 @@ tests/                     unit tests and fixtures; the app copies the fixtures
 
 ## Release assets
 
-The default online set contains Moscow and Yaroslavl. Its release assets are `index.json`, one `<id>.json` per city and `catalog-<revision>.zip`. The app downloads the [latest index](https://github.com/krasotinpa/heterodyne-fm-catalog/releases/latest/download/index.json).
+The default set contains Moscow and Yaroslavl. Its release assets are `index.json`, one `<id>.json` per city and `catalog-<revision>.zip`. See the [latest release index](https://github.com/krasotinpa/heterodyne-fm-catalog/releases/latest/download/index.json).
 
-In Heterodyne FM, open **Стоянка → Настройки → Обновить Справочник** to download the online set. The app reads the release index, fetches the city JSON files it lists and installs the set if its revision is newer.
-
-The release also builds offline ZIPs by area. The release guide `areas.md` lists the area and the first and last city in each archive. Areas with over 100 cities have numbered ZIPs in city-name order. Each ZIP has its own `index.json` and a schema-1 file per city. Using these archives in the app requires the ZIP import control tracked in [Heterodyne FM issue #277](https://github.com/krasotinpa/heterodyne-fm/issues/277).
+The release also groups city catalogs in ZIPs by area. The release guide `areas.md` lists the area and the first and last city in each archive. Areas with over 100 cities have numbered ZIPs in city-name order. Each ZIP has its own `index.json` and a schema-1 file per city.
 
 ## Update from Victor City
 
