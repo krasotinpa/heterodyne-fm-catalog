@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "sheregesh-44",
+    "name": "Шерегеш"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A8%D0%B5%D1%80%D0%B5%D0%B3%D0%B5%D1%88&obl=44"
+  },
+  "stations": [
+    {
+      "id": "sheregesh-44-avtoradio-16540",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 98900
+    },
+    {
+      "id": "sheregesh-44-nrj-16539",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 101700
+    },
+    {
+      "id": "sheregesh-44-apeks-radio-7146",
+      "name": "Апекс-Радио",
+      "band": "FM",
+      "frequencyKhz": 104800
+    },
+    {
+      "id": "sheregesh-44-serebryanyy-dozhd-10172",
+      "name": "Серебряный дождь",
+      "band": "FM",
+      "frequencyKhz": 105300
+    },
+    {
+      "id": "sheregesh-44-kuzbass-fm-7145",
+      "name": "Кузбасс FM",
+      "band": "FM",
+      "frequencyKhz": 105700
+    }
+  ]
+}

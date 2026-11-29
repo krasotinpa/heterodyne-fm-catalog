@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "morskoe-84",
+    "name": "Морское"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9C%D0%BE%D1%80%D1%81%D0%BA%D0%BE%D0%B5&obl=84"
+  },
+  "stations": [
+    {
+      "id": "morskoe-84-radio-krym-14402",
+      "name": "Радио Крым",
+      "band": "FM",
+      "frequencyKhz": 89600
+    },
+    {
+      "id": "morskoe-84-radio-more-14401",
+      "name": "Радио Море",
+      "band": "FM",
+      "frequencyKhz": 90200
+    },
+    {
+      "id": "morskoe-84-mayak-14400",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 105200
+    }
+  ]
+}

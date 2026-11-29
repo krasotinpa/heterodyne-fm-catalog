@@ -1,0 +1,146 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kursk-48",
+    "name": "Курск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D1%83%D1%80%D1%81%D0%BA&obl=48"
+  },
+  "stations": [
+    {
+      "id": "kursk-48-marusya-fm-11505",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 91700
+    },
+    {
+      "id": "kursk-48-novoe-radio-16388",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 92100
+    },
+    {
+      "id": "kursk-48-radio-iskatel-2051",
+      "name": "Радио Искатель",
+      "band": "FM",
+      "frequencyKhz": 92700
+    },
+    {
+      "id": "kursk-48-mayak-2052",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 95300
+    },
+    {
+      "id": "kursk-48-nashe-radio-2053",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 96000
+    },
+    {
+      "id": "kursk-48-detskoe-radio-2054",
+      "name": "Детское радио",
+      "band": "FM",
+      "frequencyKhz": 96500
+    },
+    {
+      "id": "kursk-48-radio-shanson-2057",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 98000
+    },
+    {
+      "id": "kursk-48-love-radio-2058",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 99300
+    },
+    {
+      "id": "kursk-48-radio-dacha-2060",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 100700
+    },
+    {
+      "id": "kursk-48-russkoe-radio-2061",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 101200
+    },
+    {
+      "id": "kursk-48-radio-7-2063",
+      "name": "Радио 7",
+      "band": "FM",
+      "frequencyKhz": 102100
+    },
+    {
+      "id": "kursk-48-vesti-fm-2064",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 102900
+    },
+    {
+      "id": "kursk-48-radio-kurs-2065",
+      "name": "Радио Курс",
+      "band": "FM",
+      "frequencyKhz": 103700
+    },
+    {
+      "id": "kursk-48-evropa-2066",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 104100
+    },
+    {
+      "id": "kursk-48-nrj-2067",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 104600
+    },
+    {
+      "id": "kursk-48-militseyskaya-volna-6721",
+      "name": "Милицейская волна",
+      "band": "FM",
+      "frequencyKhz": 105000
+    },
+    {
+      "id": "kursk-48-retro-fm-2069",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 105400
+    },
+    {
+      "id": "kursk-48-radio-gordost-2070",
+      "name": "Радио Гордость",
+      "band": "FM",
+      "frequencyKhz": 105800
+    },
+    {
+      "id": "kursk-48-dorozhnoe-radio-2071",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 106200
+    },
+    {
+      "id": "kursk-48-avtoradio-2072",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 106700
+    },
+    {
+      "id": "kursk-48-radio-rossii-2073",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 107100
+    },
+    {
+      "id": "kursk-48-yumor-fm-2074",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 107600
+    }
+  ]
+}

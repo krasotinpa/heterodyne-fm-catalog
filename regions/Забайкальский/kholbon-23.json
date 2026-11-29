@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kholbon-23",
+    "name": "Холбон"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A5%D0%BE%D0%BB%D0%B1%D0%BE%D0%BD&obl=23"
+  },
+  "stations": [
+    {
+      "id": "kholbon-23-radio-sibir-7852",
+      "name": "Радио Сибирь",
+      "band": "FM",
+      "frequencyKhz": 102000
+    },
+    {
+      "id": "kholbon-23-radio-rossii-8002",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 105100
+    }
+  ]
+}

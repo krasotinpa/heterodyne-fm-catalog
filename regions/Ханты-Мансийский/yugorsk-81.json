@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "yugorsk-81",
+    "name": "Югорск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%AE%D0%B3%D0%BE%D1%80%D1%81%D0%BA&obl=81"
+  },
+  "stations": [
+    {
+      "id": "yugorsk-81-radio-rekord-10256",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 90100
+    },
+    {
+      "id": "yugorsk-81-radio-rossii-14803",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 101100
+    },
+    {
+      "id": "yugorsk-81-russkoe-radio-9035",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 101600
+    },
+    {
+      "id": "yugorsk-81-avtoradio-9036",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 102100
+    },
+    {
+      "id": "yugorsk-81-radio-yugra-9037",
+      "name": "Радио Югра",
+      "band": "FM",
+      "frequencyKhz": 102500
+    },
+    {
+      "id": "yugorsk-81-retro-fm-9038",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 102900
+    },
+    {
+      "id": "yugorsk-81-dorozhnoe-radio-9040",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 104000
+    },
+    {
+      "id": "yugorsk-81-radio-dacha-9041",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 104400
+    },
+    {
+      "id": "yugorsk-81-evropa-11637",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 105800
+    },
+    {
+      "id": "yugorsk-81-nord-fm-9043",
+      "name": "Норд FM",
+      "band": "FM",
+      "frequencyKhz": 106800
+    }
+  ]
+}

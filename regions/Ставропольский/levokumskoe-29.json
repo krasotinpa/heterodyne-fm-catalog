@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "levokumskoe-29",
+    "name": "Левокумское"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9B%D0%B5%D0%B2%D0%BE%D0%BA%D1%83%D0%BC%D1%81%D0%BA%D0%BE%D0%B5&obl=29"
+  },
+  "stations": [
+    {
+      "id": "levokumskoe-29-kurazh-fm-4855",
+      "name": "Кураж FM",
+      "band": "FM",
+      "frequencyKhz": 103400
+    }
+  ]
+}

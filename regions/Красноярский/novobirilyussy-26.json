@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "novobirilyussy-26",
+    "name": "Новобирилюссы"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9D%D0%BE%D0%B2%D0%BE%D0%B1%D0%B8%D1%80%D0%B8%D0%BB%D1%8E%D1%81%D1%81%D1%8B&obl=26"
+  },
+  "stations": [
+    {
+      "id": "novobirilyussy-26-radio-rossii-14930",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102300
+    }
+  ]
+}

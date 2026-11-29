@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "olenek-14",
+    "name": "Оленек"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9E%D0%BB%D0%B5%D0%BD%D0%B5%D0%BA&obl=14"
+  },
+  "stations": [
+    {
+      "id": "olenek-14-radio-sakha-10717",
+      "name": "Радио Саха",
+      "band": "FM",
+      "frequencyKhz": 102000
+    },
+    {
+      "id": "olenek-14-oloon-dolgunnara-10740",
+      "name": "Олоон долгуннара",
+      "band": "FM",
+      "frequencyKhz": 102500
+    }
+  ]
+}

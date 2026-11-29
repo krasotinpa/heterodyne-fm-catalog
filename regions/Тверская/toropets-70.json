@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "toropets-70",
+    "name": "Торопец"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A2%D0%BE%D1%80%D0%BE%D0%BF%D0%B5%D1%86&obl=70"
+  },
+  "stations": [
+    {
+      "id": "toropets-70-radio-rossii-14345",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 104000
+    },
+    {
+      "id": "toropets-70-radio-vanya-12878",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 105400
+    },
+    {
+      "id": "toropets-70-radio-dacha-927",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 105900
+    }
+  ]
+}

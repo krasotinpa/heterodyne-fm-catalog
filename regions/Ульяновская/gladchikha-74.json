@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "gladchikha-74",
+    "name": "Гладчиха"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%93%D0%BB%D0%B0%D0%B4%D1%87%D0%B8%D1%85%D0%B0&obl=74"
+  },
+  "stations": [
+    {
+      "id": "gladchikha-74-radio-rossii-15890",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 93000
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "mayak-22",
+    "name": "Маяк"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9C%D0%B0%D1%8F%D0%BA&obl=22"
+  },
+  "stations": [
+    {
+      "id": "mayak-22-radio-rossii-13525",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 101400
+    }
+  ]
+}

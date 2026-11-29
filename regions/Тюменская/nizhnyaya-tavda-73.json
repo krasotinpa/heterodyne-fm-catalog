@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "nizhnyaya-tavda-73",
+    "name": "Нижняя Тавда"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9D%D0%B8%D0%B6%D0%BD%D1%8F%D1%8F+%D0%A2%D0%B0%D0%B2%D0%B4%D0%B0&obl=73"
+  },
+  "stations": [
+    {
+      "id": "nizhnyaya-tavda-73-radio-vera-10324",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 101200
+    },
+    {
+      "id": "nizhnyaya-tavda-73-radio-kunel-8056",
+      "name": "Радио Кунел",
+      "band": "FM",
+      "frequencyKhz": 101600
+    },
+    {
+      "id": "nizhnyaya-tavda-73-semyorka-6250",
+      "name": "Семёрка",
+      "band": "FM",
+      "frequencyKhz": 102300
+    },
+    {
+      "id": "nizhnyaya-tavda-73-love-radio-16310",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 104000
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "yadrin-21",
+    "name": "Ядрин"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%AF%D0%B4%D1%80%D0%B8%D0%BD&obl=21"
+  },
+  "stations": [
+    {
+      "id": "yadrin-21-natsionalnoe-radio-chuvashii-chavash-en-15643",
+      "name": "Национальное радио Чувашии - Чăваш Ен",
+      "band": "FM",
+      "frequencyKhz": 100500
+    },
+    {
+      "id": "yadrin-21-radio-rossii-15375",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 101000
+    }
+  ]
+}

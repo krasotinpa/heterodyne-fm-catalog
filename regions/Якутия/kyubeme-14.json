@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kyubeme-14",
+    "name": "Кюбеме"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D1%8E%D0%B1%D0%B5%D0%BC%D0%B5&obl=14"
+  },
+  "stations": [
+    {
+      "id": "kyubeme-14-impuls-fm-16212",
+      "name": "Импульс FM",
+      "band": "FM",
+      "frequencyKhz": 100000
+    }
+  ]
+}

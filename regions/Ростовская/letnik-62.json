@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "letnik-62",
+    "name": "Летник"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9B%D0%B5%D1%82%D0%BD%D0%B8%D0%BA&obl=62"
+  },
+  "stations": [
+    {
+      "id": "letnik-62-fm-na-donu-14636",
+      "name": "ФМ-на Дону",
+      "band": "FM",
+      "frequencyKhz": 103200
+    }
+  ]
+}

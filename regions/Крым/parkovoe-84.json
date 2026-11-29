@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "parkovoe-84",
+    "name": "Парковое"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9F%D0%B0%D1%80%D0%BA%D0%BE%D0%B2%D0%BE%D0%B5&obl=84"
+  },
+  "stations": [
+    {
+      "id": "parkovoe-84-radio-krym-16911",
+      "name": "Радио Крым",
+      "band": "FM",
+      "frequencyKhz": 98900
+    },
+    {
+      "id": "parkovoe-84-mayak-14446",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 102900
+    }
+  ]
+}

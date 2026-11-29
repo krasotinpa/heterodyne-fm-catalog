@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "palatka-51",
+    "name": "Палатка"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9F%D0%B0%D0%BB%D0%B0%D1%82%D0%BA%D0%B0&obl=51"
+  },
+  "stations": [
+    {
+      "id": "palatka-51-impuls-fm-16618",
+      "name": "Импульс FM",
+      "band": "FM",
+      "frequencyKhz": 101400
+    },
+    {
+      "id": "palatka-51-radio-kolyma-10058",
+      "name": "Радио Колыма",
+      "band": "FM",
+      "frequencyKhz": 102100
+    },
+    {
+      "id": "palatka-51-radio-rossii-14954",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103800
+    }
+  ]
+}

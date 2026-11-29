@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "ust-ilimsk-41",
+    "name": "Усть-Илимск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A3%D1%81%D1%82%D1%8C-%D0%98%D0%BB%D0%B8%D0%BC%D1%81%D0%BA&obl=41"
+  },
+  "stations": [
+    {
+      "id": "ust-ilimsk-41-dorozhnoe-radio-11905",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 88900
+    },
+    {
+      "id": "ust-ilimsk-41-radio-rossii-13303",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 91300
+    },
+    {
+      "id": "ust-ilimsk-41-radio-7-7504",
+      "name": "Радио 7",
+      "band": "FM",
+      "frequencyKhz": 101300
+    },
+    {
+      "id": "ust-ilimsk-41-evropa-7505",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 101700
+    },
+    {
+      "id": "ust-ilimsk-41-avtoradio-7507",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 102200
+    },
+    {
+      "id": "ust-ilimsk-41-novoe-radio-7508",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 102700
+    },
+    {
+      "id": "ust-ilimsk-41-radio-dacha-7509",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 103200
+    },
+    {
+      "id": "ust-ilimsk-41-russkoe-radio-7510",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 103700
+    },
+    {
+      "id": "ust-ilimsk-41-yumor-fm-7511",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 104100
+    },
+    {
+      "id": "ust-ilimsk-41-marusya-fm-7512",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 104700
+    },
+    {
+      "id": "ust-ilimsk-41-retro-fm-7513",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 105100
+    },
+    {
+      "id": "ust-ilimsk-41-pi-fm-7515",
+      "name": "Пи FM",
+      "band": "FM",
+      "frequencyKhz": 107400
+    },
+    {
+      "id": "ust-ilimsk-41-khit-fm-7516",
+      "name": "Хит FM",
+      "band": "FM",
+      "frequencyKhz": 107900
+    }
+  ]
+}

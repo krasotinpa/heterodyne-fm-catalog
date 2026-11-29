@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "tikhvin-49",
+    "name": "Тихвин"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A2%D0%B8%D1%85%D0%B2%D0%B8%D0%BD&obl=49"
+  },
+  "stations": [
+    {
+      "id": "tikhvin-49-radio-rekord-15741",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 100000
+    },
+    {
+      "id": "tikhvin-49-love-radio-13999",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 100400
+    },
+    {
+      "id": "tikhvin-49-novoe-radio-770",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 100800
+    },
+    {
+      "id": "tikhvin-49-dorozhnoe-radio-771",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 102600
+    },
+    {
+      "id": "tikhvin-49-evropa-11445",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 103700
+    },
+    {
+      "id": "tikhvin-49-piter-fm-773",
+      "name": "Питер FM",
+      "band": "FM",
+      "frequencyKhz": 106400
+    },
+    {
+      "id": "tikhvin-49-russkoe-radio-774",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 106900
+    },
+    {
+      "id": "tikhvin-49-avtoradio-11811",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 107700
+    }
+  ]
+}

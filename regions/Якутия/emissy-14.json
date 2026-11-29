@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "emissy-14",
+    "name": "Эмиссы"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%AD%D0%BC%D0%B8%D1%81%D1%81%D1%8B&obl=14"
+  },
+  "stations": [
+    {
+      "id": "emissy-14-radio-sakha-10856",
+      "name": "Радио Саха",
+      "band": "FM",
+      "frequencyKhz": 103200
+    }
+  ]
+}

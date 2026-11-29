@@ -1,0 +1,152 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "cheboksary-21",
+    "name": "Чебоксары"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A7%D0%B5%D0%B1%D0%BE%D0%BA%D1%81%D0%B0%D1%80%D1%8B&obl=21"
+  },
+  "stations": [
+    {
+      "id": "cheboksary-21-radio-rossii-16247",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 88100
+    },
+    {
+      "id": "cheboksary-21-radio-vera-17046",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 90300
+    },
+    {
+      "id": "cheboksary-21-novoe-radio-14685",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 95400
+    },
+    {
+      "id": "cheboksary-21-natsionalnoe-radio-chuvashii-chavash-en-14145",
+      "name": "Национальное радио Чувашии - Чăваш Ен",
+      "band": "FM",
+      "frequencyKhz": 95900
+    },
+    {
+      "id": "cheboksary-21-radio-mir-12884",
+      "name": "Радио Мир",
+      "band": "FM",
+      "frequencyKhz": 96500
+    },
+    {
+      "id": "cheboksary-21-nrj-14686",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 96900
+    },
+    {
+      "id": "cheboksary-21-love-radio-15726",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 97300
+    },
+    {
+      "id": "cheboksary-21-yumor-fm-15727",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 97700
+    },
+    {
+      "id": "cheboksary-21-relaks-fm-17047",
+      "name": "Релакс FM",
+      "band": "FM",
+      "frequencyKhz": 98100
+    },
+    {
+      "id": "cheboksary-21-vesti-fm-13914",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 98500
+    },
+    {
+      "id": "cheboksary-21-mayak-13295",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 99500
+    },
+    {
+      "id": "cheboksary-21-tavan-radio-2828",
+      "name": "Тăван радио",
+      "band": "FM",
+      "frequencyKhz": 100300
+    },
+    {
+      "id": "cheboksary-21-dorozhnoe-radio-11621",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 100700
+    },
+    {
+      "id": "cheboksary-21-radio-rekord-2829",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 101500
+    },
+    {
+      "id": "cheboksary-21-radio-rodnykh-dorog-2830",
+      "name": "Радио Родных дорог",
+      "band": "FM",
+      "frequencyKhz": 102000
+    },
+    {
+      "id": "cheboksary-21-evropa-2831",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 102500
+    },
+    {
+      "id": "cheboksary-21-detskoe-radio-2832",
+      "name": "Детское радио",
+      "band": "FM",
+      "frequencyKhz": 103000
+    },
+    {
+      "id": "cheboksary-21-retro-fm-2833",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 103500
+    },
+    {
+      "id": "cheboksary-21-avtoradio-2834",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 104200
+    },
+    {
+      "id": "cheboksary-21-radio-dacha-13918",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 105700
+    },
+    {
+      "id": "cheboksary-21-radio-gordost-13653",
+      "name": "Радио Гордость",
+      "band": "FM",
+      "frequencyKhz": 106200
+    },
+    {
+      "id": "cheboksary-21-russkoe-radio-2836",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 107000
+    },
+    {
+      "id": "cheboksary-21-radio-zvezda-11841",
+      "name": "Радио Звезда",
+      "band": "FM",
+      "frequencyKhz": 107900
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "troitsko-pechorsk-11",
+    "name": "Троицко-Печорск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A2%D1%80%D0%BE%D0%B8%D1%86%D0%BA%D0%BE-%D0%9F%D0%B5%D1%87%D0%BE%D1%80%D1%81%D0%BA&obl=11"
+  },
+  "stations": [
+    {
+      "id": "troitsko-pechorsk-11-radio-rossii-14763",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 100000
+    },
+    {
+      "id": "troitsko-pechorsk-11-radio-vanya-16085",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 102200
+    }
+  ]
+}

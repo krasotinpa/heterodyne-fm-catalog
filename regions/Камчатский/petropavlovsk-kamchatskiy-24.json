@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "petropavlovsk-kamchatskiy-24",
+    "name": "Петропавловск-Камчатский"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%BF%D0%B0%D0%B2%D0%BB%D0%BE%D0%B2%D1%81%D0%BA-%D0%9A%D0%B0%D0%BC%D1%87%D0%B0%D1%82%D1%81%D0%BA%D0%B8%D0%B9&obl=24"
+  },
+  "stations": [
+    {
+      "id": "petropavlovsk-kamchatskiy-24-radio-kp-16054",
+      "name": "Радио КП",
+      "band": "FM",
+      "frequencyKhz": 88100
+    },
+    {
+      "id": "petropavlovsk-kamchatskiy-24-yumor-fm-13036",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 88900
+    },
+    {
+      "id": "petropavlovsk-kamchatskiy-24-comedy-radio-16055",
+      "name": "Comedy Radio",
+      "band": "FM",
+      "frequencyKhz": 90300
+    },
+    {
+      "id": "petropavlovsk-kamchatskiy-24-love-radio-10144",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 100800
+    },
+    {
+      "id": "petropavlovsk-kamchatskiy-24-nrj-14365",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 101200
+    },
+    {
+      "id": "petropavlovsk-kamchatskiy-24-radio-rossii-8594",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102000
+    },
+    {
+      "id": "petropavlovsk-kamchatskiy-24-radio-dacha-8595",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 102500
+    },
+    {
+      "id": "petropavlovsk-kamchatskiy-24-nashe-radio-9511",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 103000
+    },
+    {
+      "id": "petropavlovsk-kamchatskiy-24-mayak-8596",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 103500
+    },
+    {
+      "id": "petropavlovsk-kamchatskiy-24-russkoe-radio-11155",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 103900
+    },
+    {
+      "id": "petropavlovsk-kamchatskiy-24-avtoradio-8597",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 104500
+    },
+    {
+      "id": "petropavlovsk-kamchatskiy-24-radio-kamchatka-8598",
+      "name": "Радио Камчатка",
+      "band": "FM",
+      "frequencyKhz": 105500
+    },
+    {
+      "id": "petropavlovsk-kamchatskiy-24-evropa-8599",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 106000
+    },
+    {
+      "id": "petropavlovsk-kamchatskiy-24-retro-fm-8600",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 106500
+    },
+    {
+      "id": "petropavlovsk-kamchatskiy-24-vesti-fm-8601",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 107000
+    },
+    {
+      "id": "petropavlovsk-kamchatskiy-24-dorozhnoe-radio-13035",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 107900
+    }
+  ]
+}

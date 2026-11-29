@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "elkhovka-64",
+    "name": "Елховка"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%95%D0%BB%D1%85%D0%BE%D0%B2%D0%BA%D0%B0&obl=64"
+  },
+  "stations": [
+    {
+      "id": "elkhovka-64-radio-450-16275",
+      "name": "Радио 450",
+      "band": "FM",
+      "frequencyKhz": 101900
+    },
+    {
+      "id": "elkhovka-64-radio-rossii-12596",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 104200
+    }
+  ]
+}

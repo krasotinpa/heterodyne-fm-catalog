@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "ust-belaya-82",
+    "name": "Усть-Белая"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A3%D1%81%D1%82%D1%8C-%D0%91%D0%B5%D0%BB%D0%B0%D1%8F&obl=82"
+  },
+  "stations": [
+    {
+      "id": "ust-belaya-82-radio-rossii-14829",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 100100
+    },
+    {
+      "id": "ust-belaya-82-radio-purga-12783",
+      "name": "Радио Пурга",
+      "band": "FM",
+      "frequencyKhz": 101600
+    }
+  ]
+}

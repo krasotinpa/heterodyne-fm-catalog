@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "desnogorsk-68",
+    "name": "Десногорск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%94%D0%B5%D1%81%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA&obl=68"
+  },
+  "stations": [
+    {
+      "id": "desnogorsk-68-dls-fm-2844",
+      "name": "ДЛС FM",
+      "band": "FM",
+      "frequencyKhz": 102100
+    }
+  ]
+}

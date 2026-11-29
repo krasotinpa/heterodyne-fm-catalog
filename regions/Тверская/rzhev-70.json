@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "rzhev-70",
+    "name": "Ржев"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A0%D0%B6%D0%B5%D0%B2&obl=70"
+  },
+  "stations": [
+    {
+      "id": "rzhev-70-pilot-radio-9740",
+      "name": "Пилот Радио",
+      "band": "FM",
+      "frequencyKhz": 96200
+    },
+    {
+      "id": "rzhev-70-nrj-9459",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 96600
+    },
+    {
+      "id": "rzhev-70-evropa-16150",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 97700
+    },
+    {
+      "id": "rzhev-70-avtoradio-866",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 98600
+    },
+    {
+      "id": "rzhev-70-radio-maksimum-6324",
+      "name": "Радио Максимум",
+      "band": "FM",
+      "frequencyKhz": 99100
+    },
+    {
+      "id": "rzhev-70-radio-rossii-14212",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 99500
+    },
+    {
+      "id": "rzhev-70-yumor-fm-868",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 100000
+    },
+    {
+      "id": "rzhev-70-retro-fm-869",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 100800
+    },
+    {
+      "id": "rzhev-70-radio-zvezda-909",
+      "name": "Радио Звезда",
+      "band": "FM",
+      "frequencyKhz": 101200
+    },
+    {
+      "id": "rzhev-70-radio-dacha-870",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 101900
+    },
+    {
+      "id": "rzhev-70-radio-vera-871",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 102400
+    },
+    {
+      "id": "rzhev-70-radio-7-872",
+      "name": "Радио 7",
+      "band": "FM",
+      "frequencyKhz": 102900
+    },
+    {
+      "id": "rzhev-70-radio-vanya-873",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 103300
+    },
+    {
+      "id": "rzhev-70-dorozhnoe-radio-874",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 104000
+    },
+    {
+      "id": "rzhev-70-novoe-radio-13763",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 104900
+    },
+    {
+      "id": "rzhev-70-nashe-radio-875",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 105400
+    },
+    {
+      "id": "rzhev-70-dfm-876",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 105800
+    },
+    {
+      "id": "rzhev-70-russkoe-radio-9998",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 106200
+    },
+    {
+      "id": "rzhev-70-radio-monte-karlo-878",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 107300
+    },
+    {
+      "id": "rzhev-70-radio-rekord-879",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 107700
+    }
+  ]
+}

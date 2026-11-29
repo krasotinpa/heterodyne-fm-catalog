@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "timashevsk-25",
+    "name": "Тимашевск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A2%D0%B8%D0%BC%D0%B0%D1%88%D0%B5%D0%B2%D1%81%D0%BA&obl=25"
+  },
+  "stations": [
+    {
+      "id": "timashevsk-25-nashe-radio-16196",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 92100
+    },
+    {
+      "id": "timashevsk-25-radio-rossii-16090",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 93400
+    },
+    {
+      "id": "timashevsk-25-dorozhnoe-radio-16182",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 93900
+    },
+    {
+      "id": "timashevsk-25-comedy-radio-15857",
+      "name": "Comedy Radio",
+      "band": "FM",
+      "frequencyKhz": 97600
+    },
+    {
+      "id": "timashevsk-25-radio-shanson-15817",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 98000
+    },
+    {
+      "id": "timashevsk-25-yumor-fm-11397",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 100400
+    },
+    {
+      "id": "timashevsk-25-russkoe-radio-4184",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 101000
+    },
+    {
+      "id": "timashevsk-25-radio-monte-karlo-11303",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 102500
+    },
+    {
+      "id": "timashevsk-25-retro-fm-10289",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 103000
+    },
+    {
+      "id": "timashevsk-25-dorozhnoe-radio-4392",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 103500
+    },
+    {
+      "id": "timashevsk-25-novoe-radio-11415",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 104000
+    },
+    {
+      "id": "timashevsk-25-avtoradio-4390",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 105000
+    },
+    {
+      "id": "timashevsk-25-evropa-4393",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 105700
+    },
+    {
+      "id": "timashevsk-25-nrj-11922",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 106100
+    },
+    {
+      "id": "timashevsk-25-khit-fm-11592",
+      "name": "Хит FM",
+      "band": "FM",
+      "frequencyKhz": 106600
+    }
+  ]
+}

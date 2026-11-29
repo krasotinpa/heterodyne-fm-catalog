@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "ishim-73",
+    "name": "Ишим"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%98%D1%88%D0%B8%D0%BC&obl=73"
+  },
+  "stations": [
+    {
+      "id": "ishim-73-marusya-fm-16915",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 96400
+    },
+    {
+      "id": "ishim-73-novoe-radio-16916",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 98400
+    },
+    {
+      "id": "ishim-73-radio-siti-7616",
+      "name": "Радио Сити",
+      "band": "FM",
+      "frequencyKhz": 99200
+    },
+    {
+      "id": "ishim-73-comedy-radio-10601",
+      "name": "Comedy Radio",
+      "band": "FM",
+      "frequencyKhz": 99600
+    },
+    {
+      "id": "ishim-73-dfm-6197",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 100000
+    },
+    {
+      "id": "ishim-73-evropa-6198",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 100500
+    },
+    {
+      "id": "ishim-73-radio-shanson-6199",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 101000
+    },
+    {
+      "id": "ishim-73-love-radio-6200",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 101700
+    },
+    {
+      "id": "ishim-73-russkoe-radio-6201",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 102500
+    },
+    {
+      "id": "ishim-73-radio-rekord-6202",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 102900
+    },
+    {
+      "id": "ishim-73-avtoradio-6203",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 103400
+    },
+    {
+      "id": "ishim-73-semyorka-6204",
+      "name": "Семёрка",
+      "band": "FM",
+      "frequencyKhz": 104000
+    },
+    {
+      "id": "ishim-73-retro-fm-6206",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 105600
+    },
+    {
+      "id": "ishim-73-radio-dacha-6207",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 106100
+    },
+    {
+      "id": "ishim-73-nashe-radio-10633",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 107000
+    },
+    {
+      "id": "ishim-73-radio-rossii-6210",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 107800
+    }
+  ]
+}

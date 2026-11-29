@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "petropavlovskoe-22",
+    "name": "Петропавловское"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%BF%D0%B0%D0%B2%D0%BB%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B5&obl=22"
+  },
+  "stations": [
+    {
+      "id": "petropavlovskoe-22-militseyskaya-volna-14557",
+      "name": "Милицейская волна",
+      "band": "FM",
+      "frequencyKhz": 103300
+    },
+    {
+      "id": "petropavlovskoe-22-radio-rossii-15001",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 105800
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "ayan-30",
+    "name": "Аян"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%90%D1%8F%D0%BD&obl=30"
+  },
+  "stations": [
+    {
+      "id": "ayan-30-vostok-rossii-13807",
+      "name": "Восток России",
+      "band": "FM",
+      "frequencyKhz": 102000
+    },
+    {
+      "id": "ayan-30-radio-rossii-14315",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102400
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "chelyabinsk-75",
+    "name": "Челябинск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A7%D0%B5%D0%BB%D1%8F%D0%B1%D0%B8%D0%BD%D1%81%D0%BA&obl=75"
+  },
+  "stations": [
+    {
+      "id": "chelyabinsk-75-comedy-radio-17197",
+      "name": "Comedy Radio",
+      "band": "FM",
+      "frequencyKhz": 87500
+    },
+    {
+      "id": "chelyabinsk-75-radio-vera-16830",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 88400
+    },
+    {
+      "id": "chelyabinsk-75-vesti-fm-12608",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 92600
+    },
+    {
+      "id": "chelyabinsk-75-radio-gordost-13652",
+      "name": "Радио Гордость",
+      "band": "FM",
+      "frequencyKhz": 93000
+    },
+    {
+      "id": "chelyabinsk-75-mayak-12613",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 93600
+    },
+    {
+      "id": "chelyabinsk-75-radio-mir-5800",
+      "name": "Радио Мир",
+      "band": "FM",
+      "frequencyKhz": 94000
+    },
+    {
+      "id": "chelyabinsk-75-love-radio-5801",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 94600
+    },
+    {
+      "id": "chelyabinsk-75-radio-kp-5802",
+      "name": "Радио КП",
+      "band": "FM",
+      "frequencyKhz": 95300
+    },
+    {
+      "id": "chelyabinsk-75-nrj-5803",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 96000
+    },
+    {
+      "id": "chelyabinsk-75-retro-fm-5804",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 96400
+    },
+    {
+      "id": "chelyabinsk-75-detskoe-radio-5805",
+      "name": "Детское радио",
+      "band": "FM",
+      "frequencyKhz": 96800
+    },
+    {
+      "id": "chelyabinsk-75-radio-rossii-13207",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 97800
+    },
+    {
+      "id": "chelyabinsk-75-radio-dacha-5806",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 98700
+    },
+    {
+      "id": "chelyabinsk-75-radio-rekord-5807",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 99100
+    },
+    {
+      "id": "chelyabinsk-75-radio-sputnik-5808",
+      "name": "Радио Спутник",
+      "band": "FM",
+      "frequencyKhz": 99500
+    },
+    {
+      "id": "chelyabinsk-75-radio-100-5809",
+      "name": "Радио 100",
+      "band": "FM",
+      "frequencyKhz": 100000
+    },
+    {
+      "id": "chelyabinsk-75-radio-kontinental-5810",
+      "name": "Радио Континенталь",
+      "band": "FM",
+      "frequencyKhz": 100400
+    },
+    {
+      "id": "chelyabinsk-75-biznes-fm-5811",
+      "name": "Бизнес FM",
+      "band": "FM",
+      "frequencyKhz": 100800
+    },
+    {
+      "id": "chelyabinsk-75-yumor-fm-5812",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 101200
+    },
+    {
+      "id": "chelyabinsk-75-evropa-5813",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 101600
+    },
+    {
+      "id": "chelyabinsk-75-novoe-radio-5814",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 102000
+    },
+    {
+      "id": "chelyabinsk-75-dorozhnoe-radio-5815",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 102400
+    },
+    {
+      "id": "chelyabinsk-75-intervolna-5816",
+      "name": "Интерволна",
+      "band": "FM",
+      "frequencyKhz": 102900
+    },
+    {
+      "id": "chelyabinsk-75-nashe-radio-5817",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 103500
+    },
+    {
+      "id": "chelyabinsk-75-russkoe-radio-5818",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 104100
+    },
+    {
+      "id": "chelyabinsk-75-radio-olimp-5819",
+      "name": "Радио Олимп",
+      "band": "FM",
+      "frequencyKhz": 104500
+    },
+    {
+      "id": "chelyabinsk-75-marusya-fm-5820",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 104900
+    },
+    {
+      "id": "chelyabinsk-75-radio-7-5821",
+      "name": "Радио 7",
+      "band": "FM",
+      "frequencyKhz": 105400
+    },
+    {
+      "id": "chelyabinsk-75-relaks-fm-5822",
+      "name": "Релакс FM",
+      "band": "FM",
+      "frequencyKhz": 105900
+    },
+    {
+      "id": "chelyabinsk-75-avtoradio-5823",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 106300
+    },
+    {
+      "id": "chelyabinsk-75-pesni-ot-vsey-dushi-5824",
+      "name": "Песни от всей души",
+      "band": "FM",
+      "frequencyKhz": 106800
+    },
+    {
+      "id": "chelyabinsk-75-dfm-5825",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 107300
+    }
+  ]
+}

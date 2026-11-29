@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "mezhdurechensk-44",
+    "name": "Междуреченск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9C%D0%B5%D0%B6%D0%B4%D1%83%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%81%D0%BA&obl=44"
+  },
+  "stations": [
+    {
+      "id": "mezhdurechensk-44-dorozhnoe-radio-7037",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 93400
+    },
+    {
+      "id": "mezhdurechensk-44-radio-dacha-11763",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 99800
+    },
+    {
+      "id": "mezhdurechensk-44-apeks-radio-7038",
+      "name": "Апекс-Радио",
+      "band": "FM",
+      "frequencyKhz": 100200
+    },
+    {
+      "id": "mezhdurechensk-44-radio-rossii-7039",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 100800
+    },
+    {
+      "id": "mezhdurechensk-44-kuzbass-fm-7040",
+      "name": "Кузбасс FM",
+      "band": "FM",
+      "frequencyKhz": 101800
+    },
+    {
+      "id": "mezhdurechensk-44-radio-rekord-7041",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 102300
+    },
+    {
+      "id": "mezhdurechensk-44-evropa-7042",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 103300
+    },
+    {
+      "id": "mezhdurechensk-44-russkoe-radio-7043",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 103700
+    },
+    {
+      "id": "mezhdurechensk-44-nrj-7044",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 104700
+    },
+    {
+      "id": "mezhdurechensk-44-radio-dlya-dvoikh-7045",
+      "name": "Радио Для двоих",
+      "band": "FM",
+      "frequencyKhz": 105300
+    },
+    {
+      "id": "mezhdurechensk-44-radio-vanya-7047",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 106400
+    },
+    {
+      "id": "mezhdurechensk-44-love-radio-16353",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 107200
+    },
+    {
+      "id": "mezhdurechensk-44-avtoradio-7048",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 107700
+    }
+  ]
+}

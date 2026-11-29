@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "pokhvistnevo-64",
+    "name": "Похвистнево"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9F%D0%BE%D1%85%D0%B2%D0%B8%D1%81%D1%82%D0%BD%D0%B5%D0%B2%D0%BE&obl=64"
+  },
+  "stations": [
+    {
+      "id": "pokhvistnevo-64-radio-450-16782",
+      "name": "Радио 450",
+      "band": "FM",
+      "frequencyKhz": 102800
+    },
+    {
+      "id": "pokhvistnevo-64-radio-rossii-12530",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 104100
+    },
+    {
+      "id": "pokhvistnevo-64-avtoradio-9446",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 106200
+    },
+    {
+      "id": "pokhvistnevo-64-radio-dacha-4559",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 106800
+    }
+  ]
+}

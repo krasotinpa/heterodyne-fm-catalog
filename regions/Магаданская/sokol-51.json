@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "sokol-51",
+    "name": "Сокол"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D0%BE%D0%BA%D0%BE%D0%BB&obl=51"
+  },
+  "stations": [
+    {
+      "id": "sokol-51-radio-karibu-8639",
+      "name": "Радио Карибу",
+      "band": "FM",
+      "frequencyKhz": 88300
+    },
+    {
+      "id": "sokol-51-radio-kolyma-11451",
+      "name": "Радио Колыма",
+      "band": "FM",
+      "frequencyKhz": 102200
+    },
+    {
+      "id": "sokol-51-radio-rossii-14948",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 104000
+    }
+  ]
+}

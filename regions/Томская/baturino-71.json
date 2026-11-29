@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "baturino-71",
+    "name": "Батурино"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D0%B0%D1%82%D1%83%D1%80%D0%B8%D0%BD%D0%BE&obl=71"
+  },
+  "stations": [
+    {
+      "id": "baturino-71-radio-rossii-15180",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102000
+    }
+  ]
+}

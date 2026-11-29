@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "cheremkhovo-41",
+    "name": "Черемхово"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A7%D0%B5%D1%80%D0%B5%D0%BC%D1%85%D0%BE%D0%B2%D0%BE&obl=41"
+  },
+  "stations": [
+    {
+      "id": "cheremkhovo-41-radio-dacha-16432",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 98200
+    },
+    {
+      "id": "cheremkhovo-41-radio-rossii-14986",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 100000
+    },
+    {
+      "id": "cheremkhovo-41-radio-nadezhd-7525",
+      "name": "Радио Надежд",
+      "band": "FM",
+      "frequencyKhz": 101100
+    },
+    {
+      "id": "cheremkhovo-41-radio-shanson-7539",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 102800
+    },
+    {
+      "id": "cheremkhovo-41-radio-msm-7551",
+      "name": "Радио МСМ",
+      "band": "FM",
+      "frequencyKhz": 103600
+    },
+    {
+      "id": "cheremkhovo-41-radio-sibir-14062",
+      "name": "Радио Сибирь",
+      "band": "FM",
+      "frequencyKhz": 104000
+    }
+  ]
+}

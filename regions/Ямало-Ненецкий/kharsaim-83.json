@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kharsaim-83",
+    "name": "Харсаим"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A5%D0%B0%D1%80%D1%81%D0%B0%D0%B8%D0%BC&obl=83"
+  },
+  "stations": [
+    {
+      "id": "kharsaim-83-avtoradio-12895",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 100000
+    }
+  ]
+}

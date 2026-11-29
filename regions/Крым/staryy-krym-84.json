@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "staryy-krym-84",
+    "name": "Старый Крым"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D1%82%D0%B0%D1%80%D1%8B%D0%B9+%D0%9A%D1%80%D1%8B%D0%BC&obl=84"
+  },
+  "stations": [
+    {
+      "id": "staryy-krym-84-radio-krym-13791",
+      "name": "Радио Крым",
+      "band": "FM",
+      "frequencyKhz": 100800
+    },
+    {
+      "id": "staryy-krym-84-radio-more-13774",
+      "name": "Радио Море",
+      "band": "FM",
+      "frequencyKhz": 102000
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "gubkinskiy-83",
+    "name": "Губкинский"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%93%D1%83%D0%B1%D0%BA%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9&obl=83"
+  },
+  "stations": [
+    {
+      "id": "gubkinskiy-83-evropa-16232",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 88100
+    },
+    {
+      "id": "gubkinskiy-83-marusya-fm-16456",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 100800
+    },
+    {
+      "id": "gubkinskiy-83-radio-rossii-15259",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 101600
+    },
+    {
+      "id": "gubkinskiy-83-evropa-9285",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 102100
+    },
+    {
+      "id": "gubkinskiy-83-avtoradio-9286",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 102600
+    },
+    {
+      "id": "gubkinskiy-83-dorozhnoe-radio-9287",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 103200
+    },
+    {
+      "id": "gubkinskiy-83-russkoe-radio-16233",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 105000
+    },
+    {
+      "id": "gubkinskiy-83-radio-rekord-9290",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 105600
+    }
+  ]
+}

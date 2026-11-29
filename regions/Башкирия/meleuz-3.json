@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "meleuz-3",
+    "name": "Мелеуз"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9C%D0%B5%D0%BB%D0%B5%D1%83%D0%B7&obl=3"
+  },
+  "stations": [
+    {
+      "id": "meleuz-3-avtoradio-5080",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 95400
+    },
+    {
+      "id": "meleuz-3-radio-yuldash-6752",
+      "name": "Радио Юлдаш",
+      "band": "FM",
+      "frequencyKhz": 96300
+    },
+    {
+      "id": "meleuz-3-sputnik-fm-12989",
+      "name": "Спутник FM",
+      "band": "FM",
+      "frequencyKhz": 97200
+    },
+    {
+      "id": "meleuz-3-dorozhnoe-radio-5081",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 98300
+    },
+    {
+      "id": "meleuz-3-radio-shanson-5300",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 99600
+    },
+    {
+      "id": "meleuz-3-dfm-5082",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 101100
+    }
+  ]
+}

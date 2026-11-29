@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "krasnoturinsk-67",
+    "name": "Краснотурьинск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D1%82%D1%83%D1%80%D1%8C%D0%B8%D0%BD%D1%81%D0%BA&obl=67"
+  },
+  "stations": [
+    {
+      "id": "krasnoturinsk-67-russkoe-radio-10264",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 101100
+    },
+    {
+      "id": "krasnoturinsk-67-radio-shanson-5667",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 101600
+    },
+    {
+      "id": "krasnoturinsk-67-retro-fm-5668",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 103100
+    },
+    {
+      "id": "krasnoturinsk-67-love-radio-5669",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 104100
+    },
+    {
+      "id": "krasnoturinsk-67-nord-fm-5670",
+      "name": "Норд FM",
+      "band": "FM",
+      "frequencyKhz": 104600
+    },
+    {
+      "id": "krasnoturinsk-67-avtoradio-11119",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 107800
+    }
+  ]
+}

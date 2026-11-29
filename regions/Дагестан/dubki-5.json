@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "dubki-5",
+    "name": "Дубки"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%94%D1%83%D0%B1%D0%BA%D0%B8&obl=5"
+  },
+  "stations": [
+    {
+      "id": "dubki-5-vesti-fm-16173",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 89100
+    },
+    {
+      "id": "dubki-5-mayak-15980",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 94700
+    },
+    {
+      "id": "dubki-5-radio-rossii-10603",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 100100
+    }
+  ]
+}

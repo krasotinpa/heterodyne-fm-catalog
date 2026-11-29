@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "yarkovo-73",
+    "name": "Ярково"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%AF%D1%80%D0%BA%D0%BE%D0%B2%D0%BE&obl=73"
+  },
+  "stations": [
+    {
+      "id": "yarkovo-73-radio-rossii-15522",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 87700
+    },
+    {
+      "id": "yarkovo-73-love-radio-16318",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 90200
+    },
+    {
+      "id": "yarkovo-73-semyorka-6255",
+      "name": "Семёрка",
+      "band": "FM",
+      "frequencyKhz": 102100
+    },
+    {
+      "id": "yarkovo-73-avtoradio-6266",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 102800
+    },
+    {
+      "id": "yarkovo-73-radio-vera-10322",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 103400
+    },
+    {
+      "id": "yarkovo-73-radio-kunel-8055",
+      "name": "Радио Кунел",
+      "band": "FM",
+      "frequencyKhz": 107600
+    }
+  ]
+}

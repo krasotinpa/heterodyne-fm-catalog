@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "evensk-51",
+    "name": "Эвенск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%AD%D0%B2%D0%B5%D0%BD%D1%81%D0%BA&obl=51"
+  },
+  "stations": [
+    {
+      "id": "evensk-51-radio-kolyma-8647",
+      "name": "Радио Колыма",
+      "band": "FM",
+      "frequencyKhz": 100000
+    },
+    {
+      "id": "evensk-51-radio-rossii-14950",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 101400
+    }
+  ]
+}

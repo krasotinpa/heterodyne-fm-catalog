@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "sharan-3",
+    "name": "Шаран"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A8%D0%B0%D1%80%D0%B0%D0%BD&obl=3"
+  },
+  "stations": [
+    {
+      "id": "sharan-3-radio-rossii-14159",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102200
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "urmannyy-81",
+    "name": "Урманный"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A3%D1%80%D0%BC%D0%B0%D0%BD%D0%BD%D1%8B%D0%B9&obl=81"
+  },
+  "stations": [
+    {
+      "id": "urmannyy-81-radio-yugra-9168",
+      "name": "Радио Югра",
+      "band": "FM",
+      "frequencyKhz": 100800
+    }
+  ]
+}

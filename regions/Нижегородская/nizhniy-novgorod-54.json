@@ -1,0 +1,236 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "nizhniy-novgorod-54",
+    "name": "Нижний Новгород"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9D%D0%B8%D0%B6%D0%BD%D0%B8%D0%B9+%D0%9D%D0%BE%D0%B2%D0%B3%D0%BE%D1%80%D0%BE%D0%B4&obl=54"
+  },
+  "stations": [
+    {
+      "id": "nizhniy-novgorod-54-like-fm-16564",
+      "name": "Like FM",
+      "band": "FM",
+      "frequencyKhz": 88400
+    },
+    {
+      "id": "nizhniy-novgorod-54-radio-orfey-16565",
+      "name": "Радио Орфей",
+      "band": "FM",
+      "frequencyKhz": 88800
+    },
+    {
+      "id": "nizhniy-novgorod-54-radio-vera-16829",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 89200
+    },
+    {
+      "id": "nizhniy-novgorod-54-yumor-fm-17037",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 89800
+    },
+    {
+      "id": "nizhniy-novgorod-54-radio-sputnik-16710",
+      "name": "Радио Спутник",
+      "band": "FM",
+      "frequencyKhz": 90800
+    },
+    {
+      "id": "nizhniy-novgorod-54-kalina-krasnaya-17038",
+      "name": "Калина красная",
+      "band": "FM",
+      "frequencyKhz": 91700
+    },
+    {
+      "id": "nizhniy-novgorod-54-mayak-1654",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 92400
+    },
+    {
+      "id": "nizhniy-novgorod-54-radio-kp-1655",
+      "name": "Радио КП",
+      "band": "FM",
+      "frequencyKhz": 92800
+    },
+    {
+      "id": "nizhniy-novgorod-54-nashe-radio-1656",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 93500
+    },
+    {
+      "id": "nizhniy-novgorod-54-radio-rossii-13362",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 93900
+    },
+    {
+      "id": "nizhniy-novgorod-54-relaks-fm-12960",
+      "name": "Релакс FM",
+      "band": "FM",
+      "frequencyKhz": 94700
+    },
+    {
+      "id": "nizhniy-novgorod-54-marusya-fm-1657",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 95600
+    },
+    {
+      "id": "nizhniy-novgorod-54-novoe-radio-1658",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 96000
+    },
+    {
+      "id": "nizhniy-novgorod-54-radio-shokolad-1659",
+      "name": "Радио Шоколад",
+      "band": "FM",
+      "frequencyKhz": 96400
+    },
+    {
+      "id": "nizhniy-novgorod-54-nrj-1660",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 96800
+    },
+    {
+      "id": "nizhniy-novgorod-54-radio-gordost-12028",
+      "name": "Радио Гордость",
+      "band": "FM",
+      "frequencyKhz": 97600
+    },
+    {
+      "id": "nizhniy-novgorod-54-radio-obraz-3580",
+      "name": "Радио Образ",
+      "band": "FM",
+      "frequencyKhz": 98000
+    },
+    {
+      "id": "nizhniy-novgorod-54-vesti-fm-1662",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 98600
+    },
+    {
+      "id": "nizhniy-novgorod-54-detskoe-radio-1663",
+      "name": "Детское радио",
+      "band": "FM",
+      "frequencyKhz": 99100
+    },
+    {
+      "id": "nizhniy-novgorod-54-comedy-radio-1664",
+      "name": "Comedy Radio",
+      "band": "FM",
+      "frequencyKhz": 99500
+    },
+    {
+      "id": "nizhniy-novgorod-54-radio-7-1665",
+      "name": "Радио 7",
+      "band": "FM",
+      "frequencyKhz": 100000
+    },
+    {
+      "id": "nizhniy-novgorod-54-serebryanyy-dozhd-1666",
+      "name": "Серебряный дождь",
+      "band": "FM",
+      "frequencyKhz": 100400
+    },
+    {
+      "id": "nizhniy-novgorod-54-radio-rekord-1667",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 100900
+    },
+    {
+      "id": "nizhniy-novgorod-54-khit-fm-1668",
+      "name": "Хит FM",
+      "band": "FM",
+      "frequencyKhz": 101400
+    },
+    {
+      "id": "nizhniy-novgorod-54-avtoradio-1669",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 101900
+    },
+    {
+      "id": "nizhniy-novgorod-54-radio-monte-karlo-1670",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 102400
+    },
+    {
+      "id": "nizhniy-novgorod-54-russkoe-radio-1671",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 102900
+    },
+    {
+      "id": "nizhniy-novgorod-54-radio-randevu-1672",
+      "name": "Радио Рандеву",
+      "band": "FM",
+      "frequencyKhz": 103400
+    },
+    {
+      "id": "nizhniy-novgorod-54-evropa-1673",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 103900
+    },
+    {
+      "id": "nizhniy-novgorod-54-radio-dacha-1674",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 104500
+    },
+    {
+      "id": "nizhniy-novgorod-54-love-radio-1675",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 104900
+    },
+    {
+      "id": "nizhniy-novgorod-54-dorozhnoe-radio-1676",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 105400
+    },
+    {
+      "id": "nizhniy-novgorod-54-radio-rodnykh-dorog-1677",
+      "name": "Радио Родных дорог",
+      "band": "FM",
+      "frequencyKhz": 105900
+    },
+    {
+      "id": "nizhniy-novgorod-54-retro-fm-1678",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 106400
+    },
+    {
+      "id": "nizhniy-novgorod-54-radio-shanson-1679",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 106900
+    },
+    {
+      "id": "nizhniy-novgorod-54-radio-rbk-1680",
+      "name": "Радио РБК",
+      "band": "FM",
+      "frequencyKhz": 107400
+    },
+    {
+      "id": "nizhniy-novgorod-54-biznes-fm-1681",
+      "name": "Бизнес FM",
+      "band": "FM",
+      "frequencyKhz": 107800
+    }
+  ]
+}

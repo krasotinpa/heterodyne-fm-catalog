@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "oktyabrskiy-27",
+    "name": "Октябрьский"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9E%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8C%D1%81%D0%BA%D0%B8%D0%B9&obl=27"
+  },
+  "stations": [
+    {
+      "id": "oktyabrskiy-27-radio-privet-16060",
+      "name": "Радио Привет",
+      "band": "FM",
+      "frequencyKhz": 105200
+    },
+    {
+      "id": "oktyabrskiy-27-radio-rossii-15404",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 106600
+    }
+  ]
+}

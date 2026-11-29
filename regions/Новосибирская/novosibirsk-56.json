@@ -1,0 +1,212 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "novosibirsk-56",
+    "name": "Новосибирск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9D%D0%BE%D0%B2%D0%BE%D1%81%D0%B8%D0%B1%D0%B8%D1%80%D1%81%D0%BA&obl=56"
+  },
+  "stations": [
+    {
+      "id": "novosibirsk-56-radio-orfey-16300",
+      "name": "Радио Орфей",
+      "band": "FM",
+      "frequencyKhz": 88600
+    },
+    {
+      "id": "novosibirsk-56-like-fm-16301",
+      "name": "Like FM",
+      "band": "FM",
+      "frequencyKhz": 89100
+    },
+    {
+      "id": "novosibirsk-56-radio-sputnik-16706",
+      "name": "Радио Спутник",
+      "band": "FM",
+      "frequencyKhz": 92400
+    },
+    {
+      "id": "novosibirsk-56-radio-7-6341",
+      "name": "Радио 7",
+      "band": "FM",
+      "frequencyKhz": 92800
+    },
+    {
+      "id": "novosibirsk-56-radio-gordost-13663",
+      "name": "Радио Гордость",
+      "band": "FM",
+      "frequencyKhz": 93200
+    },
+    {
+      "id": "novosibirsk-56-mayak-6777",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 93800
+    },
+    {
+      "id": "novosibirsk-56-love-radio-6342",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 94200
+    },
+    {
+      "id": "novosibirsk-56-radio-vera-6343",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 94600
+    },
+    {
+      "id": "novosibirsk-56-radio-mir-6344",
+      "name": "Радио Мир",
+      "band": "FM",
+      "frequencyKhz": 95000
+    },
+    {
+      "id": "novosibirsk-56-nashe-radio-6345",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 95400
+    },
+    {
+      "id": "novosibirsk-56-detskoe-radio-6346",
+      "name": "Детское радио",
+      "band": "FM",
+      "frequencyKhz": 95800
+    },
+    {
+      "id": "novosibirsk-56-russkoe-radio-6347",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 96200
+    },
+    {
+      "id": "novosibirsk-56-serebryanyy-dozhd-6348",
+      "name": "Серебряный дождь",
+      "band": "FM",
+      "frequencyKhz": 96600
+    },
+    {
+      "id": "novosibirsk-56-retro-fm-6349",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 97000
+    },
+    {
+      "id": "novosibirsk-56-comedy-radio-6350",
+      "name": "Comedy Radio",
+      "band": "FM",
+      "frequencyKhz": 97400
+    },
+    {
+      "id": "novosibirsk-56-radio-rossii-12620",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 97800
+    },
+    {
+      "id": "novosibirsk-56-radio-kp-6351",
+      "name": "Радио КП",
+      "band": "FM",
+      "frequencyKhz": 98300
+    },
+    {
+      "id": "novosibirsk-56-avtoradio-6352",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 98700
+    },
+    {
+      "id": "novosibirsk-56-nrj-6353",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 99100
+    },
+    {
+      "id": "novosibirsk-56-yumor-fm-6354",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 99500
+    },
+    {
+      "id": "novosibirsk-56-novoe-radio-6355",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 100000
+    },
+    {
+      "id": "novosibirsk-56-radio-yuniton-6356",
+      "name": "Радио Юнитон",
+      "band": "FM",
+      "frequencyKhz": 100700
+    },
+    {
+      "id": "novosibirsk-56-gorodskaya-volna-6357",
+      "name": "Городская волна",
+      "band": "FM",
+      "frequencyKhz": 101400
+    },
+    {
+      "id": "novosibirsk-56-dorozhnoe-radio-6720",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 102000
+    },
+    {
+      "id": "novosibirsk-56-radio-monte-karlo-6359",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 102600
+    },
+    {
+      "id": "novosibirsk-56-evropa-6360",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 103200
+    },
+    {
+      "id": "novosibirsk-56-dfm-6361",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 103900
+    },
+    {
+      "id": "novosibirsk-56-vesti-fm-6362",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 104600
+    },
+    {
+      "id": "novosibirsk-56-khit-fm-6363",
+      "name": "Хит FM",
+      "band": "FM",
+      "frequencyKhz": 105200
+    },
+    {
+      "id": "novosibirsk-56-biznes-fm-6364",
+      "name": "Бизнес FM",
+      "band": "FM",
+      "frequencyKhz": 105700
+    },
+    {
+      "id": "novosibirsk-56-radio-54-6365",
+      "name": "Радио 54",
+      "band": "FM",
+      "frequencyKhz": 106200
+    },
+    {
+      "id": "novosibirsk-56-radio-dacha-6366",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 106700
+    },
+    {
+      "id": "novosibirsk-56-relaks-fm-6368",
+      "name": "Релакс FM",
+      "band": "FM",
+      "frequencyKhz": 107700
+    }
+  ]
+}

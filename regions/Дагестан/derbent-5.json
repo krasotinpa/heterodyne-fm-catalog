@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "derbent-5",
+    "name": "Дербент"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%94%D0%B5%D1%80%D0%B1%D0%B5%D0%BD%D1%82&obl=5"
+  },
+  "stations": [
+    {
+      "id": "derbent-5-evropa-17063",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 88800
+    },
+    {
+      "id": "derbent-5-dialog-fm-11319",
+      "name": "Диалог FM",
+      "band": "FM",
+      "frequencyKhz": 93100
+    },
+    {
+      "id": "derbent-5-russkoe-radio-17064",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 94200
+    },
+    {
+      "id": "derbent-5-radio-zvezda-4613",
+      "name": "Радио Звезда",
+      "band": "FM",
+      "frequencyKhz": 98400
+    },
+    {
+      "id": "derbent-5-avtoradio-4615",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 99400
+    },
+    {
+      "id": "derbent-5-radio-priboy-4616",
+      "name": "Радио Прибой",
+      "band": "FM",
+      "frequencyKhz": 100100
+    },
+    {
+      "id": "derbent-5-sedmoe-nebo-4619",
+      "name": "Седьмое небо",
+      "band": "FM",
+      "frequencyKhz": 101800
+    },
+    {
+      "id": "derbent-5-radio-vatan-4620",
+      "name": "Радио Ватан",
+      "band": "FM",
+      "frequencyKhz": 102700
+    },
+    {
+      "id": "derbent-5-mayak-10051",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 103700
+    },
+    {
+      "id": "derbent-5-radio-rossii-4623",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 104900
+    },
+    {
+      "id": "derbent-5-radio-strana-gor-4625",
+      "name": "Радио Страна гор",
+      "band": "FM",
+      "frequencyKhz": 106000
+    },
+    {
+      "id": "derbent-5-dorozhnoe-radio-4627",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 106400
+    },
+    {
+      "id": "derbent-5-vesti-fm-4628",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 106800
+    }
+  ]
+}

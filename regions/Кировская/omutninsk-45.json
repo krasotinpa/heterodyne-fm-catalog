@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "omutninsk-45",
+    "name": "Омутнинск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9E%D0%BC%D1%83%D1%82%D0%BD%D0%B8%D0%BD%D1%81%D0%BA&obl=45"
+  },
+  "stations": [
+    {
+      "id": "omutninsk-45-mariya-fm-2752",
+      "name": "Мария FM",
+      "band": "FM",
+      "frequencyKhz": 102100
+    },
+    {
+      "id": "omutninsk-45-dorozhnoe-radio-2848",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 102600
+    },
+    {
+      "id": "omutninsk-45-radio-rossii-2753",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103000
+    }
+  ]
+}

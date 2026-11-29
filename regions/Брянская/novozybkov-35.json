@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "novozybkov-35",
+    "name": "Новозыбков"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9D%D0%BE%D0%B2%D0%BE%D0%B7%D1%8B%D0%B1%D0%BA%D0%BE%D0%B2&obl=35"
+  },
+  "stations": [
+    {
+      "id": "novozybkov-35-avtoradio-3922",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 88300
+    },
+    {
+      "id": "novozybkov-35-radio-rossii-367",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 89500
+    },
+    {
+      "id": "novozybkov-35-dorozhnoe-radio-5452",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 103400
+    },
+    {
+      "id": "novozybkov-35-radio-dacha-2853",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 107000
+    },
+    {
+      "id": "novozybkov-35-radio-dacha-368",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 107900
+    }
+  ]
+}

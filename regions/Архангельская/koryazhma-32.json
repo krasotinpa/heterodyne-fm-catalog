@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "koryazhma-32",
+    "name": "Коряжма"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%BE%D1%80%D1%8F%D0%B6%D0%BC%D0%B0&obl=32"
+  },
+  "stations": [
+    {
+      "id": "koryazhma-32-russkoe-radio-2521",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 102200
+    }
+  ]
+}

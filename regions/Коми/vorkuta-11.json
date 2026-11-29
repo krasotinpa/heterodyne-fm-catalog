@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "vorkuta-11",
+    "name": "Воркута"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%92%D0%BE%D1%80%D0%BA%D1%83%D1%82%D0%B0&obl=11"
+  },
+  "stations": [
+    {
+      "id": "vorkuta-11-dfm-2629",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 88000
+    },
+    {
+      "id": "vorkuta-11-evropa-2630",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 102200
+    },
+    {
+      "id": "vorkuta-11-russkoe-radio-2631",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 102700
+    },
+    {
+      "id": "vorkuta-11-radio-rossii-2633",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103700
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "sarov-54",
+    "name": "Саров"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D0%B0%D1%80%D0%BE%D0%B2&obl=54"
+  },
+  "stations": [
+    {
+      "id": "sarov-54-radio-shanson-16922",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 88800
+    },
+    {
+      "id": "sarov-54-nrj-11790",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 89300
+    },
+    {
+      "id": "sarov-54-nashe-radio-11791",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 89900
+    },
+    {
+      "id": "sarov-54-radio-maksimum-12116",
+      "name": "Радио Максимум",
+      "band": "FM",
+      "frequencyKhz": 90400
+    },
+    {
+      "id": "sarov-54-radio-dacha-11611",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 91000
+    },
+    {
+      "id": "sarov-54-radio-7-11472",
+      "name": "Радио 7",
+      "band": "FM",
+      "frequencyKhz": 91400
+    },
+    {
+      "id": "sarov-54-radio-obraz-12832",
+      "name": "Радио Образ",
+      "band": "FM",
+      "frequencyKhz": 92200
+    },
+    {
+      "id": "sarov-54-radio-monte-karlo-13997",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 95900
+    },
+    {
+      "id": "sarov-54-avtoradio-13051",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 96300
+    },
+    {
+      "id": "sarov-54-mariya-fm-12462",
+      "name": "Мария FM",
+      "band": "FM",
+      "frequencyKhz": 98700
+    },
+    {
+      "id": "sarov-54-radio-kp-11969",
+      "name": "Радио КП",
+      "band": "FM",
+      "frequencyKhz": 99100
+    },
+    {
+      "id": "sarov-54-serebryanyy-dozhd-12197",
+      "name": "Серебряный дождь",
+      "band": "FM",
+      "frequencyKhz": 99900
+    },
+    {
+      "id": "sarov-54-nrj-13489",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 100500
+    },
+    {
+      "id": "sarov-54-retro-fm-13161",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 101100
+    },
+    {
+      "id": "sarov-54-radio-shokolad-11027",
+      "name": "Радио Шоколад",
+      "band": "FM",
+      "frequencyKhz": 101500
+    },
+    {
+      "id": "sarov-54-radio-rekord-11170",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 101900
+    },
+    {
+      "id": "sarov-54-marusya-fm-6699",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 102300
+    },
+    {
+      "id": "sarov-54-evropa-1707",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 102700
+    },
+    {
+      "id": "sarov-54-radio-rossii-15277",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103500
+    },
+    {
+      "id": "sarov-54-comedy-radio-1709",
+      "name": "Comedy Radio",
+      "band": "FM",
+      "frequencyKhz": 104600
+    },
+    {
+      "id": "sarov-54-russkoe-radio-8726",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 105400
+    },
+    {
+      "id": "sarov-54-yumor-fm-12967",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 106300
+    },
+    {
+      "id": "sarov-54-umnoe-radio-1711",
+      "name": "Умное радио",
+      "band": "FM",
+      "frequencyKhz": 107000
+    },
+    {
+      "id": "sarov-54-govorit-sarov-11035",
+      "name": "Говорит Саров",
+      "band": "FM",
+      "frequencyKhz": 107400
+    },
+    {
+      "id": "sarov-54-dorozhnoe-radio-11773",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 107900
+    }
+  ]
+}

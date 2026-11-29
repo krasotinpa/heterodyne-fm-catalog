@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "pallasovka-37",
+    "name": "Палласовка"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9F%D0%B0%D0%BB%D0%BB%D0%B0%D1%81%D0%BE%D0%B2%D0%BA%D0%B0&obl=37"
+  },
+  "stations": [
+    {
+      "id": "pallasovka-37-novaya-volna-17061",
+      "name": "Новая волна",
+      "band": "FM",
+      "frequencyKhz": 98900
+    },
+    {
+      "id": "pallasovka-37-radio-rossii-15592",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103800
+    },
+    {
+      "id": "pallasovka-37-avtoradio-16017",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 104800
+    }
+  ]
+}

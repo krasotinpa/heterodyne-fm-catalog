@@ -1,0 +1,194 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kaliningrad-42",
+    "name": "Калининград"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%B0%D0%BB%D0%B8%D0%BD%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4&obl=42"
+  },
+  "stations": [
+    {
+      "id": "kaliningrad-42-radio-sputnik-16553",
+      "name": "Радио Спутник",
+      "band": "FM",
+      "frequencyKhz": 87700
+    },
+    {
+      "id": "kaliningrad-42-radio-orfey-16944",
+      "name": "Радио Орфей",
+      "band": "FM",
+      "frequencyKhz": 88800
+    },
+    {
+      "id": "kaliningrad-42-radio-rodnykh-dorog-16975",
+      "name": "Радио Родных дорог",
+      "band": "FM",
+      "frequencyKhz": 89600
+    },
+    {
+      "id": "kaliningrad-42-kalina-krasnaya-9873",
+      "name": "Калина красная",
+      "band": "FM",
+      "frequencyKhz": 90300
+    },
+    {
+      "id": "kaliningrad-42-novoe-radio-14583",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 91700
+    },
+    {
+      "id": "kaliningrad-42-dfm-16070",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 92800
+    },
+    {
+      "id": "kaliningrad-42-radio-7-2421",
+      "name": "Радио 7",
+      "band": "FM",
+      "frequencyKhz": 93600
+    },
+    {
+      "id": "kaliningrad-42-comedy-radio-2422",
+      "name": "Comedy Radio",
+      "band": "FM",
+      "frequencyKhz": 94000
+    },
+    {
+      "id": "kaliningrad-42-vesti-fm-2424",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 95100
+    },
+    {
+      "id": "kaliningrad-42-retro-fm-2425",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 95500
+    },
+    {
+      "id": "kaliningrad-42-russkoe-radio-2426",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 96300
+    },
+    {
+      "id": "kaliningrad-42-radio-vera-13485",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 97000
+    },
+    {
+      "id": "kaliningrad-42-serebryanyy-dozhd-2429",
+      "name": "Серебряный дождь",
+      "band": "FM",
+      "frequencyKhz": 97700
+    },
+    {
+      "id": "kaliningrad-42-pi-fm-16069",
+      "name": "Пи FM",
+      "band": "FM",
+      "frequencyKhz": 98100
+    },
+    {
+      "id": "kaliningrad-42-nrj-13486",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 98500
+    },
+    {
+      "id": "kaliningrad-42-radio-gordost-8702",
+      "name": "Радио Гордость",
+      "band": "FM",
+      "frequencyKhz": 98900
+    },
+    {
+      "id": "kaliningrad-42-radio-zvezda-2432",
+      "name": "Радио Звезда",
+      "band": "FM",
+      "frequencyKhz": 99500
+    },
+    {
+      "id": "kaliningrad-42-avtoradio-2433",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 100100
+    },
+    {
+      "id": "kaliningrad-42-radio-monte-karlo-2435",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 100900
+    },
+    {
+      "id": "kaliningrad-42-nashe-radio-2436",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 101300
+    },
+    {
+      "id": "kaliningrad-42-biznes-fm-2437",
+      "name": "Бизнес FM",
+      "band": "FM",
+      "frequencyKhz": 101800
+    },
+    {
+      "id": "kaliningrad-42-mayak-2438",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 102500
+    },
+    {
+      "id": "kaliningrad-42-love-radio-2439",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 102900
+    },
+    {
+      "id": "kaliningrad-42-studio-21-8709",
+      "name": "Studio 21",
+      "band": "FM",
+      "frequencyKhz": 103400
+    },
+    {
+      "id": "kaliningrad-42-radio-rossii-2440",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103900
+    },
+    {
+      "id": "kaliningrad-42-evropa-2441",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 104500
+    },
+    {
+      "id": "kaliningrad-42-baltik-plyus-2442",
+      "name": "Балтик плюс",
+      "band": "FM",
+      "frequencyKhz": 105200
+    },
+    {
+      "id": "kaliningrad-42-dorozhnoe-radio-2443",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 105900
+    },
+    {
+      "id": "kaliningrad-42-radio-maksimum-2444",
+      "name": "Радио Максимум",
+      "band": "FM",
+      "frequencyKhz": 106400
+    },
+    {
+      "id": "kaliningrad-42-radio-kp-2445",
+      "name": "Радио КП",
+      "band": "FM",
+      "frequencyKhz": 107200
+    }
+  ]
+}

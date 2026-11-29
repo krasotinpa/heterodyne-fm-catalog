@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "shchigry-48",
+    "name": "Щигры"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A9%D0%B8%D0%B3%D1%80%D1%8B&obl=48"
+  },
+  "stations": [
+    {
+      "id": "shchigry-48-nashe-radio-14623",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 96300
+    },
+    {
+      "id": "shchigry-48-radio-kurs-13906",
+      "name": "Радио Курс",
+      "band": "FM",
+      "frequencyKhz": 107800
+    }
+  ]
+}

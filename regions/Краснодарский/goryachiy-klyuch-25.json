@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "goryachiy-klyuch-25",
+    "name": "Горячий Ключ"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%93%D0%BE%D1%80%D1%8F%D1%87%D0%B8%D0%B9+%D0%9A%D0%BB%D1%8E%D1%87&obl=25"
+  },
+  "stations": [
+    {
+      "id": "goryachiy-klyuch-25-pervoe-radio-4347",
+      "name": "Первое радио",
+      "band": "FM",
+      "frequencyKhz": 88100
+    },
+    {
+      "id": "goryachiy-klyuch-25-radio-vanya-11351",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 89000
+    },
+    {
+      "id": "goryachiy-klyuch-25-retro-fm-11844",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 89500
+    },
+    {
+      "id": "goryachiy-klyuch-25-radio-shokolad-11649",
+      "name": "Радио Шоколад",
+      "band": "FM",
+      "frequencyKhz": 89900
+    },
+    {
+      "id": "goryachiy-klyuch-25-radio-rossii-13251",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 91700
+    },
+    {
+      "id": "goryachiy-klyuch-25-radio-shanson-17097",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 93800
+    },
+    {
+      "id": "goryachiy-klyuch-25-govorit-maykop-17044",
+      "name": "Говорит Майкоп",
+      "band": "FM",
+      "frequencyKhz": 99000
+    },
+    {
+      "id": "goryachiy-klyuch-25-rok-n-roll-fm-9926",
+      "name": "Рок-н-Ролл FM",
+      "band": "FM",
+      "frequencyKhz": 103400
+    },
+    {
+      "id": "goryachiy-klyuch-25-kurort-fm-4348",
+      "name": "Курорт FM",
+      "band": "FM",
+      "frequencyKhz": 105500
+    },
+    {
+      "id": "goryachiy-klyuch-25-evropa-4352",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 105900
+    },
+    {
+      "id": "goryachiy-klyuch-25-russkoe-radio-4346",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 106300
+    },
+    {
+      "id": "goryachiy-klyuch-25-kazak-fm-4350",
+      "name": "Казак FM",
+      "band": "FM",
+      "frequencyKhz": 107000
+    },
+    {
+      "id": "goryachiy-klyuch-25-novoe-radio-4351",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 107900
+    }
+  ]
+}

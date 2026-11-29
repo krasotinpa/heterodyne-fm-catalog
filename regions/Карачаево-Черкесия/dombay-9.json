@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "dombay-9",
+    "name": "Домбай"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%94%D0%BE%D0%BC%D0%B1%D0%B0%D0%B9&obl=9"
+  },
+  "stations": [
+    {
+      "id": "dombay-9-radio-rossii-15264",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 104000
+    }
+  ]
+}

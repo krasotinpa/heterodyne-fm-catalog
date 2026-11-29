@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kuytun-41",
+    "name": "Куйтун"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D1%83%D0%B9%D1%82%D1%83%D0%BD&obl=41"
+  },
+  "stations": [
+    {
+      "id": "kuytun-41-radio-rossii-14976",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102200
+    },
+    {
+      "id": "kuytun-41-radio-shanson-7562",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 105800
+    }
+  ]
+}

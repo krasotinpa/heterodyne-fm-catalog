@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kerch-84",
+    "name": "Керчь"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%B5%D1%80%D1%87%D1%8C&obl=84"
+  },
+  "stations": [
+    {
+      "id": "kerch-84-radio-krym-13788",
+      "name": "Радио Крым",
+      "band": "FM",
+      "frequencyKhz": 88500
+    },
+    {
+      "id": "kerch-84-radio-zvezda-14430",
+      "name": "Радио Звезда",
+      "band": "FM",
+      "frequencyKhz": 89200
+    },
+    {
+      "id": "kerch-84-radio-orfey-16949",
+      "name": "Радио Орфей",
+      "band": "FM",
+      "frequencyKhz": 90700
+    },
+    {
+      "id": "kerch-84-vatan-sedasy-14431",
+      "name": "Ватан седасы",
+      "band": "FM",
+      "frequencyKhz": 91200
+    },
+    {
+      "id": "kerch-84-vesti-fm-14432",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 91600
+    },
+    {
+      "id": "kerch-84-radio-more-13769",
+      "name": "Радио Море",
+      "band": "FM",
+      "frequencyKhz": 100300
+    },
+    {
+      "id": "kerch-84-radio-maksimum-14433",
+      "name": "Радио Максимум",
+      "band": "FM",
+      "frequencyKhz": 100700
+    },
+    {
+      "id": "kerch-84-evropa-14434",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 101400
+    },
+    {
+      "id": "kerch-84-radio-vera-14435",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 101800
+    },
+    {
+      "id": "kerch-84-retro-fm-14436",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 102200
+    },
+    {
+      "id": "kerch-84-yumor-fm-14437",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 102600
+    },
+    {
+      "id": "kerch-84-radio-kp-14438",
+      "name": "Радио КП",
+      "band": "FM",
+      "frequencyKhz": 103600
+    },
+    {
+      "id": "kerch-84-dorozhnoe-radio-14439",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 104400
+    },
+    {
+      "id": "kerch-84-avtoradio-14440",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 104800
+    },
+    {
+      "id": "kerch-84-radio-sputnik-14441",
+      "name": "Радио Спутник",
+      "band": "FM",
+      "frequencyKhz": 105300
+    },
+    {
+      "id": "kerch-84-radio-shanson-14442",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 105700
+    },
+    {
+      "id": "kerch-84-russkoe-radio-14443",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 106400
+    },
+    {
+      "id": "kerch-84-radio-dacha-14444",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 107200
+    },
+    {
+      "id": "kerch-84-nashe-radio-14445",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 107600
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "volgograd-37",
+    "name": "Волгоград"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%92%D0%BE%D0%BB%D0%B3%D0%BE%D0%B3%D1%80%D0%B0%D0%B4&obl=37"
+  },
+  "stations": [
+    {
+      "id": "volgograd-37-radio-orfey-16557",
+      "name": "Радио Орфей",
+      "band": "FM",
+      "frequencyKhz": 87500
+    },
+    {
+      "id": "volgograd-37-radio-monte-karlo-16556",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 87900
+    },
+    {
+      "id": "volgograd-37-radio-vera-13974",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 92600
+    },
+    {
+      "id": "volgograd-37-volgograd-24-13975",
+      "name": "Волгоград 24",
+      "band": "FM",
+      "frequencyKhz": 93400
+    },
+    {
+      "id": "volgograd-37-radio-mir-13033",
+      "name": "Радио Мир",
+      "band": "FM",
+      "frequencyKhz": 93800
+    },
+    {
+      "id": "volgograd-37-dfm-15139",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 94500
+    },
+    {
+      "id": "volgograd-37-radio-7-13034",
+      "name": "Радио 7",
+      "band": "FM",
+      "frequencyKhz": 94900
+    },
+    {
+      "id": "volgograd-37-mayak-12817",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 95300
+    },
+    {
+      "id": "volgograd-37-detskoe-radio-3458",
+      "name": "Детское радио",
+      "band": "FM",
+      "frequencyKhz": 95700
+    },
+    {
+      "id": "volgograd-37-love-radio-8791",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 96100
+    },
+    {
+      "id": "volgograd-37-radio-kp-3460",
+      "name": "Радио КП",
+      "band": "FM",
+      "frequencyKhz": 96500
+    },
+    {
+      "id": "volgograd-37-nashe-radio-12220",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 97200
+    },
+    {
+      "id": "volgograd-37-radio-dacha-12221",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 97600
+    },
+    {
+      "id": "volgograd-37-radio-rossii-11673",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 98300
+    },
+    {
+      "id": "volgograd-37-nrj-3463",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 98800
+    },
+    {
+      "id": "volgograd-37-radio-maksimum-3464",
+      "name": "Радио Максимум",
+      "band": "FM",
+      "frequencyKhz": 99200
+    },
+    {
+      "id": "volgograd-37-radio-zvezda-3465",
+      "name": "Радио Звезда",
+      "band": "FM",
+      "frequencyKhz": 99600
+    },
+    {
+      "id": "volgograd-37-radio-shanson-3466",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 100000
+    },
+    {
+      "id": "volgograd-37-evropa-3467",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 100600
+    },
+    {
+      "id": "volgograd-37-radio-sputnik-3468",
+      "name": "Радио Спутник",
+      "band": "FM",
+      "frequencyKhz": 101100
+    },
+    {
+      "id": "volgograd-37-volgograd-fm-3469",
+      "name": "Волгоград FM",
+      "band": "FM",
+      "frequencyKhz": 101500
+    },
+    {
+      "id": "volgograd-37-novaya-volna-3470",
+      "name": "Новая волна",
+      "band": "FM",
+      "frequencyKhz": 102000
+    },
+    {
+      "id": "volgograd-37-retro-fm-3471",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 102600
+    },
+    {
+      "id": "volgograd-37-avtoradio-3472",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 103100
+    },
+    {
+      "id": "volgograd-37-dorozhnoe-radio-3473",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 103600
+    },
+    {
+      "id": "volgograd-37-novoe-radio-3474",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 104000
+    },
+    {
+      "id": "volgograd-37-yumor-fm-3475",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 104500
+    },
+    {
+      "id": "volgograd-37-radio-sputnik-3476",
+      "name": "Радио Спутник",
+      "band": "FM",
+      "frequencyKhz": 105100
+    },
+    {
+      "id": "volgograd-37-russkoe-radio-3477",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 105600
+    },
+    {
+      "id": "volgograd-37-studio-21-3478",
+      "name": "Studio 21",
+      "band": "FM",
+      "frequencyKhz": 106000
+    },
+    {
+      "id": "volgograd-37-radio-gordost-8792",
+      "name": "Радио Гордость",
+      "band": "FM",
+      "frequencyKhz": 106400
+    },
+    {
+      "id": "volgograd-37-vesti-fm-3481",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 106800
+    },
+    {
+      "id": "volgograd-37-comedy-radio-3483",
+      "name": "Comedy Radio",
+      "band": "FM",
+      "frequencyKhz": 107200
+    },
+    {
+      "id": "volgograd-37-serebryanyy-dozhd-15140",
+      "name": "Серебряный дождь",
+      "band": "FM",
+      "frequencyKhz": 107900
+    }
+  ]
+}

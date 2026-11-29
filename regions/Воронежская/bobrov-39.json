@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "bobrov-39",
+    "name": "Бобров"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D0%BE%D0%B1%D1%80%D0%BE%D0%B2&obl=39"
+  },
+  "stations": [
+    {
+      "id": "bobrov-39-radio-rossii-16285",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 95300
+    },
+    {
+      "id": "bobrov-39-dorozhnoe-radio-2329",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 100500
+    },
+    {
+      "id": "bobrov-39-avtoradio-2330",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 101800
+    },
+    {
+      "id": "bobrov-39-kanal-melodiya-voronezh-2331",
+      "name": "Канал Мелодия - Воронеж",
+      "band": "FM",
+      "frequencyKhz": 106400
+    }
+  ]
+}

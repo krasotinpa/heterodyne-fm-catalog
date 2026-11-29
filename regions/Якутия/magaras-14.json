@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "magaras-14",
+    "name": "Магарас"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9C%D0%B0%D0%B3%D0%B0%D1%80%D0%B0%D1%81&obl=14"
+  },
+  "stations": [
+    {
+      "id": "magaras-14-radio-sakha-10950",
+      "name": "Радио Саха",
+      "band": "FM",
+      "frequencyKhz": 102200
+    }
+  ]
+}

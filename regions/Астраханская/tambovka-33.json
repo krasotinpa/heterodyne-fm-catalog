@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "tambovka-33",
+    "name": "Тамбовка"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A2%D0%B0%D0%BC%D0%B1%D0%BE%D0%B2%D0%BA%D0%B0&obl=33"
+  },
+  "stations": [
+    {
+      "id": "tambovka-33-russkoe-radio-3662",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 102000
+    },
+    {
+      "id": "tambovka-33-radio-rossii-3664",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103400
+    },
+    {
+      "id": "tambovka-33-yuzhnaya-volna-3665",
+      "name": "Южная волна",
+      "band": "FM",
+      "frequencyKhz": 103800
+    }
+  ]
+}

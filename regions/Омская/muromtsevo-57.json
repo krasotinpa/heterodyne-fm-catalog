@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "muromtsevo-57",
+    "name": "Муромцево"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9C%D1%83%D1%80%D0%BE%D0%BC%D1%86%D0%B5%D0%B2%D0%BE&obl=57"
+  },
+  "stations": [
+    {
+      "id": "muromtsevo-57-radio-rossii-15313",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 101600
+    },
+    {
+      "id": "muromtsevo-57-radio-monte-karlo-6097",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 106200
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "zarechnyy-67",
+    "name": "Заречный"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%97%D0%B0%D1%80%D0%B5%D1%87%D0%BD%D1%8B%D0%B9&obl=67"
+  },
+  "stations": [
+    {
+      "id": "zarechnyy-67-atom-fm-14592",
+      "name": "Атом FM",
+      "band": "FM",
+      "frequencyKhz": 90500
+    },
+    {
+      "id": "zarechnyy-67-belka-fm-15730",
+      "name": "Белка FM",
+      "band": "FM",
+      "frequencyKhz": 96700
+    }
+  ]
+}

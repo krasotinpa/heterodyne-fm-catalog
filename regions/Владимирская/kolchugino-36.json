@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kolchugino-36",
+    "name": "Кольчугино"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%BE%D0%BB%D1%8C%D1%87%D1%83%D0%B3%D0%B8%D0%BD%D0%BE&obl=36"
+  },
+  "stations": [
+    {
+      "id": "kolchugino-36-dorozhnoe-radio-12239",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 90000
+    },
+    {
+      "id": "kolchugino-36-marusya-fm-16815",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 90700
+    },
+    {
+      "id": "kolchugino-36-russkoe-radio-12473",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 92300
+    },
+    {
+      "id": "kolchugino-36-yumor-fm-11341",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 99100
+    },
+    {
+      "id": "kolchugino-36-dfm-1173",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 100600
+    },
+    {
+      "id": "kolchugino-36-radio-vanya-1174",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 101000
+    },
+    {
+      "id": "kolchugino-36-avtoradio-10124",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 102600
+    },
+    {
+      "id": "kolchugino-36-radio-7-1175",
+      "name": "Радио 7",
+      "band": "FM",
+      "frequencyKhz": 103200
+    },
+    {
+      "id": "kolchugino-36-radio-rodnykh-dorog-1176",
+      "name": "Радио Родных дорог",
+      "band": "FM",
+      "frequencyKhz": 103600
+    },
+    {
+      "id": "kolchugino-36-retro-fm-1177",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 104000
+    },
+    {
+      "id": "kolchugino-36-radio-rossii-10291",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 106700
+    }
+  ]
+}

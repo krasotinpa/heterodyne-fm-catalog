@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "bugrino-80",
+    "name": "Бугрино"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D1%83%D0%B3%D1%80%D0%B8%D0%BD%D0%BE&obl=80"
+  },
+  "stations": [
+    {
+      "id": "bugrino-80-sever-fm-3204",
+      "name": "Север FM",
+      "band": "FM",
+      "frequencyKhz": 102000
+    }
+  ]
+}

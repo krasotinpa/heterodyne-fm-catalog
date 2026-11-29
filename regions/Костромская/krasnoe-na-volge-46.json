@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "krasnoe-na-volge-46",
+    "name": "Красное-на-Волге"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D0%B5-%D0%BD%D0%B0-%D0%92%D0%BE%D0%BB%D0%B3%D0%B5&obl=46"
+  },
+  "stations": [
+    {
+      "id": "krasnoe-na-volge-46-retro-khit-9939",
+      "name": "Ретро Хит",
+      "band": "FM",
+      "frequencyKhz": 87800
+    },
+    {
+      "id": "krasnoe-na-volge-46-pioner-fm-12808",
+      "name": "Пионер FM",
+      "band": "FM",
+      "frequencyKhz": 88800
+    },
+    {
+      "id": "krasnoe-na-volge-46-radio-rossii-15956",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 89300
+    }
+  ]
+}

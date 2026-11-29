@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kazanskoe-73",
+    "name": "Казанское"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%B0%D0%B7%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%B5&obl=73"
+  },
+  "stations": [
+    {
+      "id": "kazanskoe-73-love-radio-16309",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 91400
+    },
+    {
+      "id": "kazanskoe-73-radio-vera-6301",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 100200
+    },
+    {
+      "id": "kazanskoe-73-semyorka-6249",
+      "name": "Семёрка",
+      "band": "FM",
+      "frequencyKhz": 102200
+    },
+    {
+      "id": "kazanskoe-73-radio-rossii-15523",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 104400
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "ulyanovsk-74",
+    "name": "Ульяновск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A3%D0%BB%D1%8C%D1%8F%D0%BD%D0%BE%D0%B2%D1%81%D0%BA&obl=74"
+  },
+  "stations": [
+    {
+      "id": "ulyanovsk-74-khit-fm-2869",
+      "name": "Хит FM",
+      "band": "FM",
+      "frequencyKhz": 87600
+    },
+    {
+      "id": "ulyanovsk-74-novoe-radio-2870",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 88800
+    },
+    {
+      "id": "ulyanovsk-74-radio-dacha-2871",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 89200
+    },
+    {
+      "id": "ulyanovsk-74-radio-rossii-2872",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 89600
+    },
+    {
+      "id": "ulyanovsk-74-detskoe-radio-2873",
+      "name": "Детское радио",
+      "band": "FM",
+      "frequencyKhz": 90000
+    },
+    {
+      "id": "ulyanovsk-74-radio-shanson-12885",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 90600
+    },
+    {
+      "id": "ulyanovsk-74-nrj-2874",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 91400
+    },
+    {
+      "id": "ulyanovsk-74-radio-gordost-13655",
+      "name": "Радио Гордость",
+      "band": "FM",
+      "frequencyKhz": 91800
+    },
+    {
+      "id": "ulyanovsk-74-radio-vera-16160",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 93600
+    },
+    {
+      "id": "ulyanovsk-74-radio-iskatel-16161",
+      "name": "Радио Искатель",
+      "band": "FM",
+      "frequencyKhz": 94100
+    },
+    {
+      "id": "ulyanovsk-74-radio-rodnykh-dorog-16823",
+      "name": "Радио Родных дорог",
+      "band": "FM",
+      "frequencyKhz": 94500
+    },
+    {
+      "id": "ulyanovsk-74-vesti-fm-15829",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 97300
+    },
+    {
+      "id": "ulyanovsk-74-yumor-fm-16824",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 98100
+    },
+    {
+      "id": "ulyanovsk-74-mayak-2875",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 100600
+    },
+    {
+      "id": "ulyanovsk-74-radio-russkiy-khit-12886",
+      "name": "Радио Русский хит",
+      "band": "FM",
+      "frequencyKhz": 101300
+    },
+    {
+      "id": "ulyanovsk-74-evropa-2876",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 101700
+    },
+    {
+      "id": "ulyanovsk-74-2kh2-radio-2877",
+      "name": "2х2 Радио",
+      "band": "FM",
+      "frequencyKhz": 102100
+    },
+    {
+      "id": "ulyanovsk-74-russkoe-radio-2879",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 103000
+    },
+    {
+      "id": "ulyanovsk-74-dorozhnoe-radio-2880",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 103500
+    },
+    {
+      "id": "ulyanovsk-74-ulyanovsk-fm-2881",
+      "name": "Ульяновск FM",
+      "band": "FM",
+      "frequencyKhz": 104200
+    },
+    {
+      "id": "ulyanovsk-74-avtoradio-2882",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 105000
+    },
+    {
+      "id": "ulyanovsk-74-retro-fm-2883",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 105500
+    },
+    {
+      "id": "ulyanovsk-74-love-radio-2884",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 106200
+    },
+    {
+      "id": "ulyanovsk-74-radio-mir-2885",
+      "name": "Радио Мир",
+      "band": "FM",
+      "frequencyKhz": 106600
+    }
+  ]
+}

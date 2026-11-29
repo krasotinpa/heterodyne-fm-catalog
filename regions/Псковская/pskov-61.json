@@ -1,0 +1,140 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "pskov-61",
+    "name": "Псков"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9F%D1%81%D0%BA%D0%BE%D0%B2&obl=61"
+  },
+  "stations": [
+    {
+      "id": "pskov-61-vesti-fm-11642",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 87700
+    },
+    {
+      "id": "pskov-61-serebryanyy-dozhd-11645",
+      "name": "Серебряный дождь",
+      "band": "FM",
+      "frequencyKhz": 88300
+    },
+    {
+      "id": "pskov-61-radio-vera-11647",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 88800
+    },
+    {
+      "id": "pskov-61-love-radio-15554",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 90300
+    },
+    {
+      "id": "pskov-61-radio-rekord-11650",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 90700
+    },
+    {
+      "id": "pskov-61-radio-rossii-11364",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 91100
+    },
+    {
+      "id": "pskov-61-retro-fm-11653",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 91500
+    },
+    {
+      "id": "pskov-61-radio-vanya-12281",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 100900
+    },
+    {
+      "id": "pskov-61-radio-dacha-153",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 101500
+    },
+    {
+      "id": "pskov-61-evropa-154",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 102100
+    },
+    {
+      "id": "pskov-61-radio-sputnik-155",
+      "name": "Радио Спутник",
+      "band": "FM",
+      "frequencyKhz": 102600
+    },
+    {
+      "id": "pskov-61-nashe-radio-156",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 103000
+    },
+    {
+      "id": "pskov-61-russkoe-radio-157",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 103400
+    },
+    {
+      "id": "pskov-61-mayak-158",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 104100
+    },
+    {
+      "id": "pskov-61-dfm-159",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 104600
+    },
+    {
+      "id": "pskov-61-nrj-160",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 105300
+    },
+    {
+      "id": "pskov-61-radio-rodnykh-dorog-161",
+      "name": "Радио Родных дорог",
+      "band": "FM",
+      "frequencyKhz": 105800
+    },
+    {
+      "id": "pskov-61-avtoradio-162",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 106300
+    },
+    {
+      "id": "pskov-61-radio-monte-karlo-163",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 106700
+    },
+    {
+      "id": "pskov-61-sedmoe-nebo-164",
+      "name": "Седьмое небо",
+      "band": "FM",
+      "frequencyKhz": 107100
+    },
+    {
+      "id": "pskov-61-dorozhnoe-radio-165",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 107600
+    }
+  ]
+}

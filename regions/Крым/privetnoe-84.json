@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "privetnoe-84",
+    "name": "Приветное"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82%D0%BD%D0%BE%D0%B5&obl=84"
+  },
+  "stations": [
+    {
+      "id": "privetnoe-84-radio-krym-14420",
+      "name": "Радио Крым",
+      "band": "FM",
+      "frequencyKhz": 91500
+    },
+    {
+      "id": "privetnoe-84-mayak-14419",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 101300
+    },
+    {
+      "id": "privetnoe-84-radio-more-14421",
+      "name": "Радио Море",
+      "band": "FM",
+      "frequencyKhz": 105800
+    }
+  ]
+}

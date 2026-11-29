@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "mayya-14",
+    "name": "Майя"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9C%D0%B0%D0%B9%D1%8F&obl=14"
+  },
+  "stations": [
+    {
+      "id": "mayya-14-radio-sakha-10733",
+      "name": "Радио Саха",
+      "band": "FM",
+      "frequencyKhz": 102800
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "abdulino-58",
+    "name": "Абдулино"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%90%D0%B1%D0%B4%D1%83%D0%BB%D0%B8%D0%BD%D0%BE&obl=58"
+  },
+  "stations": [
+    {
+      "id": "abdulino-58-planeta-fm-5411",
+      "name": "Планета FM",
+      "band": "FM",
+      "frequencyKhz": 103100
+    },
+    {
+      "id": "abdulino-58-radio-rossii-15176",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103700
+    }
+  ]
+}

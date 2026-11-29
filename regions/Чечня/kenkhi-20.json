@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kenkhi-20",
+    "name": "Кенхи"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%B5%D0%BD%D1%85%D0%B8&obl=20"
+  },
+  "stations": [
+    {
+      "id": "kenkhi-20-radio-rossii-9950",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 100000
+    },
+    {
+      "id": "kenkhi-20-mayak-9814",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 101300
+    }
+  ]
+}

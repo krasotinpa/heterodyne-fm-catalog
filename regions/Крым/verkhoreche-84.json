@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "verkhoreche-84",
+    "name": "Верхоречье"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%92%D0%B5%D1%80%D1%85%D0%BE%D1%80%D0%B5%D1%87%D1%8C%D0%B5&obl=84"
+  },
+  "stations": [
+    {
+      "id": "verkhoreche-84-radio-krym-13884",
+      "name": "Радио Крым",
+      "band": "FM",
+      "frequencyKhz": 102900
+    },
+    {
+      "id": "verkhoreche-84-radio-more-13871",
+      "name": "Радио Море",
+      "band": "FM",
+      "frequencyKhz": 103600
+    }
+  ]
+}

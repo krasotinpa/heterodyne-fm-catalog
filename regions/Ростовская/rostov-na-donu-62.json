@@ -1,0 +1,182 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "rostov-na-donu-62",
+    "name": "Ростов-на-Дону"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A0%D0%BE%D1%81%D1%82%D0%BE%D0%B2-%D0%BD%D0%B0-%D0%94%D0%BE%D0%BD%D1%83&obl=62"
+  },
+  "stations": [
+    {
+      "id": "rostov-na-donu-62-detskoe-radio-3692",
+      "name": "Детское радио",
+      "band": "FM",
+      "frequencyKhz": 88200
+    },
+    {
+      "id": "rostov-na-donu-62-radio-rossii-3694",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 89000
+    },
+    {
+      "id": "rostov-na-donu-62-radio-shanson-12167",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 89400
+    },
+    {
+      "id": "rostov-na-donu-62-radio-kp-12168",
+      "name": "Радио КП",
+      "band": "FM",
+      "frequencyKhz": 89800
+    },
+    {
+      "id": "rostov-na-donu-62-vesti-fm-13370",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 90200
+    },
+    {
+      "id": "rostov-na-donu-62-radio-mir-8065",
+      "name": "Радио Мир",
+      "band": "FM",
+      "frequencyKhz": 90600
+    },
+    {
+      "id": "rostov-na-donu-62-yumor-fm-3695",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 91200
+    },
+    {
+      "id": "rostov-na-donu-62-mayak-13216",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 91800
+    },
+    {
+      "id": "rostov-na-donu-62-nashe-radio-17005",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 92800
+    },
+    {
+      "id": "rostov-na-donu-62-radio-vera-16496",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 95700
+    },
+    {
+      "id": "rostov-na-donu-62-radio-russkiy-khit-17006",
+      "name": "Радио Русский хит",
+      "band": "FM",
+      "frequencyKhz": 96100
+    },
+    {
+      "id": "rostov-na-donu-62-relaks-fm-9780",
+      "name": "Релакс FM",
+      "band": "FM",
+      "frequencyKhz": 98500
+    },
+    {
+      "id": "rostov-na-donu-62-radio-sputnik-16711",
+      "name": "Радио Спутник",
+      "band": "FM",
+      "frequencyKhz": 99200
+    },
+    {
+      "id": "rostov-na-donu-62-biznes-fm-3696",
+      "name": "Бизнес FM",
+      "band": "FM",
+      "frequencyKhz": 100100
+    },
+    {
+      "id": "rostov-na-donu-62-fm-na-donu-3697",
+      "name": "ФМ-на Дону",
+      "band": "FM",
+      "frequencyKhz": 100700
+    },
+    {
+      "id": "rostov-na-donu-62-retro-fm-3698",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 101200
+    },
+    {
+      "id": "rostov-na-donu-62-love-radio-3699",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 101600
+    },
+    {
+      "id": "rostov-na-donu-62-dorozhnoe-radio-3700",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 102200
+    },
+    {
+      "id": "rostov-na-donu-62-russkoe-radio-3701",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 103000
+    },
+    {
+      "id": "rostov-na-donu-62-radio-dacha-3702",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 103300
+    },
+    {
+      "id": "rostov-na-donu-62-radio-monte-karlo-3703",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 103700
+    },
+    {
+      "id": "rostov-na-donu-62-avtoradio-3704",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 104100
+    },
+    {
+      "id": "rostov-na-donu-62-dfm-3705",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 104600
+    },
+    {
+      "id": "rostov-na-donu-62-like-fm-3706",
+      "name": "Like FM",
+      "band": "FM",
+      "frequencyKhz": 105100
+    },
+    {
+      "id": "rostov-na-donu-62-evropa-3707",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 105700
+    },
+    {
+      "id": "rostov-na-donu-62-nrj-8025",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 106600
+    },
+    {
+      "id": "rostov-na-donu-62-radio-gordost-3710",
+      "name": "Радио Гордость",
+      "band": "FM",
+      "frequencyKhz": 107100
+    },
+    {
+      "id": "rostov-na-donu-62-novoe-radio-3711",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 107500
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "gorodets-54",
+    "name": "Городец"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%93%D0%BE%D1%80%D0%BE%D0%B4%D0%B5%D1%86&obl=54"
+  },
+  "stations": [
+    {
+      "id": "gorodets-54-radio-r52-16202",
+      "name": "Радио Р52",
+      "band": "FM",
+      "frequencyKhz": 94300
+    }
+  ]
+}

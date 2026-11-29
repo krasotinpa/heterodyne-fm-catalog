@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "uglegorsk-66",
+    "name": "Углегорск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A3%D0%B3%D0%BB%D0%B5%D0%B3%D0%BE%D1%80%D1%81%D0%BA&obl=66"
+  },
+  "stations": [
+    {
+      "id": "uglegorsk-66-radio-astv-13324",
+      "name": "Радио АСТВ",
+      "band": "FM",
+      "frequencyKhz": 102300
+    },
+    {
+      "id": "uglegorsk-66-radio-rossii-14226",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 107500
+    }
+  ]
+}

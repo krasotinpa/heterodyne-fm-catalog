@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "khandyga-14",
+    "name": "Хандыга"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A5%D0%B0%D0%BD%D0%B4%D1%8B%D0%B3%D0%B0&obl=14"
+  },
+  "stations": [
+    {
+      "id": "khandyga-14-radio-sakha-10792",
+      "name": "Радио Саха",
+      "band": "FM",
+      "frequencyKhz": 102500
+    },
+    {
+      "id": "khandyga-14-radio-rossii-14749",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103100
+    },
+    {
+      "id": "khandyga-14-impuls-fm-14081",
+      "name": "Импульс FM",
+      "band": "FM",
+      "frequencyKhz": 103600
+    }
+  ]
+}

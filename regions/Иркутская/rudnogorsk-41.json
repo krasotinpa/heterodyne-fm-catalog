@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "rudnogorsk-41",
+    "name": "Рудногорск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A0%D1%83%D0%B4%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA&obl=41"
+  },
+  "stations": [
+    {
+      "id": "rudnogorsk-41-radio-rossii-14974",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 101000
+    }
+  ]
+}

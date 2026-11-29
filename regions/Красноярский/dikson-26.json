@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "dikson-26",
+    "name": "Диксон"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%94%D0%B8%D0%BA%D1%81%D0%BE%D0%BD&obl=26"
+  },
+  "stations": [
+    {
+      "id": "dikson-26-radio-rossii-10202",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 101000
+    }
+  ]
+}

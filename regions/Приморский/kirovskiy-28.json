@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kirovskiy-28",
+    "name": "Кировский"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%B8%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9&obl=28"
+  },
+  "stations": [
+    {
+      "id": "kirovskiy-28-primorskaya-volna-16635",
+      "name": "Приморская волна",
+      "band": "FM",
+      "frequencyKhz": 89200
+    }
+  ]
+}

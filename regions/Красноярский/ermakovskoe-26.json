@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "ermakovskoe-26",
+    "name": "Ермаковское"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%95%D1%80%D0%BC%D0%B0%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B5&obl=26"
+  },
+  "stations": [
+    {
+      "id": "ermakovskoe-26-radio-dacha-14611",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 101500
+    },
+    {
+      "id": "ermakovskoe-26-radio-iskatel-14610",
+      "name": "Радио Искатель",
+      "band": "FM",
+      "frequencyKhz": 104000
+    },
+    {
+      "id": "ermakovskoe-26-radio-rossii-12840",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 107400
+    }
+  ]
+}

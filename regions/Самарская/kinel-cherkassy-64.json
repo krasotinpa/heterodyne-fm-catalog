@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kinel-cherkassy-64",
+    "name": "Кинель-Черкассы"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%B8%D0%BD%D0%B5%D0%BB%D1%8C-%D0%A7%D0%B5%D1%80%D0%BA%D0%B0%D1%81%D1%81%D1%8B&obl=64"
+  },
+  "stations": [
+    {
+      "id": "kinel-cherkassy-64-radio-450-11793",
+      "name": "Радио 450",
+      "band": "FM",
+      "frequencyKhz": 105600
+    },
+    {
+      "id": "kinel-cherkassy-64-radio-vanya-11818",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 107100
+    },
+    {
+      "id": "kinel-cherkassy-64-radio-rossii-3249",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 107700
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "sebezh-61",
+    "name": "Себеж"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D0%B5%D0%B1%D0%B5%D0%B6&obl=61"
+  },
+  "stations": [
+    {
+      "id": "sebezh-61-dorozhnoe-radio-196",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 102400
+    },
+    {
+      "id": "sebezh-61-radio-rossii-8708",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103300
+    }
+  ]
+}

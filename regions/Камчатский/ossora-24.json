@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "ossora-24",
+    "name": "Оссора"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9E%D1%81%D1%81%D0%BE%D1%80%D0%B0&obl=24"
+  },
+  "stations": [
+    {
+      "id": "ossora-24-radio-rossii-14962",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102300
+    },
+    {
+      "id": "ossora-24-radio-kamchatka-17284",
+      "name": "Радио Камчатка",
+      "band": "FM",
+      "frequencyKhz": 105500
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "bolshie-varandy-20",
+    "name": "Большие Варанды"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%B8%D0%B5+%D0%92%D0%B0%D1%80%D0%B0%D0%BD%D0%B4%D1%8B&obl=20"
+  },
+  "stations": [
+    {
+      "id": "bolshie-varandy-20-radio-rossii-9464",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 100500
+    },
+    {
+      "id": "bolshie-varandy-20-mayak-9475",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 103200
+    }
+  ]
+}

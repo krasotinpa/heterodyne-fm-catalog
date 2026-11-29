@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kotelnich-45",
+    "name": "Котельнич"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%BE%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B8%D1%87&obl=45"
+  },
+  "stations": [
+    {
+      "id": "kotelnich-45-mariya-fm-2756",
+      "name": "Мария FM",
+      "band": "FM",
+      "frequencyKhz": 100000
+    },
+    {
+      "id": "kotelnich-45-dorozhnoe-radio-8749",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 100800
+    },
+    {
+      "id": "kotelnich-45-mechta-fm-2775",
+      "name": "Мечта FM",
+      "band": "FM",
+      "frequencyKhz": 101300
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "dedovichi-61",
+    "name": "Дедовичи"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%94%D0%B5%D0%B4%D0%BE%D0%B2%D0%B8%D1%87%D0%B8&obl=61"
+  },
+  "stations": [
+    {
+      "id": "dedovichi-61-radio-vanya-11385",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 98400
+    },
+    {
+      "id": "dedovichi-61-sedmoe-nebo-16964",
+      "name": "Седьмое небо",
+      "band": "FM",
+      "frequencyKhz": 100600
+    },
+    {
+      "id": "dedovichi-61-dorozhnoe-radio-174",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 102500
+    },
+    {
+      "id": "dedovichi-61-radio-rossii-177",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103600
+    }
+  ]
+}

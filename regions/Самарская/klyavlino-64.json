@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "klyavlino-64",
+    "name": "Клявлино"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%BB%D1%8F%D0%B2%D0%BB%D0%B8%D0%BD%D0%BE&obl=64"
+  },
+  "stations": [
+    {
+      "id": "klyavlino-64-radio-450-16277",
+      "name": "Радио 450",
+      "band": "FM",
+      "frequencyKhz": 98700
+    },
+    {
+      "id": "klyavlino-64-radio-rossii-12531",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 104400
+    }
+  ]
+}

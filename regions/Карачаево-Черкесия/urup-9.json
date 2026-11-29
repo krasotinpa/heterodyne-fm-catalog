@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "urup-9",
+    "name": "Уруп"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A3%D1%80%D1%83%D0%BF&obl=9"
+  },
+  "stations": [
+    {
+      "id": "urup-9-radio-rossii-15098",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 106500
+    }
+  ]
+}

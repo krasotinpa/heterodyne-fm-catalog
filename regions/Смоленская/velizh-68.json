@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "velizh-68",
+    "name": "Велиж"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%92%D0%B5%D0%BB%D0%B8%D0%B6&obl=68"
+  },
+  "stations": [
+    {
+      "id": "velizh-68-dorozhnoe-radio-266",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 88100
+    },
+    {
+      "id": "velizh-68-radio-rossii-15397",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 107400
+    }
+  ]
+}

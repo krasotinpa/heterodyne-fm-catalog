@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "achinsk-26",
+    "name": "Ачинск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%90%D1%87%D0%B8%D0%BD%D1%81%D0%BA&obl=26"
+  },
+  "stations": [
+    {
+      "id": "achinsk-26-nrj-7278",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 88000
+    },
+    {
+      "id": "achinsk-26-avtoradio-7279",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 88400
+    },
+    {
+      "id": "achinsk-26-evropa-7280",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 88800
+    },
+    {
+      "id": "achinsk-26-nashe-radio-12192",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 89200
+    },
+    {
+      "id": "achinsk-26-vesti-fm-7281",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 89600
+    },
+    {
+      "id": "achinsk-26-love-radio-12188",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 90000
+    },
+    {
+      "id": "achinsk-26-retro-fm-11605",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 90400
+    },
+    {
+      "id": "achinsk-26-mayak-16381",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 90800
+    },
+    {
+      "id": "achinsk-26-radio-dacha-10016",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 101100
+    },
+    {
+      "id": "achinsk-26-radio-iskatel-7282",
+      "name": "Радио Искатель",
+      "band": "FM",
+      "frequencyKhz": 102000
+    },
+    {
+      "id": "achinsk-26-radio-sibir-7283",
+      "name": "Радио Сибирь",
+      "band": "FM",
+      "frequencyKhz": 102500
+    },
+    {
+      "id": "achinsk-26-yumor-fm-7284",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 103000
+    },
+    {
+      "id": "achinsk-26-radio-rossii-10213",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 104000
+    },
+    {
+      "id": "achinsk-26-radio-rekord-7285",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 104400
+    },
+    {
+      "id": "achinsk-26-russkoe-radio-7286",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 105400
+    },
+    {
+      "id": "achinsk-26-comedy-radio-7287",
+      "name": "Comedy Radio",
+      "band": "FM",
+      "frequencyKhz": 106500
+    },
+    {
+      "id": "achinsk-26-dorozhnoe-radio-7288",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 107000
+    },
+    {
+      "id": "achinsk-26-khit-fm-11716",
+      "name": "Хит FM",
+      "band": "FM",
+      "frequencyKhz": 107400
+    },
+    {
+      "id": "achinsk-26-zhara-fm-12234",
+      "name": "Жара FM",
+      "band": "FM",
+      "frequencyKhz": 107900
+    }
+  ]
+}

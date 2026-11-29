@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "sonskoe-19",
+    "name": "Сонское"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D0%BE%D0%BD%D1%81%D0%BA%D0%BE%D0%B5&obl=19"
+  },
+  "stations": [
+    {
+      "id": "sonskoe-19-radio-rossii-15013",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 101800
+    }
+  ]
+}

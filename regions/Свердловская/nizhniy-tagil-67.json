@@ -1,0 +1,176 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "nizhniy-tagil-67",
+    "name": "Нижний Тагил"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9D%D0%B8%D0%B6%D0%BD%D0%B8%D0%B9+%D0%A2%D0%B0%D0%B3%D0%B8%D0%BB&obl=67"
+  },
+  "stations": [
+    {
+      "id": "nizhniy-tagil-67-kanal-voskresenie-16153",
+      "name": "Канал Воскресение",
+      "band": "FM",
+      "frequencyKhz": 92200
+    },
+    {
+      "id": "nizhniy-tagil-67-blagodat-fm-16859",
+      "name": "Благодать FM",
+      "band": "FM",
+      "frequencyKhz": 93800
+    },
+    {
+      "id": "nizhniy-tagil-67-radio-rossii-15893",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 94400
+    },
+    {
+      "id": "nizhniy-tagil-67-kanal-voskresenie-15683",
+      "name": "Канал Воскресение",
+      "band": "FM",
+      "frequencyKhz": 94900
+    },
+    {
+      "id": "nizhniy-tagil-67-nashe-radio-15684",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 95400
+    },
+    {
+      "id": "nizhniy-tagil-67-radio-rossii-14712",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 95800
+    },
+    {
+      "id": "nizhniy-tagil-67-novoe-radio-13909",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 96200
+    },
+    {
+      "id": "nizhniy-tagil-67-radio-kp-13910",
+      "name": "Радио КП",
+      "band": "FM",
+      "frequencyKhz": 96600
+    },
+    {
+      "id": "nizhniy-tagil-67-radio-vera-15141",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 97100
+    },
+    {
+      "id": "nizhniy-tagil-67-vesti-fm-14713",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 97500
+    },
+    {
+      "id": "nizhniy-tagil-67-yumor-fm-12559",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 98000
+    },
+    {
+      "id": "nizhniy-tagil-67-love-radio-12560",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 99200
+    },
+    {
+      "id": "nizhniy-tagil-67-mayak-5630",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 99600
+    },
+    {
+      "id": "nizhniy-tagil-67-dorozhnoe-radio-5631",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 100100
+    },
+    {
+      "id": "nizhniy-tagil-67-radio-si-5632",
+      "name": "Радио Си",
+      "band": "FM",
+      "frequencyKhz": 100500
+    },
+    {
+      "id": "nizhniy-tagil-67-radio-shanson-5633",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 101000
+    },
+    {
+      "id": "nizhniy-tagil-67-evropa-5634",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 101500
+    },
+    {
+      "id": "nizhniy-tagil-67-radio-maksimum-9508",
+      "name": "Радио Максимум",
+      "band": "FM",
+      "frequencyKhz": 102100
+    },
+    {
+      "id": "nizhniy-tagil-67-eko-radio-5635",
+      "name": "Эко Радио",
+      "band": "FM",
+      "frequencyKhz": 103000
+    },
+    {
+      "id": "nizhniy-tagil-67-kalina-krasnaya-10069",
+      "name": "Калина красная",
+      "band": "FM",
+      "frequencyKhz": 103600
+    },
+    {
+      "id": "nizhniy-tagil-67-radio-sibir-5637",
+      "name": "Радио Сибирь",
+      "band": "FM",
+      "frequencyKhz": 104200
+    },
+    {
+      "id": "nizhniy-tagil-67-russkoe-radio-5638",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 104700
+    },
+    {
+      "id": "nizhniy-tagil-67-comedy-radio-5639",
+      "name": "Comedy Radio",
+      "band": "FM",
+      "frequencyKhz": 105500
+    },
+    {
+      "id": "nizhniy-tagil-67-retro-fm-5640",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 106000
+    },
+    {
+      "id": "nizhniy-tagil-67-radio-vanya-9507",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 106400
+    },
+    {
+      "id": "nizhniy-tagil-67-avtoradio-5641",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 106800
+    },
+    {
+      "id": "nizhniy-tagil-67-radio-dacha-11826",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 107700
+    }
+  ]
+}

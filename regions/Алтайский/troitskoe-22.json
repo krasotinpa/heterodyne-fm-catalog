@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "troitskoe-22",
+    "name": "Троицкое"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A2%D1%80%D0%BE%D0%B8%D1%86%D0%BA%D0%BE%D0%B5&obl=22"
+  },
+  "stations": [
+    {
+      "id": "troitskoe-22-militseyskaya-volna-13856",
+      "name": "Милицейская волна",
+      "band": "FM",
+      "frequencyKhz": 101400
+    },
+    {
+      "id": "troitskoe-22-militseyskaya-volna-14116",
+      "name": "Милицейская волна",
+      "band": "FM",
+      "frequencyKhz": 104100
+    },
+    {
+      "id": "troitskoe-22-radio-rossii-13644",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 105100
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "glubokiy-32",
+    "name": "Глубокий"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%93%D0%BB%D1%83%D0%B1%D0%BE%D0%BA%D0%B8%D0%B9&obl=32"
+  },
+  "stations": [
+    {
+      "id": "glubokiy-32-radio-rossii-15224",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103300
+    }
+  ]
+}

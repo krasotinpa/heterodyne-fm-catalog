@@ -1,0 +1,188 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kemerovo-44",
+    "name": "Кемерово"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%B5%D0%BC%D0%B5%D1%80%D0%BE%D0%B2%D0%BE&obl=44"
+  },
+  "stations": [
+    {
+      "id": "kemerovo-44-radio-mir-7009",
+      "name": "Радио Мир",
+      "band": "FM",
+      "frequencyKhz": 87600
+    },
+    {
+      "id": "kemerovo-44-evropa-7010",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 88000
+    },
+    {
+      "id": "kemerovo-44-love-radio-12946",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 88400
+    },
+    {
+      "id": "kemerovo-44-dorozhnoe-radio-12947",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 88800
+    },
+    {
+      "id": "kemerovo-44-radio-dacha-10061",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 89200
+    },
+    {
+      "id": "kemerovo-44-radio-kp-11823",
+      "name": "Радио КП",
+      "band": "FM",
+      "frequencyKhz": 89800
+    },
+    {
+      "id": "kemerovo-44-novoe-radio-11616",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 90200
+    },
+    {
+      "id": "kemerovo-44-vesti-fm-7011",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 90600
+    },
+    {
+      "id": "kemerovo-44-kuzbass-fm-7012",
+      "name": "Кузбасс FM",
+      "band": "FM",
+      "frequencyKhz": 91000
+    },
+    {
+      "id": "kemerovo-44-serebryanyy-dozhd-7013",
+      "name": "Серебряный дождь",
+      "band": "FM",
+      "frequencyKhz": 91500
+    },
+    {
+      "id": "kemerovo-44-radio-rekord-16541",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 92100
+    },
+    {
+      "id": "kemerovo-44-like-fm-16542",
+      "name": "Like FM",
+      "band": "FM",
+      "frequencyKhz": 92700
+    },
+    {
+      "id": "kemerovo-44-radio-rossii-15897",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 93300
+    },
+    {
+      "id": "kemerovo-44-detskoe-radio-16505",
+      "name": "Детское радио",
+      "band": "FM",
+      "frequencyKhz": 93800
+    },
+    {
+      "id": "kemerovo-44-nrj-7014",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 100600
+    },
+    {
+      "id": "kemerovo-44-apeks-radio-7015",
+      "name": "Апекс-Радио",
+      "band": "FM",
+      "frequencyKhz": 101000
+    },
+    {
+      "id": "kemerovo-44-dfm-7016",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 101800
+    },
+    {
+      "id": "kemerovo-44-mayak-7017",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 102300
+    },
+    {
+      "id": "kemerovo-44-radio-vanya-7018",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 102800
+    },
+    {
+      "id": "kemerovo-44-radio-shanson-7019",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 103300
+    },
+    {
+      "id": "kemerovo-44-radio-rossii-13963",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103700
+    },
+    {
+      "id": "kemerovo-44-radio-vera-7020",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 104300
+    },
+    {
+      "id": "kemerovo-44-russkoe-radio-7021",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 104800
+    },
+    {
+      "id": "kemerovo-44-avtoradio-7022",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 105300
+    },
+    {
+      "id": "kemerovo-44-pi-fm-7023",
+      "name": "Пи FM",
+      "band": "FM",
+      "frequencyKhz": 105800
+    },
+    {
+      "id": "kemerovo-44-radio-gordost-7024",
+      "name": "Радио Гордость",
+      "band": "FM",
+      "frequencyKhz": 106200
+    },
+    {
+      "id": "kemerovo-44-nashe-radio-11824",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 106700
+    },
+    {
+      "id": "kemerovo-44-biznes-fm-7025",
+      "name": "Бизнес FM",
+      "band": "FM",
+      "frequencyKhz": 107300
+    },
+    {
+      "id": "kemerovo-44-retro-fm-7026",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 107900
+    }
+  ]
+}

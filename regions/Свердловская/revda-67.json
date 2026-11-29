@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "revda-67",
+    "name": "Ревда"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A0%D0%B5%D0%B2%D0%B4%D0%B0&obl=67"
+  },
+  "stations": [
+    {
+      "id": "revda-67-radio-mayyama-5549",
+      "name": "Радио Майяма",
+      "band": "FM",
+      "frequencyKhz": 94000
+    },
+    {
+      "id": "revda-67-radio-dacha-5550",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 94500
+    }
+  ]
+}

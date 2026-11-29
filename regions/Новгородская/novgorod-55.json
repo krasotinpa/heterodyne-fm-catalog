@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "novgorod-55",
+    "name": "Новгород"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9D%D0%BE%D0%B2%D0%B3%D0%BE%D1%80%D0%BE%D0%B4&obl=55"
+  },
+  "stations": [
+    {
+      "id": "novgorod-55-radio-iskatel-16668",
+      "name": "Радио Искатель",
+      "band": "FM",
+      "frequencyKhz": 87600
+    },
+    {
+      "id": "novgorod-55-khit-fm-16669",
+      "name": "Хит FM",
+      "band": "FM",
+      "frequencyKhz": 88100
+    },
+    {
+      "id": "novgorod-55-radio-rossii-14575",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 96000
+    },
+    {
+      "id": "novgorod-55-radio-7-11560",
+      "name": "Радио 7",
+      "band": "FM",
+      "frequencyKhz": 99400
+    },
+    {
+      "id": "novgorod-55-radio-rekord-13911",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 100000
+    },
+    {
+      "id": "novgorod-55-russkoe-radio-207",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 100400
+    },
+    {
+      "id": "novgorod-55-mayak-208",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 101200
+    },
+    {
+      "id": "novgorod-55-retro-fm-209",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 101800
+    },
+    {
+      "id": "novgorod-55-vesti-fm-13001",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 102200
+    },
+    {
+      "id": "novgorod-55-radio-53-210",
+      "name": "Радио 53",
+      "band": "FM",
+      "frequencyKhz": 102700
+    },
+    {
+      "id": "novgorod-55-evropa-211",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 103200
+    },
+    {
+      "id": "novgorod-55-avtoradio-212",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 103700
+    },
+    {
+      "id": "novgorod-55-nashe-radio-11583",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 104100
+    },
+    {
+      "id": "novgorod-55-radio-mir-9548",
+      "name": "Радио Мир",
+      "band": "FM",
+      "frequencyKhz": 104500
+    },
+    {
+      "id": "novgorod-55-love-radio-213",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 104900
+    },
+    {
+      "id": "novgorod-55-radio-monte-karlo-10277",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 105300
+    },
+    {
+      "id": "novgorod-55-dorozhnoe-radio-214",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 105700
+    },
+    {
+      "id": "novgorod-55-radio-zvezda-215",
+      "name": "Радио Звезда",
+      "band": "FM",
+      "frequencyKhz": 106200
+    },
+    {
+      "id": "novgorod-55-radio-vanya-216",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 106800
+    },
+    {
+      "id": "novgorod-55-radio-dacha-217",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 107700
+    }
+  ]
+}

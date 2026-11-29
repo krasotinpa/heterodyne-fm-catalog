@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "yar-18",
+    "name": "Яр"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%AF%D1%80&obl=18"
+  },
+  "stations": [
+    {
+      "id": "yar-18-russkoe-radio-12202",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 100500
+    },
+    {
+      "id": "yar-18-moya-udmurtiya-3018",
+      "name": "Моя Удмуртия",
+      "band": "FM",
+      "frequencyKhz": 101200
+    },
+    {
+      "id": "yar-18-radio-rossii-13690",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 106500
+    }
+  ]
+}

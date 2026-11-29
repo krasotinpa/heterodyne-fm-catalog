@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "onnes-14",
+    "name": "Оннес"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9E%D0%BD%D0%BD%D0%B5%D1%81&obl=14"
+  },
+  "stations": [
+    {
+      "id": "onnes-14-radio-sakha-10961",
+      "name": "Радио Саха",
+      "band": "FM",
+      "frequencyKhz": 101800
+    }
+  ]
+}

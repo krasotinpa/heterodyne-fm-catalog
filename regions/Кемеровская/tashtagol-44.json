@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "tashtagol-44",
+    "name": "Таштагол"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A2%D0%B0%D1%88%D1%82%D0%B0%D0%B3%D0%BE%D0%BB&obl=44"
+  },
+  "stations": [
+    {
+      "id": "tashtagol-44-radio-rossii-7142",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102800
+    },
+    {
+      "id": "tashtagol-44-radio-rekord-12325",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 104300
+    },
+    {
+      "id": "tashtagol-44-radio-shoriya-7143",
+      "name": "Радио Шория",
+      "band": "FM",
+      "frequencyKhz": 107500
+    }
+  ]
+}

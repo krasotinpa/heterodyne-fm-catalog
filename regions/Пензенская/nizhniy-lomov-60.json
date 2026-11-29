@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "nizhniy-lomov-60",
+    "name": "Нижний Ломов"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9D%D0%B8%D0%B6%D0%BD%D0%B8%D0%B9+%D0%9B%D0%BE%D0%BC%D0%BE%D0%B2&obl=60"
+  },
+  "stations": [
+    {
+      "id": "nizhniy-lomov-60-avtoradio-16644",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 87900
+    },
+    {
+      "id": "nizhniy-lomov-60-novoe-radio-16643",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 91000
+    },
+    {
+      "id": "nizhniy-lomov-60-radio-rekord-16688",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 98300
+    },
+    {
+      "id": "nizhniy-lomov-60-evropa-1836",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 100500
+    },
+    {
+      "id": "nizhniy-lomov-60-russkoe-radio-1837",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 102100
+    },
+    {
+      "id": "nizhniy-lomov-60-radio-dacha-16689",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 104500
+    }
+  ]
+}

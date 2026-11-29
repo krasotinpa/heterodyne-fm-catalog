@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "novyy-oskol-34",
+    "name": "Новый Оскол"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9D%D0%BE%D0%B2%D1%8B%D0%B9+%D0%9E%D1%81%D0%BA%D0%BE%D0%BB&obl=34"
+  },
+  "stations": [
+    {
+      "id": "novyy-oskol-34-radio-rus-2269",
+      "name": "Радио Русь",
+      "band": "FM",
+      "frequencyKhz": 91100
+    },
+    {
+      "id": "novyy-oskol-34-z-fm-16362",
+      "name": "Z-FM",
+      "band": "FM",
+      "frequencyKhz": 95200
+    },
+    {
+      "id": "novyy-oskol-34-marusya-fm-2270",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 101200
+    },
+    {
+      "id": "novyy-oskol-34-mir-belogorya-2268",
+      "name": "Мир Белогорья",
+      "band": "FM",
+      "frequencyKhz": 102000
+    },
+    {
+      "id": "novyy-oskol-34-radio-vanya-2267",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 105200
+    }
+  ]
+}

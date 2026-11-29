@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "samagaltay-17",
+    "name": "Самагалтай"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D0%B0%D0%BC%D0%B0%D0%B3%D0%B0%D0%BB%D1%82%D0%B0%D0%B9&obl=17"
+  },
+  "stations": [
+    {
+      "id": "samagaltay-17-golos-azii-13833",
+      "name": "Голос Азии",
+      "band": "FM",
+      "frequencyKhz": 101700
+    }
+  ]
+}

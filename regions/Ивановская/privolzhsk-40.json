@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "privolzhsk-40",
+    "name": "Приволжск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9F%D1%80%D0%B8%D0%B2%D0%BE%D0%BB%D0%B6%D1%81%D0%BA&obl=40"
+  },
+  "stations": [
+    {
+      "id": "privolzhsk-40-privolzhskaya-volna-2845",
+      "name": "Приволжская волна",
+      "band": "FM",
+      "frequencyKhz": 88100
+    }
+  ]
+}

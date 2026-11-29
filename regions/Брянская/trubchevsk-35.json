@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "trubchevsk-35",
+    "name": "Трубчевск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A2%D1%80%D1%83%D0%B1%D1%87%D0%B5%D0%B2%D1%81%D0%BA&obl=35"
+  },
+  "stations": [
+    {
+      "id": "trubchevsk-35-avtoradio-379",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 102400
+    },
+    {
+      "id": "trubchevsk-35-radio-dacha-378",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 102800
+    },
+    {
+      "id": "trubchevsk-35-dorozhnoe-radio-380",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 103800
+    },
+    {
+      "id": "trubchevsk-35-radio-rossii-15020",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 107400
+    }
+  ]
+}

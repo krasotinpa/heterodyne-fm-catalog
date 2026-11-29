@@ -1,0 +1,140 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "glazov-18",
+    "name": "Глазов"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%93%D0%BB%D0%B0%D0%B7%D0%BE%D0%B2&obl=18"
+  },
+  "stations": [
+    {
+      "id": "glazov-18-comedy-radio-13704",
+      "name": "Comedy Radio",
+      "band": "FM",
+      "frequencyKhz": 94900
+    },
+    {
+      "id": "glazov-18-like-fm-13705",
+      "name": "Like FM",
+      "band": "FM",
+      "frequencyKhz": 95300
+    },
+    {
+      "id": "glazov-18-dorozhnoe-radio-13746",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 96900
+    },
+    {
+      "id": "glazov-18-radio-vanya-13921",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 97300
+    },
+    {
+      "id": "glazov-18-dfm-13138",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 97700
+    },
+    {
+      "id": "glazov-18-nrj-8044",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 98100
+    },
+    {
+      "id": "glazov-18-yumor-fm-8081",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 98500
+    },
+    {
+      "id": "glazov-18-love-radio-11774",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 99000
+    },
+    {
+      "id": "glazov-18-russkoe-radio-2983",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 99900
+    },
+    {
+      "id": "glazov-18-avtoradio-2984",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 100300
+    },
+    {
+      "id": "glazov-18-nashe-radio-2985",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 100800
+    },
+    {
+      "id": "glazov-18-militseyskaya-volna-2973",
+      "name": "Милицейская волна",
+      "band": "FM",
+      "frequencyKhz": 101700
+    },
+    {
+      "id": "glazov-18-moya-udmurtiya-2986",
+      "name": "Моя Удмуртия",
+      "band": "FM",
+      "frequencyKhz": 102300
+    },
+    {
+      "id": "glazov-18-radio-dlya-dvoikh-2987",
+      "name": "Радио Для двоих",
+      "band": "FM",
+      "frequencyKhz": 102800
+    },
+    {
+      "id": "glazov-18-khit-fm-13139",
+      "name": "Хит FM",
+      "band": "FM",
+      "frequencyKhz": 103700
+    },
+    {
+      "id": "glazov-18-retro-fm-2988",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 105000
+    },
+    {
+      "id": "glazov-18-radio-dacha-2989",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 105400
+    },
+    {
+      "id": "glazov-18-evropa-16986",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 105800
+    },
+    {
+      "id": "glazov-18-radio-rekord-2990",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 106200
+    },
+    {
+      "id": "glazov-18-radio-monte-karlo-6755",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 106800
+    },
+    {
+      "id": "glazov-18-novoe-radio-13631",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 107700
+    }
+  ]
+}

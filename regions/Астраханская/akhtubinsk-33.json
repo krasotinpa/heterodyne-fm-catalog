@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "akhtubinsk-33",
+    "name": "Ахтубинск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%90%D1%85%D1%82%D1%83%D0%B1%D0%B8%D0%BD%D1%81%D0%BA&obl=33"
+  },
+  "stations": [
+    {
+      "id": "akhtubinsk-33-russkoe-radio-16783",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 88500
+    },
+    {
+      "id": "akhtubinsk-33-yuzhnaya-volna-14173",
+      "name": "Южная волна",
+      "band": "FM",
+      "frequencyKhz": 95900
+    },
+    {
+      "id": "akhtubinsk-33-avtoradio-3642",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 104800
+    }
+  ]
+}

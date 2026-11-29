@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "ubinskoe-56",
+    "name": "Убинское"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A3%D0%B1%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B5&obl=56"
+  },
+  "stations": [
+    {
+      "id": "ubinskoe-56-radio-54-14589",
+      "name": "Радио 54",
+      "band": "FM",
+      "frequencyKhz": 100200
+    },
+    {
+      "id": "ubinskoe-56-radio-rossii-14864",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 100600
+    }
+  ]
+}

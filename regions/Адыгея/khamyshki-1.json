@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "khamyshki-1",
+    "name": "Хамышки"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A5%D0%B0%D0%BC%D1%8B%D1%88%D0%BA%D0%B8&obl=1"
+  },
+  "stations": [
+    {
+      "id": "khamyshki-1-radio-rossii-15033",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 100900
+    }
+  ]
+}

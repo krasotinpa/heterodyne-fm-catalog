@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "levashi-5",
+    "name": "Леваши"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9B%D0%B5%D0%B2%D0%B0%D1%88%D0%B8&obl=5"
+  },
+  "stations": [
+    {
+      "id": "levashi-5-radio-assa-15837",
+      "name": "Радио Асса",
+      "band": "FM",
+      "frequencyKhz": 104200
+    }
+  ]
+}

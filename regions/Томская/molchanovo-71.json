@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "molchanovo-71",
+    "name": "Молчаново"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9C%D0%BE%D0%BB%D1%87%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE&obl=71"
+  },
+  "stations": [
+    {
+      "id": "molchanovo-71-radio-rossii-6624",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103200
+    },
+    {
+      "id": "molchanovo-71-radio-sibir-9517",
+      "name": "Радио Сибирь",
+      "band": "FM",
+      "frequencyKhz": 103700
+    }
+  ]
+}

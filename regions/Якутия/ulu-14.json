@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "ulu-14",
+    "name": "Улу"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A3%D0%BB%D1%83&obl=14"
+  },
+  "stations": [
+    {
+      "id": "ulu-14-radio-sakha-10841",
+      "name": "Радио Саха",
+      "band": "FM",
+      "frequencyKhz": 103000
+    }
+  ]
+}

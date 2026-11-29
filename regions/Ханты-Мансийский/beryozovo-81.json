@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "beryozovo-81",
+    "name": "Берёзово"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D0%B5%D1%80%D1%91%D0%B7%D0%BE%D0%B2%D0%BE&obl=81"
+  },
+  "stations": [
+    {
+      "id": "beryozovo-81-radio-rossii-14798",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102500
+    },
+    {
+      "id": "beryozovo-81-radio-yugra-9052",
+      "name": "Радио Югра",
+      "band": "FM",
+      "frequencyKhz": 104100
+    },
+    {
+      "id": "beryozovo-81-avtoradio-9056",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 105100
+    }
+  ]
+}

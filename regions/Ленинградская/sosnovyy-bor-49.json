@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "sosnovyy-bor-49",
+    "name": "Сосновый Бор"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D1%8B%D0%B9+%D0%91%D0%BE%D1%80&obl=49"
+  },
+  "stations": [
+    {
+      "id": "sosnovyy-bor-49-novoe-radio-13093",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 94700
+    },
+    {
+      "id": "sosnovyy-bor-49-radio-rodnykh-dorog-11262",
+      "name": "Радио Родных дорог",
+      "band": "FM",
+      "frequencyKhz": 96100
+    },
+    {
+      "id": "sosnovyy-bor-49-piter-fm-13636",
+      "name": "Питер FM",
+      "band": "FM",
+      "frequencyKhz": 96700
+    },
+    {
+      "id": "sosnovyy-bor-49-radio-nostalgie-14228",
+      "name": "Radio Nostalgie",
+      "band": "FM",
+      "frequencyKhz": 97400
+    },
+    {
+      "id": "sosnovyy-bor-49-russkoe-radio-16320",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 97900
+    },
+    {
+      "id": "sosnovyy-bor-49-dorozhnoe-radio-11282",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 98300
+    },
+    {
+      "id": "sosnovyy-bor-49-marusya-fm-13420",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 99400
+    },
+    {
+      "id": "sosnovyy-bor-49-evropa-16431",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 99900
+    },
+    {
+      "id": "sosnovyy-bor-49-radio-vanya-827",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 102600
+    },
+    {
+      "id": "sosnovyy-bor-49-baltiyskiy-bereg-828",
+      "name": "Балтийский берег",
+      "band": "FM",
+      "frequencyKhz": 103000
+    },
+    {
+      "id": "sosnovyy-bor-49-fresh-fm-829",
+      "name": "Fresh FM",
+      "band": "FM",
+      "frequencyKhz": 105000
+    }
+  ]
+}

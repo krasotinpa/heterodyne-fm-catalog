@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "armizonskoe-73",
+    "name": "Армизонское"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%90%D1%80%D0%BC%D0%B8%D0%B7%D0%BE%D0%BD%D1%81%D0%BA%D0%BE%D0%B5&obl=73"
+  },
+  "stations": [
+    {
+      "id": "armizonskoe-73-radio-rossii-15244",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 101800
+    },
+    {
+      "id": "armizonskoe-73-semyorka-6238",
+      "name": "Семёрка",
+      "band": "FM",
+      "frequencyKhz": 102300
+    },
+    {
+      "id": "armizonskoe-73-love-radio-6273",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 103900
+    }
+  ]
+}

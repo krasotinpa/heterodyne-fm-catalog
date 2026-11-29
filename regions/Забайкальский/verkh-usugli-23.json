@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "verkh-usugli-23",
+    "name": "Верх-Усугли"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%92%D0%B5%D1%80%D1%85-%D0%A3%D1%81%D1%83%D0%B3%D0%BB%D0%B8&obl=23"
+  },
+  "stations": [
+    {
+      "id": "verkh-usugli-23-radio-rossii-15209",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102700
+    }
+  ]
+}

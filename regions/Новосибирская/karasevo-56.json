@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "karasevo-56",
+    "name": "Карасево"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%B0%D1%80%D0%B0%D1%81%D0%B5%D0%B2%D0%BE&obl=56"
+  },
+  "stations": [
+    {
+      "id": "karasevo-56-radio-rossii-14862",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 104500
+    }
+  ]
+}

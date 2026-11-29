@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "dyogtevo-62",
+    "name": "Дёгтево"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%94%D1%91%D0%B3%D1%82%D0%B5%D0%B2%D0%BE&obl=62"
+  },
+  "stations": [
+    {
+      "id": "dyogtevo-62-avtoradio-9826",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 104100
+    }
+  ]
+}

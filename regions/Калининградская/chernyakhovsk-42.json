@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "chernyakhovsk-42",
+    "name": "Черняховск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A7%D0%B5%D1%80%D0%BD%D1%8F%D1%85%D0%BE%D0%B2%D1%81%D0%BA&obl=42"
+  },
+  "stations": [
+    {
+      "id": "chernyakhovsk-42-radio-rossii-15888",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 88200
+    },
+    {
+      "id": "chernyakhovsk-42-rodnoe-radio-17050",
+      "name": "Родное радио",
+      "band": "FM",
+      "frequencyKhz": 91800
+    },
+    {
+      "id": "chernyakhovsk-42-baltik-plyus-2474",
+      "name": "Балтик плюс",
+      "band": "FM",
+      "frequencyKhz": 97400
+    },
+    {
+      "id": "chernyakhovsk-42-voltazh-fm-2477",
+      "name": "Вольтаж FM",
+      "band": "FM",
+      "frequencyKhz": 101100
+    },
+    {
+      "id": "chernyakhovsk-42-evropa-11567",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 101700
+    },
+    {
+      "id": "chernyakhovsk-42-dorozhnoe-radio-12311",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 103000
+    },
+    {
+      "id": "chernyakhovsk-42-avtoradio-2478",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 103500
+    },
+    {
+      "id": "chernyakhovsk-42-love-radio-2479",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 104600
+    },
+    {
+      "id": "chernyakhovsk-42-radio-rodnykh-dorog-16889",
+      "name": "Радио Родных дорог",
+      "band": "FM",
+      "frequencyKhz": 105400
+    }
+  ]
+}

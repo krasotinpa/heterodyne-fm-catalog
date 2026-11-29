@@ -1,0 +1,176 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "ryazan-63",
+    "name": "Рязань"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A0%D1%8F%D0%B7%D0%B0%D0%BD%D1%8C&obl=63"
+  },
+  "stations": [
+    {
+      "id": "ryazan-63-radio-monte-karlo-16577",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 87500
+    },
+    {
+      "id": "ryazan-63-radio-kp-16578",
+      "name": "Радио КП",
+      "band": "FM",
+      "frequencyKhz": 92300
+    },
+    {
+      "id": "ryazan-63-tkr-fm-15458",
+      "name": "ТКР FM",
+      "band": "FM",
+      "frequencyKhz": 93200
+    },
+    {
+      "id": "ryazan-63-radio-gordost-13661",
+      "name": "Радио Гордость",
+      "band": "FM",
+      "frequencyKhz": 93900
+    },
+    {
+      "id": "ryazan-63-radio-zvezda-7634",
+      "name": "Радио Звезда",
+      "band": "FM",
+      "frequencyKhz": 95700
+    },
+    {
+      "id": "ryazan-63-detskoe-radio-12114",
+      "name": "Детское радио",
+      "band": "FM",
+      "frequencyKhz": 96100
+    },
+    {
+      "id": "ryazan-63-radio-dacha-12115",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 96500
+    },
+    {
+      "id": "ryazan-63-yumor-fm-10044",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 96900
+    },
+    {
+      "id": "ryazan-63-evropa-12567",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 97300
+    },
+    {
+      "id": "ryazan-63-vesti-fm-13202",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 97700
+    },
+    {
+      "id": "ryazan-63-pi-fm-13055",
+      "name": "Пи FM",
+      "band": "FM",
+      "frequencyKhz": 98100
+    },
+    {
+      "id": "ryazan-63-mayak-13378",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 99100
+    },
+    {
+      "id": "ryazan-63-radio-rossii-13203",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 99700
+    },
+    {
+      "id": "ryazan-63-love-radio-1203",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 100700
+    },
+    {
+      "id": "ryazan-63-dorozhnoe-radio-1204",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 101500
+    },
+    {
+      "id": "ryazan-63-avtoradio-1205",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 102000
+    },
+    {
+      "id": "ryazan-63-radio-vera-1206",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 102500
+    },
+    {
+      "id": "ryazan-63-like-fm-1207",
+      "name": "Like FM",
+      "band": "FM",
+      "frequencyKhz": 103200
+    },
+    {
+      "id": "ryazan-63-nrj-1208",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 104100
+    },
+    {
+      "id": "ryazan-63-novoe-radio-1209",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 104500
+    },
+    {
+      "id": "ryazan-63-radio-7-1210",
+      "name": "Радио 7",
+      "band": "FM",
+      "frequencyKhz": 105000
+    },
+    {
+      "id": "ryazan-63-radio-vanya-1211",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 105400
+    },
+    {
+      "id": "ryazan-63-radio-shanson-1212",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 105900
+    },
+    {
+      "id": "ryazan-63-radio-mir-7635",
+      "name": "Радио Мир",
+      "band": "FM",
+      "frequencyKhz": 106300
+    },
+    {
+      "id": "ryazan-63-retro-fm-1213",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 106700
+    },
+    {
+      "id": "ryazan-63-radio-rekord-1214",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 107200
+    },
+    {
+      "id": "ryazan-63-russkoe-radio-1215",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 107900
+    }
+  ]
+}

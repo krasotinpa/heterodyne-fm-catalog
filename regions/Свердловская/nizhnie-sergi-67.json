@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "nizhnie-sergi-67",
+    "name": "Нижние Серги"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9D%D0%B8%D0%B6%D0%BD%D0%B8%D0%B5+%D0%A1%D0%B5%D1%80%D0%B3%D0%B8&obl=67"
+  },
+  "stations": [
+    {
+      "id": "nizhnie-sergi-67-kanal-voskresenie-15738",
+      "name": "Канал Воскресение",
+      "band": "FM",
+      "frequencyKhz": 89000
+    },
+    {
+      "id": "nizhnie-sergi-67-radio-seybl-16333",
+      "name": "Радио Сейбл",
+      "band": "FM",
+      "frequencyKhz": 89400
+    },
+    {
+      "id": "nizhnie-sergi-67-volna-fm-8833",
+      "name": "Волна FM",
+      "band": "FM",
+      "frequencyKhz": 105500
+    },
+    {
+      "id": "nizhnie-sergi-67-radio-rossii-14716",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 105900
+    }
+  ]
+}

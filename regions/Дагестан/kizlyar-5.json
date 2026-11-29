@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kizlyar-5",
+    "name": "Кизляр"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%B8%D0%B7%D0%BB%D1%8F%D1%80&obl=5"
+  },
+  "stations": [
+    {
+      "id": "kizlyar-5-radio-rossii-4677",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 88300
+    },
+    {
+      "id": "kizlyar-5-vesti-fm-4678",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 88800
+    },
+    {
+      "id": "kizlyar-5-dialog-fm-11321",
+      "name": "Диалог FM",
+      "band": "FM",
+      "frequencyKhz": 101000
+    },
+    {
+      "id": "kizlyar-5-radio-rassvet-16686",
+      "name": "Радио Рассвет",
+      "band": "FM",
+      "frequencyKhz": 101400
+    },
+    {
+      "id": "kizlyar-5-radio-priboy-4649",
+      "name": "Радио Прибой",
+      "band": "FM",
+      "frequencyKhz": 101800
+    },
+    {
+      "id": "kizlyar-5-retro-fm-4650",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 102700
+    },
+    {
+      "id": "kizlyar-5-pi-fm-4651",
+      "name": "Пи FM",
+      "band": "FM",
+      "frequencyKhz": 103300
+    },
+    {
+      "id": "kizlyar-5-dorozhnoe-radio-4652",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 103800
+    },
+    {
+      "id": "kizlyar-5-radio-vatan-4680",
+      "name": "Радио Ватан",
+      "band": "FM",
+      "frequencyKhz": 104700
+    },
+    {
+      "id": "kizlyar-5-avtoradio-8806",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 105800
+    },
+    {
+      "id": "kizlyar-5-radio-dacha-4681",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 106400
+    },
+    {
+      "id": "kizlyar-5-russkoe-radio-12971",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 106800
+    }
+  ]
+}

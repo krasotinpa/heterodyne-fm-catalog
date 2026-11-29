@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "elets-50",
+    "name": "Елец"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%95%D0%BB%D0%B5%D1%86&obl=50"
+  },
+  "stations": [
+    {
+      "id": "elets-50-pervoe-setevoe-15290",
+      "name": "Первое Сетевое",
+      "band": "FM",
+      "frequencyKhz": 89300
+    },
+    {
+      "id": "elets-50-radio-vanya-15291",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 89700
+    },
+    {
+      "id": "elets-50-radio-rossii-11232",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 92200
+    },
+    {
+      "id": "elets-50-dorozhnoe-radio-17300",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 96400
+    },
+    {
+      "id": "elets-50-radio-dacha-17291",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 97600
+    },
+    {
+      "id": "elets-50-vesti-fm-15867",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 99600
+    },
+    {
+      "id": "elets-50-mayak-1980",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 101200
+    },
+    {
+      "id": "elets-50-marusya-fm-1981",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 101700
+    },
+    {
+      "id": "elets-50-top-radio-6709",
+      "name": "Топ Радио",
+      "band": "FM",
+      "frequencyKhz": 102400
+    },
+    {
+      "id": "elets-50-avtoradio-1983",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 103600
+    },
+    {
+      "id": "elets-50-evropa-1984",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 104100
+    },
+    {
+      "id": "elets-50-russkoe-radio-1985",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 105400
+    },
+    {
+      "id": "elets-50-retro-fm-1987",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 106700
+    },
+    {
+      "id": "elets-50-yumor-fm-1989",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 107700
+    }
+  ]
+}

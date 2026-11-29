@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "nizhniy-odes-11",
+    "name": "Нижний Одес"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9D%D0%B8%D0%B6%D0%BD%D0%B8%D0%B9+%D0%9E%D0%B4%D0%B5%D1%81&obl=11"
+  },
+  "stations": [
+    {
+      "id": "nizhniy-odes-11-radio-rossii-14786",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102700
+    },
+    {
+      "id": "nizhniy-odes-11-dorozhnoe-radio-16820",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 103200
+    }
+  ]
+}

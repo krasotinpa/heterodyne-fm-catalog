@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "talitsa-67",
+    "name": "Талица"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A2%D0%B0%D0%BB%D0%B8%D1%86%D0%B0&obl=67"
+  },
+  "stations": [
+    {
+      "id": "talitsa-67-russkoe-radio-11041",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 92000
+    },
+    {
+      "id": "talitsa-67-radio-rossii-14746",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 98900
+    },
+    {
+      "id": "talitsa-67-volna-fm-5557",
+      "name": "Волна FM",
+      "band": "FM",
+      "frequencyKhz": 100300
+    },
+    {
+      "id": "talitsa-67-radio-shanson-5564",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 101900
+    },
+    {
+      "id": "talitsa-67-kanal-voskresenie-15576",
+      "name": "Канал Воскресение",
+      "band": "FM",
+      "frequencyKhz": 105000
+    },
+    {
+      "id": "talitsa-67-radio-dacha-5579",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 106800
+    }
+  ]
+}

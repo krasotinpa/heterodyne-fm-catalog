@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "polevskoy-67",
+    "name": "Полевской"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9F%D0%BE%D0%BB%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B9&obl=67"
+  },
+  "stations": [
+    {
+      "id": "polevskoy-67-radio-rodnykh-dorog-16737",
+      "name": "Радио Родных дорог",
+      "band": "FM",
+      "frequencyKhz": 90400
+    },
+    {
+      "id": "polevskoy-67-radio-rossii-14740",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 91100
+    },
+    {
+      "id": "polevskoy-67-kanal-voskresenie-15739",
+      "name": "Канал Воскресение",
+      "band": "FM",
+      "frequencyKhz": 96600
+    },
+    {
+      "id": "polevskoy-67-volna-fm-5572",
+      "name": "Волна FM",
+      "band": "FM",
+      "frequencyKhz": 102800
+    },
+    {
+      "id": "polevskoy-67-avtoradio-5573",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 103400
+    },
+    {
+      "id": "polevskoy-67-love-radio-7156",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 105300
+    },
+    {
+      "id": "polevskoy-67-radio-dacha-12223",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 107400
+    },
+    {
+      "id": "polevskoy-67-interra-fm-7623",
+      "name": "Интерра FM",
+      "band": "FM",
+      "frequencyKhz": 107900
+    }
+  ]
+}

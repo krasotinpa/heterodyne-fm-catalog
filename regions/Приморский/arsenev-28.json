@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "arsenev-28",
+    "name": "Арсеньев"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%90%D1%80%D1%81%D0%B5%D0%BD%D1%8C%D0%B5%D0%B2&obl=28"
+  },
+  "stations": [
+    {
+      "id": "arsenev-28-primorskaya-volna-16638",
+      "name": "Приморская волна",
+      "band": "FM",
+      "frequencyKhz": 88900
+    },
+    {
+      "id": "arsenev-28-25-region-16672",
+      "name": "25 регион",
+      "band": "FM",
+      "frequencyKhz": 94100
+    },
+    {
+      "id": "arsenev-28-nashe-radio-11623",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 95800
+    },
+    {
+      "id": "arsenev-28-evropa-12304",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 98900
+    },
+    {
+      "id": "arsenev-28-radio-rossii-15153",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 99600
+    },
+    {
+      "id": "arsenev-28-radio-shanson-12152",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 101100
+    },
+    {
+      "id": "arsenev-28-love-radio-14539",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 101700
+    },
+    {
+      "id": "arsenev-28-novoe-radio-8374",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 102100
+    },
+    {
+      "id": "arsenev-28-avtoradio-8375",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 102800
+    },
+    {
+      "id": "arsenev-28-russkoe-radio-8376",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 104100
+    },
+    {
+      "id": "arsenev-28-vladivostok-fm-8377",
+      "name": "Владивосток FM",
+      "band": "FM",
+      "frequencyKhz": 104600
+    },
+    {
+      "id": "arsenev-28-dfm-11432",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 107500
+    }
+  ]
+}

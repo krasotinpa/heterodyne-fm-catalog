@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "gukovo-62",
+    "name": "Гуково"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%93%D1%83%D0%BA%D0%BE%D0%B2%D0%BE&obl=62"
+  },
+  "stations": [
+    {
+      "id": "gukovo-62-fm-na-donu-3770",
+      "name": "ФМ-на Дону",
+      "band": "FM",
+      "frequencyKhz": 103900
+    },
+    {
+      "id": "gukovo-62-avtoradio-11750",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 104900
+    }
+  ]
+}

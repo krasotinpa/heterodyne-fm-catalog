@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "remontnoe-62",
+    "name": "Ремонтное"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A0%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%D0%BD%D0%BE%D0%B5&obl=62"
+  },
+  "stations": [
+    {
+      "id": "remontnoe-62-fm-na-donu-3835",
+      "name": "ФМ-на Дону",
+      "band": "FM",
+      "frequencyKhz": 102500
+    }
+  ]
+}

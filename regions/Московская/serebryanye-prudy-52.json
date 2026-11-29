@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "serebryanye-prudy-52",
+    "name": "Серебряные Пруды"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D0%B5%D1%80%D0%B5%D0%B1%D1%80%D1%8F%D0%BD%D1%8B%D0%B5+%D0%9F%D1%80%D1%83%D0%B4%D1%8B&obl=52"
+  },
+  "stations": [
+    {
+      "id": "serebryanye-prudy-52-radio-dacha-16796",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 93500
+    },
+    {
+      "id": "serebryanye-prudy-52-russkoe-radio-15840",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 98900
+    },
+    {
+      "id": "serebryanye-prudy-52-avtoradio-1547",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 102200
+    },
+    {
+      "id": "serebryanye-prudy-52-radio-rodnykh-dorog-14267",
+      "name": "Радио Родных дорог",
+      "band": "FM",
+      "frequencyKhz": 105100
+    },
+    {
+      "id": "serebryanye-prudy-52-radio-rossii-1552",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 107700
+    }
+  ]
+}

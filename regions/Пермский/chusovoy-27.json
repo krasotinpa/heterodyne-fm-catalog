@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "chusovoy-27",
+    "name": "Чусовой"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A7%D1%83%D1%81%D0%BE%D0%B2%D0%BE%D0%B9&obl=27"
+  },
+  "stations": [
+    {
+      "id": "chusovoy-27-marusya-fm-11970",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 90000
+    },
+    {
+      "id": "chusovoy-27-bolid-fm-10759",
+      "name": "Болид FM",
+      "band": "FM",
+      "frequencyKhz": 90900
+    },
+    {
+      "id": "chusovoy-27-radio-rossii-15401",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 91500
+    },
+    {
+      "id": "chusovoy-27-yumor-fm-16603",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 100400
+    },
+    {
+      "id": "chusovoy-27-sol-fm-4978",
+      "name": "Соль FM",
+      "band": "FM",
+      "frequencyKhz": 100900
+    },
+    {
+      "id": "chusovoy-27-radio-dacha-12157",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 101300
+    },
+    {
+      "id": "chusovoy-27-dorozhnoe-radio-4979",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 101800
+    },
+    {
+      "id": "chusovoy-27-dfm-4983",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 103900
+    },
+    {
+      "id": "chusovoy-27-russkoe-radio-4985",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 104400
+    },
+    {
+      "id": "chusovoy-27-radio-7-6318",
+      "name": "Радио 7?",
+      "band": "FM",
+      "frequencyKhz": 106500
+    },
+    {
+      "id": "chusovoy-27-love-radio-14023",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 106900
+    },
+    {
+      "id": "chusovoy-27-avtoradio-16108",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 107500
+    }
+  ]
+}

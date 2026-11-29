@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "chapaevsk-64",
+    "name": "Чапаевск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A7%D0%B0%D0%BF%D0%B0%D0%B5%D0%B2%D1%81%D0%BA&obl=64"
+  },
+  "stations": [
+    {
+      "id": "chapaevsk-64-chapaevskiy-gostinyy-dvor-3279",
+      "name": "Чапаевский гостиный двор",
+      "band": "FM",
+      "frequencyKhz": 94800
+    },
+    {
+      "id": "chapaevsk-64-radio-rossii-12524",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 100700
+    }
+  ]
+}

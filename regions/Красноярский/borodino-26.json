@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "borodino-26",
+    "name": "Бородино"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D0%BE%D1%80%D0%BE%D0%B4%D0%B8%D0%BD%D0%BE&obl=26"
+  },
+  "stations": [
+    {
+      "id": "borodino-26-radio-rossii-7292",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 101800
+    },
+    {
+      "id": "borodino-26-radio-rossii-15997",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 107600
+    }
+  ]
+}

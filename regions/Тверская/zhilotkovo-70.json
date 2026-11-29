@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "zhilotkovo-70",
+    "name": "Жилотково"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%96%D0%B8%D0%BB%D0%BE%D1%82%D0%BA%D0%BE%D0%B2%D0%BE&obl=70"
+  },
+  "stations": [
+    {
+      "id": "zhilotkovo-70-radio-avtodor-14233",
+      "name": "Радио Автодор",
+      "band": "FM",
+      "frequencyKhz": 90900
+    },
+    {
+      "id": "zhilotkovo-70-radio-avtodor-14236",
+      "name": "Радио Автодор",
+      "band": "FM",
+      "frequencyKhz": 107900
+    }
+  ]
+}

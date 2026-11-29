@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "shvedchiki-35",
+    "name": "Шведчики"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A8%D0%B2%D0%B5%D0%B4%D1%87%D0%B8%D0%BA%D0%B8&obl=35"
+  },
+  "stations": [
+    {
+      "id": "shvedchiki-35-radio-rossii-345",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 104200
+    },
+    {
+      "id": "shvedchiki-35-dorozhnoe-radio-13083",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 104700
+    }
+  ]
+}

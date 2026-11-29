@@ -1,0 +1,146 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "sevastopol-85",
+    "name": "Севастополь"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D0%B5%D0%B2%D0%B0%D1%81%D1%82%D0%BE%D0%BF%D0%BE%D0%BB%D1%8C&obl=85"
+  },
+  "stations": [
+    {
+      "id": "sevastopol-85-radio-dzhaz-15420",
+      "name": "Радио Джаз",
+      "band": "FM",
+      "frequencyKhz": 87700
+    },
+    {
+      "id": "sevastopol-85-radio-zvezda-14282",
+      "name": "Радио Звезда",
+      "band": "FM",
+      "frequencyKhz": 88300
+    },
+    {
+      "id": "sevastopol-85-radio-dacha-15421",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 89100
+    },
+    {
+      "id": "sevastopol-85-kazak-fm-15419",
+      "name": "Казак FM",
+      "band": "FM",
+      "frequencyKhz": 89500
+    },
+    {
+      "id": "sevastopol-85-dorozhnoe-radio-15422",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 89900
+    },
+    {
+      "id": "sevastopol-85-radio-more-13768",
+      "name": "Радио Море",
+      "band": "FM",
+      "frequencyKhz": 90400
+    },
+    {
+      "id": "sevastopol-85-vesti-fm-14281",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 90800
+    },
+    {
+      "id": "sevastopol-85-radio-krym-13798",
+      "name": "Радио Крым",
+      "band": "FM",
+      "frequencyKhz": 91300
+    },
+    {
+      "id": "sevastopol-85-radio-maksimum-15423",
+      "name": "Радио Максимум",
+      "band": "FM",
+      "frequencyKhz": 91700
+    },
+    {
+      "id": "sevastopol-85-radio-orfey-16943",
+      "name": "Радио Орфей",
+      "band": "FM",
+      "frequencyKhz": 98500
+    },
+    {
+      "id": "sevastopol-85-evropa-15424",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 100800
+    },
+    {
+      "id": "sevastopol-85-radio-shanson-15425",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 101500
+    },
+    {
+      "id": "sevastopol-85-sevastopol-fm-14280",
+      "name": "Севастополь FM",
+      "band": "FM",
+      "frequencyKhz": 102000
+    },
+    {
+      "id": "sevastopol-85-avtoradio-15426",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 102800
+    },
+    {
+      "id": "sevastopol-85-nashe-radio-15427",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 103300
+    },
+    {
+      "id": "sevastopol-85-radio-vera-14283",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 103700
+    },
+    {
+      "id": "sevastopol-85-russkoe-radio-15428",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 104500
+    },
+    {
+      "id": "sevastopol-85-retro-fm-15429",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 105000
+    },
+    {
+      "id": "sevastopol-85-radio-sputnik-14284",
+      "name": "Радио Спутник",
+      "band": "FM",
+      "frequencyKhz": 105600
+    },
+    {
+      "id": "sevastopol-85-yumor-fm-15430",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 106400
+    },
+    {
+      "id": "sevastopol-85-radio-7-14628",
+      "name": "Радио 7",
+      "band": "FM",
+      "frequencyKhz": 107000
+    },
+    {
+      "id": "sevastopol-85-radio-kp-15431",
+      "name": "Радио КП",
+      "band": "FM",
+      "frequencyKhz": 107700
+    }
+  ]
+}

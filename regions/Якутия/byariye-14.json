@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "byariye-14",
+    "name": "Бярийе"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D1%8F%D1%80%D0%B8%D0%B9%D0%B5&obl=14"
+  },
+  "stations": [
+    {
+      "id": "byariye-14-radio-sakha-10923",
+      "name": "Радио Саха",
+      "band": "FM",
+      "frequencyKhz": 102400
+    }
+  ]
+}

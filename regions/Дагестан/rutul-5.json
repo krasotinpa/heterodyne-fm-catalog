@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "rutul-5",
+    "name": "Рутул"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A0%D1%83%D1%82%D1%83%D0%BB&obl=5"
+  },
+  "stations": [
+    {
+      "id": "rutul-5-dialog-fm-16403",
+      "name": "Диалог FM",
+      "band": "FM",
+      "frequencyKhz": 100000
+    }
+  ]
+}

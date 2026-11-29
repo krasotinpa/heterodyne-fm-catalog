@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "lempino-81",
+    "name": "Лемпино"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9B%D0%B5%D0%BC%D0%BF%D0%B8%D0%BD%D0%BE&obl=81"
+  },
+  "stations": [
+    {
+      "id": "lempino-81-radio-yugra-8976",
+      "name": "Радио Югра",
+      "band": "FM",
+      "frequencyKhz": 101100
+    },
+    {
+      "id": "lempino-81-love-radio-8972",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 103100
+    }
+  ]
+}

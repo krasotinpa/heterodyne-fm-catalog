@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "vizinga-11",
+    "name": "Визинга"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%92%D0%B8%D0%B7%D0%B8%D0%BD%D0%B3%D0%B0&obl=11"
+  },
+  "stations": [
+    {
+      "id": "vizinga-11-radio-dacha-16834",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 94400
+    },
+    {
+      "id": "vizinga-11-radio-rossii-14784",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 100500
+    },
+    {
+      "id": "vizinga-11-dorozhnoe-radio-16951",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 102000
+    },
+    {
+      "id": "vizinga-11-radio-vanya-15531",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 103600
+    }
+  ]
+}

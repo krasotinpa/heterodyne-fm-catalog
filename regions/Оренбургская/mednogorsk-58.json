@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "mednogorsk-58",
+    "name": "Медногорск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9C%D0%B5%D0%B4%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA&obl=58"
+  },
+  "stations": [
+    {
+      "id": "mednogorsk-58-avtoradio-13072",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 94500
+    },
+    {
+      "id": "mednogorsk-58-radio-khit-13186",
+      "name": "Радио Хит",
+      "band": "FM",
+      "frequencyKhz": 96500
+    },
+    {
+      "id": "mednogorsk-58-radio-vanya-13073",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 100500
+    }
+  ]
+}

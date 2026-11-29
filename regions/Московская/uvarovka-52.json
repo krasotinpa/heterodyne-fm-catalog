@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "uvarovka-52",
+    "name": "Уваровка"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A3%D0%B2%D0%B0%D1%80%D0%BE%D0%B2%D0%BA%D0%B0&obl=52"
+  },
+  "stations": [
+    {
+      "id": "uvarovka-52-dorozhnoe-radio-1516",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 91400
+    },
+    {
+      "id": "uvarovka-52-radio-rodnykh-dorog-14268",
+      "name": "Радио Родных дорог",
+      "band": "FM",
+      "frequencyKhz": 102600
+    },
+    {
+      "id": "uvarovka-52-retro-fm-10163",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 104400
+    },
+    {
+      "id": "uvarovka-52-avtoradio-1528",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 105500
+    }
+  ]
+}

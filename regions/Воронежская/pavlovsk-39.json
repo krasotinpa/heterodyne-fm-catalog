@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "pavlovsk-39",
+    "name": "Павловск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9F%D0%B0%D0%B2%D0%BB%D0%BE%D0%B2%D1%81%D0%BA&obl=39"
+  },
+  "stations": [
+    {
+      "id": "pavlovsk-39-novoe-radio-5449",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 102200
+    },
+    {
+      "id": "pavlovsk-39-radio-rossii-15513",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102700
+    },
+    {
+      "id": "pavlovsk-39-nashe-radio-8680",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 104000
+    },
+    {
+      "id": "pavlovsk-39-radio-107-13266",
+      "name": "Радио 107",
+      "band": "FM",
+      "frequencyKhz": 107700
+    }
+  ]
+}

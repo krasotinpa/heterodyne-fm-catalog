@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "leninsk-kuznetskiy-44",
+    "name": "Ленинск-Кузнецкий"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D1%81%D0%BA-%D0%9A%D1%83%D0%B7%D0%BD%D0%B5%D1%86%D0%BA%D0%B8%D0%B9&obl=44"
+  },
+  "stations": [
+    {
+      "id": "leninsk-kuznetskiy-44-yumor-fm-8040",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 87800
+    },
+    {
+      "id": "leninsk-kuznetskiy-44-radio-shanson-7103",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 88200
+    },
+    {
+      "id": "leninsk-kuznetskiy-44-russkoe-radio-14134",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 90000
+    },
+    {
+      "id": "leninsk-kuznetskiy-44-dorozhnoe-radio-7105",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 90400
+    },
+    {
+      "id": "leninsk-kuznetskiy-44-khit-fm-7107",
+      "name": "Хит FM",
+      "band": "FM",
+      "frequencyKhz": 99300
+    },
+    {
+      "id": "leninsk-kuznetskiy-44-radio-rossii-7110",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103800
+    },
+    {
+      "id": "leninsk-kuznetskiy-44-dfm-7113",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 106600
+    },
+    {
+      "id": "leninsk-kuznetskiy-44-radio-maksimum-7114",
+      "name": "Радио Максимум",
+      "band": "FM",
+      "frequencyKhz": 107600
+    }
+  ]
+}

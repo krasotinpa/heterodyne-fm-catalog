@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "ust-ishim-57",
+    "name": "Усть-Ишим"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A3%D1%81%D1%82%D1%8C-%D0%98%D1%88%D0%B8%D0%BC&obl=57"
+  },
+  "stations": [
+    {
+      "id": "ust-ishim-57-radio-monte-karlo-6110",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 102100
+    },
+    {
+      "id": "ust-ishim-57-radio-rossii-14992",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102600
+    }
+  ]
+}

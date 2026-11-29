@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "orlinoe-85",
+    "name": "Орлиное"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9E%D1%80%D0%BB%D0%B8%D0%BD%D0%BE%D0%B5&obl=85"
+  },
+  "stations": [
+    {
+      "id": "orlinoe-85-radio-more-16483",
+      "name": "Радио Море",
+      "band": "FM",
+      "frequencyKhz": 90400
+    },
+    {
+      "id": "orlinoe-85-radio-krym-16488",
+      "name": "Радио Крым",
+      "band": "FM",
+      "frequencyKhz": 91300
+    }
+  ]
+}

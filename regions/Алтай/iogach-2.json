@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "iogach-2",
+    "name": "Иогач"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%98%D0%BE%D0%B3%D0%B0%D1%87&obl=2"
+  },
+  "stations": [
+    {
+      "id": "iogach-2-radio-rossii-14343",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 101500
+    }
+  ]
+}

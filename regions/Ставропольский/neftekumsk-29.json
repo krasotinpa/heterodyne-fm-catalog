@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "neftekumsk-29",
+    "name": "Нефтекумск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9D%D0%B5%D1%84%D1%82%D0%B5%D0%BA%D1%83%D0%BC%D1%81%D0%BA&obl=29"
+  },
+  "stations": [
+    {
+      "id": "neftekumsk-29-radio-vera-4825",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 100400
+    },
+    {
+      "id": "neftekumsk-29-svoyo-fm-4826",
+      "name": "Своё FM",
+      "band": "FM",
+      "frequencyKhz": 100800
+    },
+    {
+      "id": "neftekumsk-29-novoe-radio-4835",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 102100
+    },
+    {
+      "id": "neftekumsk-29-dorozhnoe-radio-4830",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 104400
+    },
+    {
+      "id": "neftekumsk-29-marusya-fm-14552",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 105000
+    },
+    {
+      "id": "neftekumsk-29-radio-rossii-4831",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 106300
+    },
+    {
+      "id": "neftekumsk-29-radio-tochka-14286",
+      "name": "Радио Точка",
+      "band": "FM",
+      "frequencyKhz": 107900
+    }
+  ]
+}

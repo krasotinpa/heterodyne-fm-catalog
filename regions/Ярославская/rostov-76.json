@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "rostov-76",
+    "name": "Ростов"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A0%D0%BE%D1%81%D1%82%D0%BE%D0%B2&obl=76"
+  },
+  "stations": [
+    {
+      "id": "rostov-76-radio-rossii-12915",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 106100
+    }
+  ]
+}

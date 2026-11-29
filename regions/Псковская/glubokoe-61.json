@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "glubokoe-61",
+    "name": "Глубокое"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%93%D0%BB%D1%83%D0%B1%D0%BE%D0%BA%D0%BE%D0%B5&obl=61"
+  },
+  "stations": [
+    {
+      "id": "glubokoe-61-radio-rodnykh-dorog-17123",
+      "name": "Радио Родных дорог",
+      "band": "FM",
+      "frequencyKhz": 96800
+    },
+    {
+      "id": "glubokoe-61-radio-vanya-11384",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 97500
+    },
+    {
+      "id": "glubokoe-61-radio-rossii-170",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 101900
+    },
+    {
+      "id": "glubokoe-61-sedmoe-nebo-16966",
+      "name": "Седьмое небо",
+      "band": "FM",
+      "frequencyKhz": 105400
+    }
+  ]
+}

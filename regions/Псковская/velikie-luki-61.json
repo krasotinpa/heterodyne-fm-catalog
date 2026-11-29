@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "velikie-luki-61",
+    "name": "Великие Луки"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%B8%D0%B5+%D0%9B%D1%83%D0%BA%D0%B8&obl=61"
+  },
+  "stations": [
+    {
+      "id": "velikie-luki-61-dorozhnoe-radio-65",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 87600
+    },
+    {
+      "id": "velikie-luki-61-nashe-radio-66",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 88300
+    },
+    {
+      "id": "velikie-luki-61-comedy-radio-68",
+      "name": "Comedy Radio",
+      "band": "FM",
+      "frequencyKhz": 90000
+    },
+    {
+      "id": "velikie-luki-61-radio-dacha-69",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 90500
+    },
+    {
+      "id": "velikie-luki-61-piter-fm-70",
+      "name": "Питер FM",
+      "band": "FM",
+      "frequencyKhz": 91000
+    },
+    {
+      "id": "velikie-luki-61-like-fm-71",
+      "name": "Like FM",
+      "band": "FM",
+      "frequencyKhz": 91500
+    },
+    {
+      "id": "velikie-luki-61-radio-shokolad-16394",
+      "name": "Радио Шоколад",
+      "band": "FM",
+      "frequencyKhz": 93500
+    },
+    {
+      "id": "velikie-luki-61-radio-monte-karlo-15454",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 100400
+    },
+    {
+      "id": "velikie-luki-61-love-radio-72",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 100900
+    },
+    {
+      "id": "velikie-luki-61-russkoe-radio-73",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 101600
+    },
+    {
+      "id": "velikie-luki-61-marusya-fm-74",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 102200
+    },
+    {
+      "id": "velikie-luki-61-radio-kp-75",
+      "name": "Радио КП",
+      "band": "FM",
+      "frequencyKhz": 102600
+    },
+    {
+      "id": "velikie-luki-61-evropa-76",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 103400
+    },
+    {
+      "id": "velikie-luki-61-radio-rossii-77",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103800
+    },
+    {
+      "id": "velikie-luki-61-retro-fm-78",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 104500
+    },
+    {
+      "id": "velikie-luki-61-radio-vanya-79",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 105200
+    },
+    {
+      "id": "velikie-luki-61-nrj-80",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 105700
+    },
+    {
+      "id": "velikie-luki-61-avtoradio-81",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 106100
+    },
+    {
+      "id": "velikie-luki-61-radio-rodnykh-dorog-82",
+      "name": "Радио Родных дорог",
+      "band": "FM",
+      "frequencyKhz": 106800
+    },
+    {
+      "id": "velikie-luki-61-novoe-radio-84",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 107900
+    }
+  ]
+}

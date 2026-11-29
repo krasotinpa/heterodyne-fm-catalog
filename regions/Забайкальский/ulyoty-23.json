@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "ulyoty-23",
+    "name": "Улёты"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A3%D0%BB%D1%91%D1%82%D1%8B&obl=23"
+  },
+  "stations": [
+    {
+      "id": "ulyoty-23-radio-sibir-13640",
+      "name": "Радио Сибирь",
+      "band": "FM",
+      "frequencyKhz": 102800
+    },
+    {
+      "id": "ulyoty-23-radio-rossii-15036",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103200
+    }
+  ]
+}

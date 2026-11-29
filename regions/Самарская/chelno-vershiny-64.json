@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "chelno-vershiny-64",
+    "name": "Челно-Вершины"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A7%D0%B5%D0%BB%D0%BD%D0%BE-%D0%92%D0%B5%D1%80%D1%88%D0%B8%D0%BD%D1%8B&obl=64"
+  },
+  "stations": [
+    {
+      "id": "chelno-vershiny-64-radio-450-16279",
+      "name": "Радио 450",
+      "band": "FM",
+      "frequencyKhz": 101700
+    },
+    {
+      "id": "chelno-vershiny-64-radio-rossii-12594",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103500
+    }
+  ]
+}

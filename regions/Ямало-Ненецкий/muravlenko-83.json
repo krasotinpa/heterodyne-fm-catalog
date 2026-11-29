@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "muravlenko-83",
+    "name": "Муравленко"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9C%D1%83%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%BA%D0%BE&obl=83"
+  },
+  "stations": [
+    {
+      "id": "muravlenko-83-detskoe-radio-14632",
+      "name": "Детское радио",
+      "band": "FM",
+      "frequencyKhz": 101300
+    },
+    {
+      "id": "muravlenko-83-avtoradio-11178",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 102200
+    },
+    {
+      "id": "muravlenko-83-dfm-10047",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 102700
+    },
+    {
+      "id": "muravlenko-83-russkoe-radio-9292",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 103500
+    },
+    {
+      "id": "muravlenko-83-radio-rossii-12278",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 104700
+    },
+    {
+      "id": "muravlenko-83-love-radio-9293",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 105100
+    },
+    {
+      "id": "muravlenko-83-evropa-9294",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 106700
+    }
+  ]
+}

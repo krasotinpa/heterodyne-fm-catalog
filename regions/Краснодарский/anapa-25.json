@@ -1,0 +1,188 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "anapa-25",
+    "name": "Анапа"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%90%D0%BD%D0%B0%D0%BF%D0%B0&obl=25"
+  },
+  "stations": [
+    {
+      "id": "anapa-25-radio-rekord-13409",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 87500
+    },
+    {
+      "id": "anapa-25-rok-n-roll-fm-13500",
+      "name": "Рок-н-Ролл FM",
+      "band": "FM",
+      "frequencyKhz": 87900
+    },
+    {
+      "id": "anapa-25-radio-dacha-12604",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 88300
+    },
+    {
+      "id": "anapa-25-radio-kp-14177",
+      "name": "Радио КП",
+      "band": "FM",
+      "frequencyKhz": 89500
+    },
+    {
+      "id": "anapa-25-love-radio-13699",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 90000
+    },
+    {
+      "id": "anapa-25-radio-vera-17009",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 90500
+    },
+    {
+      "id": "anapa-25-dorozhnoe-radio-4013",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 90900
+    },
+    {
+      "id": "anapa-25-vesti-fm-4014",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 91400
+    },
+    {
+      "id": "anapa-25-khit-fm-4015",
+      "name": "Хит FM",
+      "band": "FM",
+      "frequencyKhz": 92300
+    },
+    {
+      "id": "anapa-25-nrj-11659",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 92900
+    },
+    {
+      "id": "anapa-25-radio-shokolad-11467",
+      "name": "Радио Шоколад",
+      "band": "FM",
+      "frequencyKhz": 93300
+    },
+    {
+      "id": "anapa-25-like-fm-12299",
+      "name": "Like FM",
+      "band": "FM",
+      "frequencyKhz": 93700
+    },
+    {
+      "id": "anapa-25-relaks-fm-11466",
+      "name": "Релакс FM",
+      "band": "FM",
+      "frequencyKhz": 94500
+    },
+    {
+      "id": "anapa-25-chistaya-volna-14181",
+      "name": "Чистая волна",
+      "band": "FM",
+      "frequencyKhz": 94900
+    },
+    {
+      "id": "anapa-25-biznes-fm-11734",
+      "name": "Бизнес FM",
+      "band": "FM",
+      "frequencyKhz": 95500
+    },
+    {
+      "id": "anapa-25-novoe-radio-6747",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 96500
+    },
+    {
+      "id": "anapa-25-retro-fm-12347",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 97400
+    },
+    {
+      "id": "anapa-25-marusya-fm-4016",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 98300
+    },
+    {
+      "id": "anapa-25-nashe-radio-4017",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 99000
+    },
+    {
+      "id": "anapa-25-radio-107-4018",
+      "name": "Радио 107",
+      "band": "FM",
+      "frequencyKhz": 99400
+    },
+    {
+      "id": "anapa-25-radio-monte-karlo-12746",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 100100
+    },
+    {
+      "id": "anapa-25-radio-mir-13193",
+      "name": "Радио Мир",
+      "band": "FM",
+      "frequencyKhz": 101200
+    },
+    {
+      "id": "anapa-25-evropa-4020",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 102800
+    },
+    {
+      "id": "anapa-25-yumor-fm-4021",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 103300
+    },
+    {
+      "id": "anapa-25-radio-anapa-4022",
+      "name": "Радио Анапа",
+      "band": "FM",
+      "frequencyKhz": 104500
+    },
+    {
+      "id": "anapa-25-radio-russkiy-khit-4023",
+      "name": "Радио Русский хит",
+      "band": "FM",
+      "frequencyKhz": 105500
+    },
+    {
+      "id": "anapa-25-avtoradio-4024",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 105900
+    },
+    {
+      "id": "anapa-25-dfm-14223",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 106500
+    },
+    {
+      "id": "anapa-25-russkoe-radio-4025",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 106900
+    }
+  ]
+}

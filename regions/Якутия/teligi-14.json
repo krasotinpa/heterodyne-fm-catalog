@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "teligi-14",
+    "name": "Телиги"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A2%D0%B5%D0%BB%D0%B8%D0%B3%D0%B8&obl=14"
+  },
+  "stations": [
+    {
+      "id": "teligi-14-radio-sakha-10973",
+      "name": "Радио Саха",
+      "band": "FM",
+      "frequencyKhz": 100400
+    }
+  ]
+}

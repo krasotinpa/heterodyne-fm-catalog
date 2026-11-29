@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "eyik-14",
+    "name": "Эйик"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%AD%D0%B9%D0%B8%D0%BA&obl=14"
+  },
+  "stations": [
+    {
+      "id": "eyik-14-radio-sakha-10790",
+      "name": "Радио Саха",
+      "band": "FM",
+      "frequencyKhz": 103000
+    }
+  ]
+}

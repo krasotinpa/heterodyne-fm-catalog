@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "shuya-40",
+    "name": "Шуя"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A8%D1%83%D1%8F&obl=40"
+  },
+  "stations": [
+    {
+      "id": "shuya-40-radio-zvezda-1022",
+      "name": "Радио Звезда",
+      "band": "FM",
+      "frequencyKhz": 87700
+    },
+    {
+      "id": "shuya-40-radio-rekord-1023",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 88200
+    },
+    {
+      "id": "shuya-40-retro-fm-16373",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 90200
+    },
+    {
+      "id": "shuya-40-evropa-16402",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 91300
+    },
+    {
+      "id": "shuya-40-radio-dacha-16781",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 92800
+    },
+    {
+      "id": "shuya-40-radio-rodnykh-dorog-16549",
+      "name": "Радио Родных дорог",
+      "band": "FM",
+      "frequencyKhz": 95900
+    },
+    {
+      "id": "shuya-40-russkoe-radio-16439",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 96300
+    },
+    {
+      "id": "shuya-40-dfm-16739",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 98600
+    },
+    {
+      "id": "shuya-40-love-radio-6322",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 105700
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "peldozha-10",
+    "name": "Пелдожа"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9F%D0%B5%D0%BB%D0%B4%D0%BE%D0%B6%D0%B0&obl=10"
+  },
+  "stations": [
+    {
+      "id": "peldozha-10-dorozhnoe-radio-469",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 100700
+    }
+  ]
+}

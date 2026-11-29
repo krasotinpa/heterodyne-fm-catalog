@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "udomlya-70",
+    "name": "Удомля"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A3%D0%B4%D0%BE%D0%BC%D0%BB%D1%8F&obl=70"
+  },
+  "stations": [
+    {
+      "id": "udomlya-70-avtoradio-7158",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 91500
+    },
+    {
+      "id": "udomlya-70-radio-rossii-15395",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 100900
+    },
+    {
+      "id": "udomlya-70-radio-rekord-10250",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 102300
+    },
+    {
+      "id": "udomlya-70-love-radio-922",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 104000
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kozhevnikovo-71",
+    "name": "Кожевниково"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%BE%D0%B6%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D0%BE&obl=71"
+  },
+  "stations": [
+    {
+      "id": "kozhevnikovo-71-radio-sibir-10036",
+      "name": "Радио Сибирь",
+      "band": "FM",
+      "frequencyKhz": 104800
+    },
+    {
+      "id": "kozhevnikovo-71-radio-rossii-15473",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 105200
+    }
+  ]
+}

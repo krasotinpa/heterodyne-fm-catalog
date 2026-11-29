@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kuybyshevo-84",
+    "name": "Куйбышево"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D1%83%D0%B9%D0%B1%D1%8B%D1%88%D0%B5%D0%B2%D0%BE&obl=84"
+  },
+  "stations": [
+    {
+      "id": "kuybyshevo-84-radio-more-13775",
+      "name": "Радио Море",
+      "band": "FM",
+      "frequencyKhz": 101000
+    },
+    {
+      "id": "kuybyshevo-84-radio-krym-13793",
+      "name": "Радио Крым",
+      "band": "FM",
+      "frequencyKhz": 103500
+    }
+  ]
+}

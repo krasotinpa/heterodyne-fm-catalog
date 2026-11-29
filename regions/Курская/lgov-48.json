@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "lgov-48",
+    "name": "Льгов"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9B%D1%8C%D0%B3%D0%BE%D0%B2&obl=48"
+  },
+  "stations": [
+    {
+      "id": "lgov-48-radio-rossii-2119",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 98600
+    },
+    {
+      "id": "lgov-48-nashe-radio-14622",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 100000
+    },
+    {
+      "id": "lgov-48-radio-kurs-2120",
+      "name": "Радио Курс",
+      "band": "FM",
+      "frequencyKhz": 101800
+    }
+  ]
+}

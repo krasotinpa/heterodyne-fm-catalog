@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "atyurevo-13",
+    "name": "Атюрьево"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%90%D1%82%D1%8E%D1%80%D1%8C%D0%B5%D0%B2%D0%BE&obl=13"
+  },
+  "stations": [
+    {
+      "id": "atyurevo-13-radio-rossii-5454",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 106000
+    }
+  ]
+}

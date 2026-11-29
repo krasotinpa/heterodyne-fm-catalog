@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "leninogorsk-16",
+    "name": "Лениногорск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA&obl=16"
+  },
+  "stations": [
+    {
+      "id": "leninogorsk-16-radio-rossii-5467",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 99900
+    },
+    {
+      "id": "leninogorsk-16-radio-bolgar-3104",
+      "name": "Радио Болгар",
+      "band": "FM",
+      "frequencyKhz": 102100
+    }
+  ]
+}

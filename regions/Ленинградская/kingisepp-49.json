@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kingisepp-49",
+    "name": "Кингисепп"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%B8%D0%BD%D0%B3%D0%B8%D1%81%D0%B5%D0%BF%D0%BF&obl=49"
+  },
+  "stations": [
+    {
+      "id": "kingisepp-49-radio-vanya-725",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 87800
+    },
+    {
+      "id": "kingisepp-49-kingisepp-segodnya-728",
+      "name": "Кингисепп сегодня",
+      "band": "FM",
+      "frequencyKhz": 90200
+    },
+    {
+      "id": "kingisepp-49-novoe-radio-729",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 90800
+    },
+    {
+      "id": "kingisepp-49-radio-kp-11237",
+      "name": "Радио КП",
+      "band": "FM",
+      "frequencyKhz": 92700
+    },
+    {
+      "id": "kingisepp-49-fresh-fm-11264",
+      "name": "Fresh FM",
+      "band": "FM",
+      "frequencyKhz": 96500
+    },
+    {
+      "id": "kingisepp-49-radio-rodnykh-dorog-14255",
+      "name": "Радио Родных дорог",
+      "band": "FM",
+      "frequencyKhz": 99800
+    },
+    {
+      "id": "kingisepp-49-avtoradio-732",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 100300
+    },
+    {
+      "id": "kingisepp-49-red-fm-733",
+      "name": "RED FM",
+      "band": "FM",
+      "frequencyKhz": 101300
+    },
+    {
+      "id": "kingisepp-49-dorozhnoe-radio-735",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 104200
+    },
+    {
+      "id": "kingisepp-49-evropa-16239",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 105200
+    },
+    {
+      "id": "kingisepp-49-piter-fm-737",
+      "name": "Питер FM",
+      "band": "FM",
+      "frequencyKhz": 106200
+    },
+    {
+      "id": "kingisepp-49-vesti-fm-738",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 106700
+    },
+    {
+      "id": "kingisepp-49-radio-rekord-739",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 107100
+    }
+  ]
+}

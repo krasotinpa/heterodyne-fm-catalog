@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "bagan-56",
+    "name": "Баган"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D0%B0%D0%B3%D0%B0%D0%BD&obl=56"
+  },
+  "stations": [
+    {
+      "id": "bagan-56-radio-54-6379",
+      "name": "Радио 54",
+      "band": "FM",
+      "frequencyKhz": 103100
+    },
+    {
+      "id": "bagan-56-radio-rossii-15676",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 105700
+    }
+  ]
+}

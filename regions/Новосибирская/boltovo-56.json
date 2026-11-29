@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "boltovo-56",
+    "name": "Болтово"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D0%BE%D0%BB%D1%82%D0%BE%D0%B2%D0%BE&obl=56"
+  },
+  "stations": [
+    {
+      "id": "boltovo-56-radio-rossii-14895",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103300
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "dyatkovo-35",
+    "name": "Дятьково"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%94%D1%8F%D1%82%D1%8C%D0%BA%D0%BE%D0%B2%D0%BE&obl=35"
+  },
+  "stations": [
+    {
+      "id": "dyatkovo-35-sol-fm-16401",
+      "name": "Соль FM",
+      "band": "FM",
+      "frequencyKhz": 93600
+    },
+    {
+      "id": "dyatkovo-35-radio-rekord-13592",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 103200
+    }
+  ]
+}

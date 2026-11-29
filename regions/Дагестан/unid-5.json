@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "unid-5",
+    "name": "Населённый пункт не указан"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=unid&obl=5"
+  },
+  "stations": [
+    {
+      "id": "unid-5-radio-strana-gor-4626",
+      "name": "Радио Страна гор",
+      "band": "FM",
+      "frequencyKhz": 106200
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "yakutsk-14",
+    "name": "Якутск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%AF%D0%BA%D1%83%D1%82%D1%81%D0%BA&obl=14"
+  },
+  "stations": [
+    {
+      "id": "yakutsk-14-vesti-fm-15281",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 87500
+    },
+    {
+      "id": "yakutsk-14-radio-vera-14680",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 87900
+    },
+    {
+      "id": "yakutsk-14-radio-dacha-14681",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 88300
+    },
+    {
+      "id": "yakutsk-14-mayak-13363",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 89700
+    },
+    {
+      "id": "yakutsk-14-radio-dlya-dvoikh-12169",
+      "name": "Радио Для двоих",
+      "band": "FM",
+      "frequencyKhz": 90100
+    },
+    {
+      "id": "yakutsk-14-dfm-12170",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 90500
+    },
+    {
+      "id": "yakutsk-14-love-radio-10680",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 90900
+    },
+    {
+      "id": "yakutsk-14-like-fm-17117",
+      "name": "Like FM",
+      "band": "FM",
+      "frequencyKhz": 92100
+    },
+    {
+      "id": "yakutsk-14-detskoe-radio-16520",
+      "name": "Детское радио",
+      "band": "FM",
+      "frequencyKhz": 99700
+    },
+    {
+      "id": "yakutsk-14-avtoradio-10682",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 101100
+    },
+    {
+      "id": "yakutsk-14-evropa-10684",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 102500
+    },
+    {
+      "id": "yakutsk-14-radio-viktoriya-10685",
+      "name": "Радио Виктория",
+      "band": "FM",
+      "frequencyKhz": 103100
+    },
+    {
+      "id": "yakutsk-14-radio-sputnik-10686",
+      "name": "Радио Спутник",
+      "band": "FM",
+      "frequencyKhz": 103600
+    },
+    {
+      "id": "yakutsk-14-dorozhnoe-radio-10687",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 104000
+    },
+    {
+      "id": "yakutsk-14-viktoriya-sakha-10688",
+      "name": "Виктория-Саха",
+      "band": "FM",
+      "frequencyKhz": 104500
+    },
+    {
+      "id": "yakutsk-14-radio-rossii-13048",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 104900
+    },
+    {
+      "id": "yakutsk-14-nashe-radio-10695",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 105300
+    },
+    {
+      "id": "yakutsk-14-stv-radio-10689",
+      "name": "СТВ-Радио",
+      "band": "FM",
+      "frequencyKhz": 105700
+    },
+    {
+      "id": "yakutsk-14-russkoe-radio-10690",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 106100
+    },
+    {
+      "id": "yakutsk-14-lena-radio-10691",
+      "name": "Лена Радио",
+      "band": "FM",
+      "frequencyKhz": 106500
+    },
+    {
+      "id": "yakutsk-14-radio-sakha-10692",
+      "name": "Радио Саха",
+      "band": "FM",
+      "frequencyKhz": 107100
+    },
+    {
+      "id": "yakutsk-14-retro-fm-10693",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 107600
+    }
+  ]
+}

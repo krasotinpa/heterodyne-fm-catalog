@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kotovo-37",
+    "name": "Котово"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%BE%D1%82%D0%BE%D0%B2%D0%BE&obl=37"
+  },
+  "stations": [
+    {
+      "id": "kotovo-37-novaya-volna-17059",
+      "name": "Новая волна",
+      "band": "FM",
+      "frequencyKhz": 89800
+    },
+    {
+      "id": "kotovo-37-avtoradio-3495",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 103400
+    },
+    {
+      "id": "kotovo-37-kotovo-fm-13743",
+      "name": "Котово FM",
+      "band": "FM",
+      "frequencyKhz": 106400
+    }
+  ]
+}

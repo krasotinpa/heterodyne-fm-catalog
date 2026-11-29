@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "rossosh-39",
+    "name": "Россошь"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A0%D0%BE%D1%81%D1%81%D0%BE%D1%88%D1%8C&obl=39"
+  },
+  "stations": [
+    {
+      "id": "rossosh-39-vesti-fm-16545",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 93800
+    },
+    {
+      "id": "rossosh-39-radio-rossii-13423",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 100800
+    },
+    {
+      "id": "rossosh-39-avtoradio-2359",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 101400
+    },
+    {
+      "id": "rossosh-39-elit-fm-2360",
+      "name": "Элит FM",
+      "band": "FM",
+      "frequencyKhz": 103000
+    },
+    {
+      "id": "rossosh-39-russkoe-radio-2361",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 103800
+    },
+    {
+      "id": "rossosh-39-radio-vanya-2362",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 104400
+    },
+    {
+      "id": "rossosh-39-evropa-8685",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 105300
+    },
+    {
+      "id": "rossosh-39-kanal-melodiya-voronezh-2366",
+      "name": "Канал Мелодия - Воронеж",
+      "band": "FM",
+      "frequencyKhz": 107000
+    },
+    {
+      "id": "rossosh-39-dorozhnoe-radio-2368",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 107800
+    }
+  ]
+}

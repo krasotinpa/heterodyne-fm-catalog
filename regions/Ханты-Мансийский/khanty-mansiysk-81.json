@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "khanty-mansiysk-81",
+    "name": "Ханты-Мансийск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A5%D0%B0%D0%BD%D1%82%D1%8B-%D0%9C%D0%B0%D0%BD%D1%81%D0%B8%D0%B9%D1%81%D0%BA&obl=81"
+  },
+  "stations": [
+    {
+      "id": "khanty-mansiysk-81-radio-rossii-15346",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 88300
+    },
+    {
+      "id": "khanty-mansiysk-81-mayak-15436",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 101200
+    },
+    {
+      "id": "khanty-mansiysk-81-radio-kp-8866",
+      "name": "Радио КП",
+      "band": "FM",
+      "frequencyKhz": 101600
+    },
+    {
+      "id": "khanty-mansiysk-81-serebryanyy-dozhd-11167",
+      "name": "Серебряный дождь",
+      "band": "FM",
+      "frequencyKhz": 102000
+    },
+    {
+      "id": "khanty-mansiysk-81-avtoradio-8867",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 102400
+    },
+    {
+      "id": "khanty-mansiysk-81-russkoe-radio-8868",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 102900
+    },
+    {
+      "id": "khanty-mansiysk-81-khit-fm-8869",
+      "name": "Хит FM",
+      "band": "FM",
+      "frequencyKhz": 103600
+    },
+    {
+      "id": "khanty-mansiysk-81-evropa-8870",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 104100
+    },
+    {
+      "id": "khanty-mansiysk-81-radio-dacha-8871",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 104800
+    },
+    {
+      "id": "khanty-mansiysk-81-dorozhnoe-radio-8872",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 105300
+    },
+    {
+      "id": "khanty-mansiysk-81-nashe-radio-9859",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 106000
+    },
+    {
+      "id": "khanty-mansiysk-81-radio-yugra-8873",
+      "name": "Радио Югра",
+      "band": "FM",
+      "frequencyKhz": 106600
+    },
+    {
+      "id": "khanty-mansiysk-81-radio-vera-14355",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 107100
+    }
+  ]
+}

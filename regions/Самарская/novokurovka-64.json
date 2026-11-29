@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "novokurovka-64",
+    "name": "Новокуровка"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9D%D0%BE%D0%B2%D0%BE%D0%BA%D1%83%D1%80%D0%BE%D0%B2%D0%BA%D0%B0&obl=64"
+  },
+  "stations": [
+    {
+      "id": "novokurovka-64-radio-450-15935",
+      "name": "Радио 450",
+      "band": "FM",
+      "frequencyKhz": 97200
+    },
+    {
+      "id": "novokurovka-64-radio-rossii-12535",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 105500
+    }
+  ]
+}

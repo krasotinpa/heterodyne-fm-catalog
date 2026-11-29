@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "reftinskiy-67",
+    "name": "Рефтинский"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A0%D0%B5%D1%84%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9&obl=67"
+  },
+  "stations": [
+    {
+      "id": "reftinskiy-67-radio-si-12498",
+      "name": "Радио Си",
+      "band": "FM",
+      "frequencyKhz": 104700
+    }
+  ]
+}

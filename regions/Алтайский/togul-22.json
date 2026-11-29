@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "togul-22",
+    "name": "Тогул"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A2%D0%BE%D0%B3%D1%83%D0%BB&obl=22"
+  },
+  "stations": [
+    {
+      "id": "togul-22-radio-rossii-13554",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 104200
+    }
+  ]
+}

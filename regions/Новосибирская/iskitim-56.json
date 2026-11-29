@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "iskitim-56",
+    "name": "Искитим"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%98%D1%81%D0%BA%D0%B8%D1%82%D0%B8%D0%BC&obl=56"
+  },
+  "stations": [
+    {
+      "id": "iskitim-56-radio-rossii-16241",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 87500
+    },
+    {
+      "id": "iskitim-56-radio-rossii-8732",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 104200
+    }
+  ]
+}

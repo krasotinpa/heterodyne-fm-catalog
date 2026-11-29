@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "nikel-53",
+    "name": "Никель"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9D%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C&obl=53"
+  },
+  "stations": [
+    {
+      "id": "nikel-53-bolshoe-radio-511",
+      "name": "Большое радио",
+      "band": "FM",
+      "frequencyKhz": 103600
+    }
+  ]
+}

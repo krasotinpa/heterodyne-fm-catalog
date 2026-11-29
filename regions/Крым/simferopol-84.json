@@ -1,0 +1,194 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "simferopol-84",
+    "name": "Симферополь"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D0%B8%D0%BC%D1%84%D0%B5%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D1%8C&obl=84"
+  },
+  "stations": [
+    {
+      "id": "simferopol-84-vesti-fm-14471",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 87500
+    },
+    {
+      "id": "simferopol-84-radio-dacha-14472",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 88000
+    },
+    {
+      "id": "simferopol-84-love-radio-14473",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 88600
+    },
+    {
+      "id": "simferopol-84-radio-vera-14474",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 89300
+    },
+    {
+      "id": "simferopol-84-evropa-14475",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 89700
+    },
+    {
+      "id": "simferopol-84-retro-fm-14476",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 90100
+    },
+    {
+      "id": "simferopol-84-avtoradio-14477",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 90600
+    },
+    {
+      "id": "simferopol-84-nashe-radio-14478",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 91100
+    },
+    {
+      "id": "simferopol-84-dorozhnoe-radio-14479",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 91500
+    },
+    {
+      "id": "simferopol-84-radio-maksimum-14480",
+      "name": "Радио Максимум",
+      "band": "FM",
+      "frequencyKhz": 91900
+    },
+    {
+      "id": "simferopol-84-dfm-14481",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 92300
+    },
+    {
+      "id": "simferopol-84-radio-orfey-16945",
+      "name": "Радио Орфей",
+      "band": "FM",
+      "frequencyKhz": 95800
+    },
+    {
+      "id": "simferopol-84-khit-fm-14482",
+      "name": "Хит FM",
+      "band": "FM",
+      "frequencyKhz": 96200
+    },
+    {
+      "id": "simferopol-84-radio-russkiy-khit-16052",
+      "name": "Радио Русский хит",
+      "band": "FM",
+      "frequencyKhz": 96600
+    },
+    {
+      "id": "simferopol-84-radio-zvezda-14483",
+      "name": "Радио Звезда",
+      "band": "FM",
+      "frequencyKhz": 98300
+    },
+    {
+      "id": "simferopol-84-radio-krym-tochka-14505",
+      "name": "Радио Крым Точка",
+      "band": "FM",
+      "frequencyKhz": 98700
+    },
+    {
+      "id": "simferopol-84-radio-monte-karlo-16053",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 99100
+    },
+    {
+      "id": "simferopol-84-vatan-sedasy-14484",
+      "name": "Ватан седасы",
+      "band": "FM",
+      "frequencyKhz": 99500
+    },
+    {
+      "id": "simferopol-84-radio-krym-13790",
+      "name": "Радио Крым",
+      "band": "FM",
+      "frequencyKhz": 100100
+    },
+    {
+      "id": "simferopol-84-radio-more-13782",
+      "name": "Радио Море",
+      "band": "FM",
+      "frequencyKhz": 100600
+    },
+    {
+      "id": "simferopol-84-radio-7-14485",
+      "name": "Радио 7",
+      "band": "FM",
+      "frequencyKhz": 101200
+    },
+    {
+      "id": "simferopol-84-yumor-fm-14486",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 101700
+    },
+    {
+      "id": "simferopol-84-radio-sputnik-14487",
+      "name": "Радио Спутник",
+      "band": "FM",
+      "frequencyKhz": 102300
+    },
+    {
+      "id": "simferopol-84-radio-dzhaz-14506",
+      "name": "Радио Джаз",
+      "band": "FM",
+      "frequencyKhz": 103100
+    },
+    {
+      "id": "simferopol-84-kazak-fm-14488",
+      "name": "Казак FM",
+      "band": "FM",
+      "frequencyKhz": 104300
+    },
+    {
+      "id": "simferopol-84-radio-rekord-14489",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 104800
+    },
+    {
+      "id": "simferopol-84-radio-shanson-14490",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 105400
+    },
+    {
+      "id": "simferopol-84-russkoe-radio-14491",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 106100
+    },
+    {
+      "id": "simferopol-84-relaks-fm-14493",
+      "name": "Релакс FM",
+      "band": "FM",
+      "frequencyKhz": 107300
+    },
+    {
+      "id": "simferopol-84-radio-kp-14494",
+      "name": "Радио КП",
+      "band": "FM",
+      "frequencyKhz": 107800
+    }
+  ]
+}

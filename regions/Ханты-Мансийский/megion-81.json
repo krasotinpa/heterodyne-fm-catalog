@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "megion-81",
+    "name": "Мегион"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9C%D0%B5%D0%B3%D0%B8%D0%BE%D0%BD&obl=81"
+  },
+  "stations": [
+    {
+      "id": "megion-81-evropa-13627",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 100600
+    },
+    {
+      "id": "megion-81-dorozhnoe-radio-8942",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 101600
+    },
+    {
+      "id": "megion-81-khit-fm-8944",
+      "name": "Хит FM",
+      "band": "FM",
+      "frequencyKhz": 104300
+    },
+    {
+      "id": "megion-81-comedy-radio-8945",
+      "name": "Comedy Radio",
+      "band": "FM",
+      "frequencyKhz": 105200
+    },
+    {
+      "id": "megion-81-russkoe-radio-8946",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 105600
+    }
+  ]
+}

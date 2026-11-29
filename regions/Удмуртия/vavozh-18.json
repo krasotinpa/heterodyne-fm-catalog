@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "vavozh-18",
+    "name": "Вавож"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%92%D0%B0%D0%B2%D0%BE%D0%B6&obl=18"
+  },
+  "stations": [
+    {
+      "id": "vavozh-18-moya-udmurtiya-2993",
+      "name": "Моя Удмуртия",
+      "band": "FM",
+      "frequencyKhz": 99300
+    },
+    {
+      "id": "vavozh-18-radio-rossii-2994",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102700
+    },
+    {
+      "id": "vavozh-18-russkoe-radio-12201",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 104300
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "yuilsk-81",
+    "name": "Юильск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%AE%D0%B8%D0%BB%D1%8C%D1%81%D0%BA&obl=81"
+  },
+  "stations": [
+    {
+      "id": "yuilsk-81-radio-yugra-9202",
+      "name": "Радио Югра",
+      "band": "FM",
+      "frequencyKhz": 103700
+    }
+  ]
+}

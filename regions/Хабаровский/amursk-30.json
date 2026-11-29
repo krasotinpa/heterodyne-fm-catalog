@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "amursk-30",
+    "name": "Амурск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%90%D0%BC%D1%83%D1%80%D1%81%D0%BA&obl=30"
+  },
+  "stations": [
+    {
+      "id": "amursk-30-vostok-rossii-12261",
+      "name": "Восток России",
+      "band": "FM",
+      "frequencyKhz": 100900
+    },
+    {
+      "id": "amursk-30-love-radio-8216",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 101300
+    },
+    {
+      "id": "amursk-30-retro-fm-9997",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 103300
+    },
+    {
+      "id": "amursk-30-radio-rossii-14302",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 107500
+    }
+  ]
+}

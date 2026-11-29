@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "chany-56",
+    "name": "Чаны"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A7%D0%B0%D0%BD%D1%8B&obl=56"
+  },
+  "stations": [
+    {
+      "id": "chany-56-radio-rossii-14877",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 104200
+    },
+    {
+      "id": "chany-56-avtoradio-15073",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 105000
+    }
+  ]
+}

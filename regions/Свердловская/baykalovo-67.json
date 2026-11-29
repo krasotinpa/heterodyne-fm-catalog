@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "baykalovo-67",
+    "name": "Байкалово"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D0%B0%D0%B9%D0%BA%D0%B0%D0%BB%D0%BE%D0%B2%D0%BE&obl=67"
+  },
+  "stations": [
+    {
+      "id": "baykalovo-67-militseyskaya-volna-14549",
+      "name": "Милицейская волна",
+      "band": "FM",
+      "frequencyKhz": 100800
+    },
+    {
+      "id": "baykalovo-67-kanal-voskresenie-15564",
+      "name": "Канал Воскресение",
+      "band": "FM",
+      "frequencyKhz": 103700
+    }
+  ]
+}

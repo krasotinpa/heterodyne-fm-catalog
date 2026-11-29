@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "tosno-49",
+    "name": "Тосно"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A2%D0%BE%D1%81%D0%BD%D0%BE&obl=49"
+  },
+  "stations": [
+    {
+      "id": "tosno-49-novoe-radio-15836",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 97800
+    },
+    {
+      "id": "tosno-49-evropa-16159",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 100100
+    }
+  ]
+}

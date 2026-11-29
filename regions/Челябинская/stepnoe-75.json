@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "stepnoe-75",
+    "name": "Степное"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D1%82%D0%B5%D0%BF%D0%BD%D0%BE%D0%B5&obl=75"
+  },
+  "stations": [
+    {
+      "id": "stepnoe-75-radio-rossii-14705",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 91900
+    }
+  ]
+}

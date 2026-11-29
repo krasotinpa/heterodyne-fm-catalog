@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "choya-2",
+    "name": "Чоя"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A7%D0%BE%D1%8F&obl=2"
+  },
+  "stations": [
+    {
+      "id": "choya-2-pi-fm-11304",
+      "name": "Пи FM",
+      "band": "FM",
+      "frequencyKhz": 102600
+    }
+  ]
+}

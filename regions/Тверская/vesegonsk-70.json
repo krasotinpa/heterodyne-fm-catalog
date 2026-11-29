@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "vesegonsk-70",
+    "name": "Весьегонск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%92%D0%B5%D1%81%D1%8C%D0%B5%D0%B3%D0%BE%D0%BD%D1%81%D0%BA&obl=70"
+  },
+  "stations": [
+    {
+      "id": "vesegonsk-70-radio-rossii-14347",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 107900
+    }
+  ]
+}

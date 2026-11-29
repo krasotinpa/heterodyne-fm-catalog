@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "eysk-25",
+    "name": "Ейск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%95%D0%B9%D1%81%D0%BA&obl=25"
+  },
+  "stations": [
+    {
+      "id": "eysk-25-dfm-4094",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 87500
+    },
+    {
+      "id": "eysk-25-love-radio-4095",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 88300
+    },
+    {
+      "id": "eysk-25-yumor-fm-4096",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 88800
+    },
+    {
+      "id": "eysk-25-novoe-radio-4099",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 90800
+    },
+    {
+      "id": "eysk-25-evropa-4100",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 91300
+    },
+    {
+      "id": "eysk-25-elit-fm-12553",
+      "name": "Элит FM",
+      "band": "FM",
+      "frequencyKhz": 91900
+    },
+    {
+      "id": "eysk-25-khit-fm-16662",
+      "name": "Хит FM",
+      "band": "FM",
+      "frequencyKhz": 98300
+    },
+    {
+      "id": "eysk-25-marusya-fm-4101",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 100200
+    },
+    {
+      "id": "eysk-25-radio-vera-4102",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 101100
+    },
+    {
+      "id": "eysk-25-radio-rus-4103",
+      "name": "Радио Русь",
+      "band": "FM",
+      "frequencyKhz": 101800
+    },
+    {
+      "id": "eysk-25-pervoe-radio-4104",
+      "name": "Первое радио",
+      "band": "FM",
+      "frequencyKhz": 102400
+    },
+    {
+      "id": "eysk-25-russkoe-radio-4105",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 103000
+    },
+    {
+      "id": "eysk-25-radio-dacha-4106",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 103800
+    },
+    {
+      "id": "eysk-25-dorozhnoe-radio-4107",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 104200
+    },
+    {
+      "id": "eysk-25-kazak-fm-4108",
+      "name": "Казак FM",
+      "band": "FM",
+      "frequencyKhz": 104900
+    },
+    {
+      "id": "eysk-25-avtoradio-4111",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 106700
+    },
+    {
+      "id": "eysk-25-radio-rossii-4112",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 107400
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "mukhen-30",
+    "name": "Мухен"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9C%D1%83%D1%85%D0%B5%D0%BD&obl=30"
+  },
+  "stations": [
+    {
+      "id": "mukhen-30-radio-rossii-14097",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 107000
+    }
+  ]
+}

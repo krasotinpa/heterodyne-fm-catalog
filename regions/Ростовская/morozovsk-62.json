@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "morozovsk-62",
+    "name": "Морозовск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9C%D0%BE%D1%80%D0%BE%D0%B7%D0%BE%D0%B2%D1%81%D0%BA&obl=62"
+  },
+  "stations": [
+    {
+      "id": "morozovsk-62-avtoradio-3712",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 101500
+    },
+    {
+      "id": "morozovsk-62-radio-rossii-14339",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 104000
+    },
+    {
+      "id": "morozovsk-62-russkoe-radio-3869",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 107400
+    },
+    {
+      "id": "morozovsk-62-fm-na-donu-3870",
+      "name": "ФМ-на Дону",
+      "band": "FM",
+      "frequencyKhz": 107900
+    }
+  ]
+}

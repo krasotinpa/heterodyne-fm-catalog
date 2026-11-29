@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "rybinsk-76",
+    "name": "Рыбинск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A0%D1%8B%D0%B1%D0%B8%D0%BD%D1%81%D0%BA&obl=76"
+  },
+  "stations": [
+    {
+      "id": "rybinsk-76-radio-iskatel-14190",
+      "name": "Радио Искатель",
+      "band": "FM",
+      "frequencyKhz": 87800
+    },
+    {
+      "id": "rybinsk-76-vesti-fm-16078",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 89000
+    },
+    {
+      "id": "rybinsk-76-love-radio-14191",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 90400
+    },
+    {
+      "id": "rybinsk-76-radio-kp-15658",
+      "name": "Радио КП",
+      "band": "FM",
+      "frequencyKhz": 90900
+    },
+    {
+      "id": "rybinsk-76-radio-russkiy-khit-15659",
+      "name": "Радио Русский хит",
+      "band": "FM",
+      "frequencyKhz": 91300
+    },
+    {
+      "id": "rybinsk-76-mayak-16753",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 93300
+    },
+    {
+      "id": "rybinsk-76-radio-mir-13961",
+      "name": "Радио Мир",
+      "band": "FM",
+      "frequencyKhz": 100900
+    },
+    {
+      "id": "rybinsk-76-evropa-996",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 101500
+    },
+    {
+      "id": "rybinsk-76-radio-dacha-12376",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 102400
+    },
+    {
+      "id": "rybinsk-76-radio-rossii-12816",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102800
+    },
+    {
+      "id": "rybinsk-76-marusya-fm-998",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 103500
+    },
+    {
+      "id": "rybinsk-76-retro-fm-999",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 104100
+    },
+    {
+      "id": "rybinsk-76-dorozhnoe-radio-1000",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 104800
+    },
+    {
+      "id": "rybinsk-76-avtoradio-11104",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 105500
+    },
+    {
+      "id": "rybinsk-76-russkoe-radio-1001",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 106000
+    },
+    {
+      "id": "rybinsk-76-nrj-12377",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 106800
+    }
+  ]
+}

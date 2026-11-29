@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "pevek-82",
+    "name": "Певек"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9F%D0%B5%D0%B2%D0%B5%D0%BA&obl=82"
+  },
+  "stations": [
+    {
+      "id": "pevek-82-radio-rossii-14835",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 100100
+    },
+    {
+      "id": "pevek-82-radio-purga-12779",
+      "name": "Радио Пурга",
+      "band": "FM",
+      "frequencyKhz": 101600
+    }
+  ]
+}

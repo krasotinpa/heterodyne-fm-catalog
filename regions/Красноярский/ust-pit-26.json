@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "ust-pit-26",
+    "name": "Усть-Пит"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A3%D1%81%D1%82%D1%8C-%D0%9F%D0%B8%D1%82&obl=26"
+  },
+  "stations": [
+    {
+      "id": "ust-pit-26-radio-rossii-14910",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102100
+    }
+  ]
+}

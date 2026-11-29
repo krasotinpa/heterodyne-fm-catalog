@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kovdor-53",
+    "name": "Ковдор"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%BE%D0%B2%D0%B4%D0%BE%D1%80&obl=53"
+  },
+  "stations": [
+    {
+      "id": "kovdor-53-avtoradio-12048",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 104900
+    },
+    {
+      "id": "kovdor-53-evropa-12049",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 107000
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "sovetsk-45",
+    "name": "Советск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA&obl=45"
+  },
+  "stations": [
+    {
+      "id": "sovetsk-45-dorozhnoe-radio-2849",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 101200
+    },
+    {
+      "id": "sovetsk-45-mariya-fm-2765",
+      "name": "Мария FM",
+      "band": "FM",
+      "frequencyKhz": 102600
+    },
+    {
+      "id": "sovetsk-45-radio-rossii-14901",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103000
+    }
+  ]
+}

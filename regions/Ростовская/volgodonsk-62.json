@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "volgodonsk-62",
+    "name": "Волгодонск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%92%D0%BE%D0%BB%D0%B3%D0%BE%D0%B4%D0%BE%D0%BD%D1%81%D0%BA&obl=62"
+  },
+  "stations": [
+    {
+      "id": "volgodonsk-62-mayak-3748",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 88400
+    },
+    {
+      "id": "volgodonsk-62-vesti-fm-3751",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 91400
+    },
+    {
+      "id": "volgodonsk-62-radio-rossii-12621",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 99000
+    },
+    {
+      "id": "volgodonsk-62-retro-fm-3752",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 99900
+    },
+    {
+      "id": "volgodonsk-62-evropa-3753",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 100300
+    },
+    {
+      "id": "volgodonsk-62-avtoradio-3754",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 100800
+    },
+    {
+      "id": "volgodonsk-62-dfm-3755",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 101200
+    },
+    {
+      "id": "volgodonsk-62-russkoe-radio-3756",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 101700
+    },
+    {
+      "id": "volgodonsk-62-radio-shanson-3758",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 102200
+    },
+    {
+      "id": "volgodonsk-62-radio-rekord-3757",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 102700
+    },
+    {
+      "id": "volgodonsk-62-radio-vera-3759",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 103200
+    },
+    {
+      "id": "volgodonsk-62-dorozhnoe-radio-3760",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 103800
+    },
+    {
+      "id": "volgodonsk-62-love-radio-3761",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 104300
+    },
+    {
+      "id": "volgodonsk-62-radio-mir-8713",
+      "name": "Радио Мир",
+      "band": "FM",
+      "frequencyKhz": 104800
+    },
+    {
+      "id": "volgodonsk-62-marusya-fm-3762",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 105300
+    },
+    {
+      "id": "volgodonsk-62-fm-na-donu-3764",
+      "name": "ФМ-на Дону",
+      "band": "FM",
+      "frequencyKhz": 106300
+    },
+    {
+      "id": "volgodonsk-62-radio-dacha-3765",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 106700
+    },
+    {
+      "id": "volgodonsk-62-radio-7-3766",
+      "name": "Радио 7",
+      "band": "FM",
+      "frequencyKhz": 107100
+    }
+  ]
+}

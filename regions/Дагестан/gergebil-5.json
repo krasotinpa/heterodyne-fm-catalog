@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "gergebil-5",
+    "name": "Гергебиль"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%93%D0%B5%D1%80%D0%B3%D0%B5%D0%B1%D0%B8%D0%BB%D1%8C&obl=5"
+  },
+  "stations": [
+    {
+      "id": "gergebil-5-dorozhnoe-radio-4656",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 103500
+    },
+    {
+      "id": "gergebil-5-radio-priboy-4657",
+      "name": "Радио Прибой",
+      "band": "FM",
+      "frequencyKhz": 104600
+    },
+    {
+      "id": "gergebil-5-radio-vatan-4669",
+      "name": "Радио Ватан",
+      "band": "FM",
+      "frequencyKhz": 105000
+    },
+    {
+      "id": "gergebil-5-radio-rossii-4670",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 105900
+    }
+  ]
+}

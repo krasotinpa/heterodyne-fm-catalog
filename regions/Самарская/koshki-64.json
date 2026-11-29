@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "koshki-64",
+    "name": "Кошки"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%BE%D1%88%D0%BA%D0%B8&obl=64"
+  },
+  "stations": [
+    {
+      "id": "koshki-64-radio-rossii-12592",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 105100
+    },
+    {
+      "id": "koshki-64-radio-450-11795",
+      "name": "Радио 450",
+      "band": "FM",
+      "frequencyKhz": 105500
+    }
+  ]
+}

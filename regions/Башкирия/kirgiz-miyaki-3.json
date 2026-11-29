@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kirgiz-miyaki-3",
+    "name": "Киргиз-Мияки"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%B8%D1%80%D0%B3%D0%B8%D0%B7-%D0%9C%D0%B8%D1%8F%D0%BA%D0%B8&obl=3"
+  },
+  "stations": [
+    {
+      "id": "kirgiz-miyaki-3-sputnik-fm-5239",
+      "name": "Спутник FM",
+      "band": "FM",
+      "frequencyKhz": 100000
+    },
+    {
+      "id": "kirgiz-miyaki-3-avtoradio-14621",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 103000
+    },
+    {
+      "id": "kirgiz-miyaki-3-radio-yuldash-5238",
+      "name": "Радио Юлдаш",
+      "band": "FM",
+      "frequencyKhz": 103600
+    },
+    {
+      "id": "kirgiz-miyaki-3-radio-ashkadar-5240",
+      "name": "Радио Ашкадар",
+      "band": "FM",
+      "frequencyKhz": 105600
+    }
+  ]
+}

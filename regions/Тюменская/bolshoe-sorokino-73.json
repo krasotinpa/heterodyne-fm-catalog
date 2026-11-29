@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "bolshoe-sorokino-73",
+    "name": "Большое Сорокино"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%BE%D0%B5+%D0%A1%D0%BE%D1%80%D0%BE%D0%BA%D0%B8%D0%BD%D0%BE&obl=73"
+  },
+  "stations": [
+    {
+      "id": "bolshoe-sorokino-73-radio-rossii-15247",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 101500
+    },
+    {
+      "id": "bolshoe-sorokino-73-love-radio-16313",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 101900
+    },
+    {
+      "id": "bolshoe-sorokino-73-radio-vera-6285",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 102700
+    },
+    {
+      "id": "bolshoe-sorokino-73-semyorka-6242",
+      "name": "Семёрка",
+      "band": "FM",
+      "frequencyKhz": 103200
+    }
+  ]
+}

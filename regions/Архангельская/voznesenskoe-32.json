@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "voznesenskoe-32",
+    "name": "Вознесенское"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%92%D0%BE%D0%B7%D0%BD%D0%B5%D1%81%D0%B5%D0%BD%D1%81%D0%BA%D0%BE%D0%B5&obl=32"
+  },
+  "stations": [
+    {
+      "id": "voznesenskoe-32-radio-rossii-15213",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 100300
+    }
+  ]
+}

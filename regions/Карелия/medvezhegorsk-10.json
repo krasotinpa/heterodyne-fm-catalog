@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "medvezhegorsk-10",
+    "name": "Медвежьегорск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9C%D0%B5%D0%B4%D0%B2%D0%B5%D0%B6%D1%8C%D0%B5%D0%B3%D0%BE%D1%80%D1%81%D0%BA&obl=10"
+  },
+  "stations": [
+    {
+      "id": "medvezhegorsk-10-russkoe-radio-11740",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 101700
+    },
+    {
+      "id": "medvezhegorsk-10-radio-rossii-13009",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103700
+    }
+  ]
+}

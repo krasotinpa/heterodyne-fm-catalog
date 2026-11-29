@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "ust-karsk-23",
+    "name": "Усть-Карск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A3%D1%81%D1%82%D1%8C-%D0%9A%D0%B0%D1%80%D1%81%D0%BA&obl=23"
+  },
+  "stations": [
+    {
+      "id": "ust-karsk-23-radio-rossii-16166",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 100900
+    }
+  ]
+}

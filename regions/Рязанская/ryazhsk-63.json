@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "ryazhsk-63",
+    "name": "Ряжск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A0%D1%8F%D0%B6%D1%81%D0%BA&obl=63"
+  },
+  "stations": [
+    {
+      "id": "ryazhsk-63-like-fm-16919",
+      "name": "Like FM",
+      "band": "FM",
+      "frequencyKhz": 90800
+    },
+    {
+      "id": "ryazhsk-63-pi-fm-16934",
+      "name": "Пи FM",
+      "band": "FM",
+      "frequencyKhz": 94600
+    },
+    {
+      "id": "ryazhsk-63-radio-russkiy-khit-14637",
+      "name": "Радио Русский хит",
+      "band": "FM",
+      "frequencyKhz": 96300
+    },
+    {
+      "id": "ryazhsk-63-russkoe-radio-1259",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 99600
+    },
+    {
+      "id": "ryazhsk-63-tkr-fm-1257",
+      "name": "ТКР FM",
+      "band": "FM",
+      "frequencyKhz": 103000
+    },
+    {
+      "id": "ryazhsk-63-radio-rossii-1258",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 105200
+    }
+  ]
+}

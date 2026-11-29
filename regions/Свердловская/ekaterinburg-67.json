@@ -1,0 +1,230 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "ekaterinburg-67",
+    "name": "Екатеринбург"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3&obl=67"
+  },
+  "stations": [
+    {
+      "id": "ekaterinburg-67-radio-zvezda-5501",
+      "name": "Радио Звезда",
+      "band": "FM",
+      "frequencyKhz": 87600
+    },
+    {
+      "id": "ekaterinburg-67-khit-fm-5502",
+      "name": "Хит FM",
+      "band": "FM",
+      "frequencyKhz": 88300
+    },
+    {
+      "id": "ekaterinburg-67-serebryanyy-dozhd-5503",
+      "name": "Серебряный дождь",
+      "band": "FM",
+      "frequencyKhz": 88800
+    },
+    {
+      "id": "ekaterinburg-67-detskoe-radio-5504",
+      "name": "Детское радио",
+      "band": "FM",
+      "frequencyKhz": 89200
+    },
+    {
+      "id": "ekaterinburg-67-nrj-5505",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 89600
+    },
+    {
+      "id": "ekaterinburg-67-radio-orfey-5506",
+      "name": "Радио Орфей",
+      "band": "FM",
+      "frequencyKhz": 90200
+    },
+    {
+      "id": "ekaterinburg-67-novoe-radio-5507",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 90800
+    },
+    {
+      "id": "ekaterinburg-67-radio-sputnik-5508",
+      "name": "Радио Спутник",
+      "band": "FM",
+      "frequencyKhz": 91400
+    },
+    {
+      "id": "ekaterinburg-67-radio-shokolad-8061",
+      "name": "Радио Шоколад",
+      "band": "FM",
+      "frequencyKhz": 91900
+    },
+    {
+      "id": "ekaterinburg-67-radio-kp-5509",
+      "name": "Радио КП",
+      "band": "FM",
+      "frequencyKhz": 92300
+    },
+    {
+      "id": "ekaterinburg-67-studio-21-5510",
+      "name": "Studio 21",
+      "band": "FM",
+      "frequencyKhz": 92700
+    },
+    {
+      "id": "ekaterinburg-67-radio-vera-11641",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 93700
+    },
+    {
+      "id": "ekaterinburg-67-dorozhnoe-radio-15602",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 94200
+    },
+    {
+      "id": "ekaterinburg-67-nashe-radio-11171",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 94800
+    },
+    {
+      "id": "ekaterinburg-67-radio-rossii-12617",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 95500
+    },
+    {
+      "id": "ekaterinburg-67-comedy-radio-5511",
+      "name": "Comedy Radio",
+      "band": "FM",
+      "frequencyKhz": 95900
+    },
+    {
+      "id": "ekaterinburg-67-vesti-fm-5512",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 96300
+    },
+    {
+      "id": "ekaterinburg-67-radio-mir-15603",
+      "name": "Радио Мир",
+      "band": "FM",
+      "frequencyKhz": 97900
+    },
+    {
+      "id": "ekaterinburg-67-love-radio-8062",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 98500
+    },
+    {
+      "id": "ekaterinburg-67-radio-leto-5513",
+      "name": "Радио Лето",
+      "band": "FM",
+      "frequencyKhz": 98900
+    },
+    {
+      "id": "ekaterinburg-67-biznes-fm-5514",
+      "name": "Бизнес FM",
+      "band": "FM",
+      "frequencyKhz": 99400
+    },
+    {
+      "id": "ekaterinburg-67-retro-fm-5515",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 100000
+    },
+    {
+      "id": "ekaterinburg-67-radio-pilot-5516",
+      "name": "Радио Пилот",
+      "band": "FM",
+      "frequencyKhz": 100400
+    },
+    {
+      "id": "ekaterinburg-67-mayak-5518",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 100800
+    },
+    {
+      "id": "ekaterinburg-67-evropa-5517",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 101200
+    },
+    {
+      "id": "ekaterinburg-67-yumor-fm-5520",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 102000
+    },
+    {
+      "id": "ekaterinburg-67-dzhem-fm-5521",
+      "name": "Джем FM",
+      "band": "FM",
+      "frequencyKhz": 102500
+    },
+    {
+      "id": "ekaterinburg-67-radio-shanson-5522",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 103200
+    },
+    {
+      "id": "ekaterinburg-67-radio-si-5523",
+      "name": "Радио Си",
+      "band": "FM",
+      "frequencyKhz": 103700
+    },
+    {
+      "id": "ekaterinburg-67-radio-dacha-5524",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 104100
+    },
+    {
+      "id": "ekaterinburg-67-rok-arsenal-5525",
+      "name": "Рок-Арсенал",
+      "band": "FM",
+      "frequencyKhz": 104500
+    },
+    {
+      "id": "ekaterinburg-67-avtoradio-5526",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 105000
+    },
+    {
+      "id": "ekaterinburg-67-russkoe-radio-5527",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 105700
+    },
+    {
+      "id": "ekaterinburg-67-radio-monte-karlo-5528",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 106200
+    },
+    {
+      "id": "ekaterinburg-67-sputnik-107-fm-5529",
+      "name": "Спутник 107 FM",
+      "band": "FM",
+      "frequencyKhz": 107000
+    },
+    {
+      "id": "ekaterinburg-67-gorod-fm-5530",
+      "name": "Город FM",
+      "band": "FM",
+      "frequencyKhz": 107600
+    }
+  ]
+}

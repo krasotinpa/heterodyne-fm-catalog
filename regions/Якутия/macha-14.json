@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "macha-14",
+    "name": "Мача"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9C%D0%B0%D1%87%D0%B0&obl=14"
+  },
+  "stations": [
+    {
+      "id": "macha-14-radio-sakha-12655",
+      "name": "Радио Саха",
+      "band": "FM",
+      "frequencyKhz": 101900
+    }
+  ]
+}

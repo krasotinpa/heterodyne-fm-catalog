@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "myldzhino-71",
+    "name": "Мыльджино"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9C%D1%8B%D0%BB%D1%8C%D0%B4%D0%B6%D0%B8%D0%BD%D0%BE&obl=71"
+  },
+  "stations": [
+    {
+      "id": "myldzhino-71-radio-rossii-15479",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102000
+    }
+  ]
+}

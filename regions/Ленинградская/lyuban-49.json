@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "lyuban-49",
+    "name": "Любань"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9B%D1%8E%D0%B1%D0%B0%D0%BD%D1%8C&obl=49"
+  },
+  "stations": [
+    {
+      "id": "lyuban-49-radio-vanya-811",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 96700
+    },
+    {
+      "id": "lyuban-49-populyarnaya-klassika-810",
+      "name": "Популярная классика",
+      "band": "FM",
+      "frequencyKhz": 98300
+    },
+    {
+      "id": "lyuban-49-avtoradio-8048",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 98800
+    },
+    {
+      "id": "lyuban-49-dorozhnoe-radio-809",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 99600
+    },
+    {
+      "id": "lyuban-49-radio-rodnykh-dorog-14257",
+      "name": "Радио Родных дорог",
+      "band": "FM",
+      "frequencyKhz": 102600
+    }
+  ]
+}

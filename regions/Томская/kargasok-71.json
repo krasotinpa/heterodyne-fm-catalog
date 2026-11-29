@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kargasok-71",
+    "name": "Каргасок"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%B0%D1%80%D0%B3%D0%B0%D1%81%D0%BE%D0%BA&obl=71"
+  },
+  "stations": [
+    {
+      "id": "kargasok-71-radio-sibir-9513",
+      "name": "Радио Сибирь",
+      "band": "FM",
+      "frequencyKhz": 101700
+    },
+    {
+      "id": "kargasok-71-radio-rossii-15183",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102500
+    }
+  ]
+}

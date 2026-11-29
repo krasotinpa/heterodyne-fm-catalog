@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "serdobsk-60",
+    "name": "Сердобск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D0%B5%D1%80%D0%B4%D0%BE%D0%B1%D1%81%D0%BA&obl=60"
+  },
+  "stations": [
+    {
+      "id": "serdobsk-60-avtoradio-16251",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 93300
+    },
+    {
+      "id": "serdobsk-60-novoe-radio-14593",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 100500
+    },
+    {
+      "id": "serdobsk-60-evropa-16183",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 102500
+    },
+    {
+      "id": "serdobsk-60-radio-rossii-1844",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103100
+    },
+    {
+      "id": "serdobsk-60-radio-dacha-15842",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 104200
+    },
+    {
+      "id": "serdobsk-60-russkoe-radio-16200",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 105800
+    }
+  ]
+}

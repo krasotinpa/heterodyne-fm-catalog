@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "ust-koksa-2",
+    "name": "Усть-Кокса"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A3%D1%81%D1%82%D1%8C-%D0%9A%D0%BE%D0%BA%D1%81%D0%B0&obl=2"
+  },
+  "stations": [
+    {
+      "id": "ust-koksa-2-radio-belovode-13160",
+      "name": "Радио Беловодье",
+      "band": "FM",
+      "frequencyKhz": 104400
+    },
+    {
+      "id": "ust-koksa-2-radio-rossii-13198",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 104800
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "zvenigovo-12",
+    "name": "Звенигово"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%97%D0%B2%D0%B5%D0%BD%D0%B8%D0%B3%D0%BE%D0%B2%D0%BE&obl=12"
+  },
+  "stations": [
+    {
+      "id": "zvenigovo-12-radio-rossii-2820",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 106600
+    }
+  ]
+}

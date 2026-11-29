@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "aldan-14",
+    "name": "Алдан"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%90%D0%BB%D0%B4%D0%B0%D0%BD&obl=14"
+  },
+  "stations": [
+    {
+      "id": "aldan-14-radiogora-10651",
+      "name": "Радиогора",
+      "band": "FM",
+      "frequencyKhz": 99500
+    },
+    {
+      "id": "aldan-14-radio-sakha-12654",
+      "name": "Радио Саха",
+      "band": "FM",
+      "frequencyKhz": 101600
+    },
+    {
+      "id": "aldan-14-radio-rossii-14750",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103900
+    },
+    {
+      "id": "aldan-14-radio-skay-10650",
+      "name": "Радио Скай",
+      "band": "FM",
+      "frequencyKhz": 105500
+    }
+  ]
+}

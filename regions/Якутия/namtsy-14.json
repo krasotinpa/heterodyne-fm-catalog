@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "namtsy-14",
+    "name": "Намцы"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9D%D0%B0%D0%BC%D1%86%D1%8B&obl=14"
+  },
+  "stations": [
+    {
+      "id": "namtsy-14-radio-sakha-10738",
+      "name": "Радио Саха",
+      "band": "FM",
+      "frequencyKhz": 102300
+    },
+    {
+      "id": "namtsy-14-radio-rossii-15366",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 104700
+    }
+  ]
+}

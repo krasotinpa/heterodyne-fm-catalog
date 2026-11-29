@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "elatma-63",
+    "name": "Елатьма"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%95%D0%BB%D0%B0%D1%82%D1%8C%D0%BC%D0%B0&obl=63"
+  },
+  "stations": [
+    {
+      "id": "elatma-63-tkr-fm-16137",
+      "name": "ТКР FM",
+      "band": "FM",
+      "frequencyKhz": 98400
+    }
+  ]
+}

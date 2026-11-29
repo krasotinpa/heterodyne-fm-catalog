@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "duldurga-23",
+    "name": "Дульдурга"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%94%D1%83%D0%BB%D1%8C%D0%B4%D1%83%D1%80%D0%B3%D0%B0&obl=23"
+  },
+  "stations": [
+    {
+      "id": "duldurga-23-radio-rossii-13564",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103300
+    }
+  ]
+}

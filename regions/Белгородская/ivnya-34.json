@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "ivnya-34",
+    "name": "Ивня"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%98%D0%B2%D0%BD%D1%8F&obl=34"
+  },
+  "stations": [
+    {
+      "id": "ivnya-34-z-fm-16360",
+      "name": "Z-FM",
+      "band": "FM",
+      "frequencyKhz": 99100
+    },
+    {
+      "id": "ivnya-34-mir-belogorya-2254",
+      "name": "Мир Белогорья",
+      "band": "FM",
+      "frequencyKhz": 99900
+    },
+    {
+      "id": "ivnya-34-radio-vanya-2253",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 104400
+    }
+  ]
+}

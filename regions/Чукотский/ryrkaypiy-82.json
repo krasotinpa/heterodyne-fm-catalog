@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "ryrkaypiy-82",
+    "name": "Рыркайпий"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A0%D1%8B%D1%80%D0%BA%D0%B0%D0%B9%D0%BF%D0%B8%D0%B9&obl=82"
+  },
+  "stations": [
+    {
+      "id": "ryrkaypiy-82-radio-rossii-14810",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103300
+    }
+  ]
+}

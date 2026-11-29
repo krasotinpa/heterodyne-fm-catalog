@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "ust-mil-14",
+    "name": "Усть-Миль"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A3%D1%81%D1%82%D1%8C-%D0%9C%D0%B8%D0%BB%D1%8C&obl=14"
+  },
+  "stations": [
+    {
+      "id": "ust-mil-14-radio-sakha-10982",
+      "name": "Радио Саха",
+      "band": "FM",
+      "frequencyKhz": 102000
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "tikhoretsk-25",
+    "name": "Тихорецк"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A2%D0%B8%D1%85%D0%BE%D1%80%D0%B5%D1%86%D0%BA&obl=25"
+  },
+  "stations": [
+    {
+      "id": "tikhoretsk-25-evropa-12174",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 87600
+    },
+    {
+      "id": "tikhoretsk-25-katyusha-fm-12603",
+      "name": "Катюша FM",
+      "band": "FM",
+      "frequencyKhz": 88000
+    },
+    {
+      "id": "tikhoretsk-25-dfm-13387",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 88400
+    },
+    {
+      "id": "tikhoretsk-25-novoe-radio-11943",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 89900
+    },
+    {
+      "id": "tikhoretsk-25-radio-russkiy-khit-15902",
+      "name": "Радио Русский хит",
+      "band": "FM",
+      "frequencyKhz": 93400
+    },
+    {
+      "id": "tikhoretsk-25-kazak-fm-16917",
+      "name": "Казак FM",
+      "band": "FM",
+      "frequencyKhz": 95200
+    },
+    {
+      "id": "tikhoretsk-25-pervoe-radio-11949",
+      "name": "Первое радио",
+      "band": "FM",
+      "frequencyKhz": 96100
+    },
+    {
+      "id": "tikhoretsk-25-radio-dacha-15943",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 97700
+    },
+    {
+      "id": "tikhoretsk-25-radio-dacha-15944",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 98100
+    },
+    {
+      "id": "tikhoretsk-25-dorozhnoe-radio-16546",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 98600
+    },
+    {
+      "id": "tikhoretsk-25-khit-fm-11953",
+      "name": "Хит FM",
+      "band": "FM",
+      "frequencyKhz": 99700
+    },
+    {
+      "id": "tikhoretsk-25-nashe-radio-15850",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 100300
+    },
+    {
+      "id": "tikhoretsk-25-radio-7-12994",
+      "name": "Радио 7",
+      "band": "FM",
+      "frequencyKhz": 101300
+    },
+    {
+      "id": "tikhoretsk-25-radio-107-13042",
+      "name": "Радио 107",
+      "band": "FM",
+      "frequencyKhz": 101700
+    },
+    {
+      "id": "tikhoretsk-25-radio-vera-4304",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 102400
+    },
+    {
+      "id": "tikhoretsk-25-radio-rekord-4305",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 102800
+    },
+    {
+      "id": "tikhoretsk-25-russkoe-radio-4306",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 104300
+    },
+    {
+      "id": "tikhoretsk-25-avtoradio-11693",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 104700
+    },
+    {
+      "id": "tikhoretsk-25-retro-fm-4307",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 105200
+    },
+    {
+      "id": "tikhoretsk-25-radio-shanson-4310",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 107900
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "neya-46",
+    "name": "Нея"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9D%D0%B5%D1%8F&obl=46"
+  },
+  "stations": [
+    {
+      "id": "neya-46-radio-rossii-15305",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103200
+    }
+  ]
+}

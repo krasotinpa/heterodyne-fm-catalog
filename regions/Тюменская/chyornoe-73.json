@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "chyornoe-73",
+    "name": "Чёрное"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A7%D1%91%D1%80%D0%BD%D0%BE%D0%B5&obl=73"
+  },
+  "stations": [
+    {
+      "id": "chyornoe-73-radio-vera-6312",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 100300
+    },
+    {
+      "id": "chyornoe-73-semyorka-10188",
+      "name": "Семёрка",
+      "band": "FM",
+      "frequencyKhz": 101700
+    }
+  ]
+}

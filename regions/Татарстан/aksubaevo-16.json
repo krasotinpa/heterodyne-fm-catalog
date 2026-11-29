@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "aksubaevo-16",
+    "name": "Аксубаево"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%90%D0%BA%D1%81%D1%83%D0%B1%D0%B0%D0%B5%D0%B2%D0%BE&obl=16"
+  },
+  "stations": [
+    {
+      "id": "aksubaevo-16-radio-bolgar-3162",
+      "name": "Радио Болгар",
+      "band": "FM",
+      "frequencyKhz": 104300
+    }
+  ]
+}

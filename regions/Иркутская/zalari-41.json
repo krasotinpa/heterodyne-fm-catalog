@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "zalari-41",
+    "name": "Залари"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%97%D0%B0%D0%BB%D0%B0%D1%80%D0%B8&obl=41"
+  },
+  "stations": [
+    {
+      "id": "zalari-41-radio-shanson-7527",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 101800
+    }
+  ]
+}

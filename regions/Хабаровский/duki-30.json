@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "duki-30",
+    "name": "Дуки"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%94%D1%83%D0%BA%D0%B8&obl=30"
+  },
+  "stations": [
+    {
+      "id": "duki-30-radio-rossii-14314",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103300
+    },
+    {
+      "id": "duki-30-vostok-rossii-17252",
+      "name": "Восток России",
+      "band": "FM",
+      "frequencyKhz": 103700
+    }
+  ]
+}

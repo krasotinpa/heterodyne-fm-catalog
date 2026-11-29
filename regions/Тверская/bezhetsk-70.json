@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "bezhetsk-70",
+    "name": "Бежецк"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D0%B5%D0%B6%D0%B5%D1%86%D0%BA&obl=70"
+  },
+  "stations": [
+    {
+      "id": "bezhetsk-70-evropa-12148",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 102000
+    },
+    {
+      "id": "bezhetsk-70-avtoradio-6715",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 102400
+    },
+    {
+      "id": "bezhetsk-70-retro-fm-919",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 103300
+    },
+    {
+      "id": "bezhetsk-70-love-radio-12149",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 103700
+    },
+    {
+      "id": "bezhetsk-70-comedy-radio-13917",
+      "name": "Comedy Radio",
+      "band": "FM",
+      "frequencyKhz": 107000
+    }
+  ]
+}

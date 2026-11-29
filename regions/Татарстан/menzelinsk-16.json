@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "menzelinsk-16",
+    "name": "Мензелинск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9C%D0%B5%D0%BD%D0%B7%D0%B5%D0%BB%D0%B8%D0%BD%D1%81%D0%BA&obl=16"
+  },
+  "stations": [
+    {
+      "id": "menzelinsk-16-menzelinsk-fm-12807",
+      "name": "Мензелинск FM",
+      "band": "FM",
+      "frequencyKhz": 99700
+    },
+    {
+      "id": "menzelinsk-16-radio-bolgar-3144",
+      "name": "Радио Болгар",
+      "band": "FM",
+      "frequencyKhz": 107300
+    }
+  ]
+}

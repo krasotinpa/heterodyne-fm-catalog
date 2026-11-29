@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "ugolnoe-14",
+    "name": "Угольное"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A3%D0%B3%D0%BE%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5&obl=14"
+  },
+  "stations": [
+    {
+      "id": "ugolnoe-14-radio-sakha-11018",
+      "name": "Радио Саха",
+      "band": "FM",
+      "frequencyKhz": 100700
+    }
+  ]
+}

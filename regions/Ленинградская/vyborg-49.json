@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "vyborg-49",
+    "name": "Выборг"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%92%D1%8B%D0%B1%D0%BE%D1%80%D0%B3&obl=49"
+  },
+  "stations": [
+    {
+      "id": "vyborg-49-radio-vanya-701",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 88700
+    },
+    {
+      "id": "vyborg-49-piter-fm-702",
+      "name": "Питер FM",
+      "band": "FM",
+      "frequencyKhz": 89900
+    },
+    {
+      "id": "vyborg-49-novoe-radio-11513",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 93100
+    },
+    {
+      "id": "vyborg-49-rodina-fm-12830",
+      "name": "Родина FM",
+      "band": "FM",
+      "frequencyKhz": 95200
+    },
+    {
+      "id": "vyborg-49-retro-fm-706",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 95600
+    },
+    {
+      "id": "vyborg-49-russkoe-radio-16230",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 97100
+    },
+    {
+      "id": "vyborg-49-radio-rodnykh-dorog-11552",
+      "name": "Радио Родных дорог",
+      "band": "FM",
+      "frequencyKhz": 98000
+    },
+    {
+      "id": "vyborg-49-love-radio-709",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 99800
+    },
+    {
+      "id": "vyborg-49-radio-rossii-715",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 104600
+    },
+    {
+      "id": "vyborg-49-nrj-716",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 105500
+    },
+    {
+      "id": "vyborg-49-evropa-717",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 106000
+    },
+    {
+      "id": "vyborg-49-dorozhnoe-radio-718",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 106700
+    },
+    {
+      "id": "vyborg-49-radio-rekord-719",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 107300
+    },
+    {
+      "id": "vyborg-49-avtoradio-720",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 107900
+    }
+  ]
+}

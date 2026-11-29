@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "shumnyy-30",
+    "name": "Шумный"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A8%D1%83%D0%BC%D0%BD%D1%8B%D0%B9&obl=30"
+  },
+  "stations": [
+    {
+      "id": "shumnyy-30-radio-rossii-14096",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 105500
+    }
+  ]
+}

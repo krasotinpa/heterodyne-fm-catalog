@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kilmez-45",
+    "name": "Кильмезь"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%B8%D0%BB%D1%8C%D0%BC%D0%B5%D0%B7%D1%8C&obl=45"
+  },
+  "stations": [
+    {
+      "id": "kilmez-45-avtoradio-12568",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 104600
+    }
+  ]
+}

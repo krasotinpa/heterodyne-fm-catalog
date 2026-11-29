@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "volgorechensk-46",
+    "name": "Волгореченск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%92%D0%BE%D0%BB%D0%B3%D0%BE%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%81%D0%BA&obl=46"
+  },
+  "stations": [
+    {
+      "id": "volgorechensk-46-radio-volgorechensk-1063",
+      "name": "Радио Волгореченск",
+      "band": "FM",
+      "frequencyKhz": 104400
+    }
+  ]
+}

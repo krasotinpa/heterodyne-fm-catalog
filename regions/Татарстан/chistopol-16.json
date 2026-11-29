@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "chistopol-16",
+    "name": "Чистополь"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A7%D0%B8%D1%81%D1%82%D0%BE%D0%BF%D0%BE%D0%BB%D1%8C&obl=16"
+  },
+  "stations": [
+    {
+      "id": "chistopol-16-evropa-3056",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 99000
+    },
+    {
+      "id": "chistopol-16-novoe-radio-12253",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 99400
+    },
+    {
+      "id": "chistopol-16-nrj-3057",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 100300
+    },
+    {
+      "id": "chistopol-16-radio-bolgar-3059",
+      "name": "Радио Болгар",
+      "band": "FM",
+      "frequencyKhz": 103000
+    },
+    {
+      "id": "chistopol-16-retro-fm-3062",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 106500
+    }
+  ]
+}

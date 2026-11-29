@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "pugachyov-65",
+    "name": "Пугачёв"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9F%D1%83%D0%B3%D0%B0%D1%87%D1%91%D0%B2&obl=65"
+  },
+  "stations": [
+    {
+      "id": "pugachyov-65-avtoradio-3366",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 102000
+    },
+    {
+      "id": "pugachyov-65-evropa-12094",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 102600
+    },
+    {
+      "id": "pugachyov-65-radio-dacha-14142",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 103100
+    },
+    {
+      "id": "pugachyov-65-radio-monte-karlo-16471",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 103500
+    },
+    {
+      "id": "pugachyov-65-radio-rossii-3441",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 104500
+    },
+    {
+      "id": "pugachyov-65-novoe-radio-10626",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 104900
+    }
+  ]
+}

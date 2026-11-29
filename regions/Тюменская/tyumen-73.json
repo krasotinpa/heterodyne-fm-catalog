@@ -1,0 +1,230 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "tyumen-73",
+    "name": "Тюмень"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A2%D1%8E%D0%BC%D0%B5%D0%BD%D1%8C&obl=73"
+  },
+  "stations": [
+    {
+      "id": "tyumen-73-radio-gordost-13657",
+      "name": "Радио Гордость",
+      "band": "FM",
+      "frequencyKhz": 87500
+    },
+    {
+      "id": "tyumen-73-novoe-radio-6146",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 87900
+    },
+    {
+      "id": "tyumen-73-yumor-fm-6147",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 88300
+    },
+    {
+      "id": "tyumen-73-radio-rekord-6148",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 88800
+    },
+    {
+      "id": "tyumen-73-rebyachya-respublika-6149",
+      "name": "Ребячья республика",
+      "band": "FM",
+      "frequencyKhz": 89200
+    },
+    {
+      "id": "tyumen-73-radio-dacha-6150",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 89600
+    },
+    {
+      "id": "tyumen-73-radio-mir-6151",
+      "name": "Радио Мир",
+      "band": "FM",
+      "frequencyKhz": 90000
+    },
+    {
+      "id": "tyumen-73-marusya-fm-6152",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 90400
+    },
+    {
+      "id": "tyumen-73-radio-rossii-6153",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 90800
+    },
+    {
+      "id": "tyumen-73-serebryanyy-dozhd-6154",
+      "name": "Серебряный дождь",
+      "band": "FM",
+      "frequencyKhz": 91200
+    },
+    {
+      "id": "tyumen-73-comedy-radio-6155",
+      "name": "Comedy Radio",
+      "band": "FM",
+      "frequencyKhz": 91600
+    },
+    {
+      "id": "tyumen-73-relaks-fm-6156",
+      "name": "Релакс FM",
+      "band": "FM",
+      "frequencyKhz": 92000
+    },
+    {
+      "id": "tyumen-73-radio-vera-8299",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 92400
+    },
+    {
+      "id": "tyumen-73-radio-sibir-14620",
+      "name": "Радио Сибирь",
+      "band": "FM",
+      "frequencyKhz": 92800
+    },
+    {
+      "id": "tyumen-73-radio-zvezda-13817",
+      "name": "Радио Звезда",
+      "band": "FM",
+      "frequencyKhz": 95800
+    },
+    {
+      "id": "tyumen-73-vesti-fm-15450",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 96200
+    },
+    {
+      "id": "tyumen-73-nrj-14619",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 96600
+    },
+    {
+      "id": "tyumen-73-dfm-13818",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 98400
+    },
+    {
+      "id": "tyumen-73-khit-fm-6157",
+      "name": "Хит FM",
+      "band": "FM",
+      "frequencyKhz": 98800
+    },
+    {
+      "id": "tyumen-73-nashe-radio-6158",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 99200
+    },
+    {
+      "id": "tyumen-73-radio-kp-6159",
+      "name": "Радио КП",
+      "band": "FM",
+      "frequencyKhz": 99600
+    },
+    {
+      "id": "tyumen-73-mayak-6160",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 100000
+    },
+    {
+      "id": "tyumen-73-radio-rbk-6161",
+      "name": "Радио РБК",
+      "band": "FM",
+      "frequencyKhz": 100600
+    },
+    {
+      "id": "tyumen-73-radio-shanson-6162",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 101000
+    },
+    {
+      "id": "tyumen-73-pi-fm-16102",
+      "name": "Пи FM",
+      "band": "FM",
+      "frequencyKhz": 101400
+    },
+    {
+      "id": "tyumen-73-evropa-6163",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 101800
+    },
+    {
+      "id": "tyumen-73-russkoe-radio-6164",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 102500
+    },
+    {
+      "id": "tyumen-73-semyorka-6165",
+      "name": "Семёрка",
+      "band": "FM",
+      "frequencyKhz": 103100
+    },
+    {
+      "id": "tyumen-73-detskoe-radio-6167",
+      "name": "Детское радио",
+      "band": "FM",
+      "frequencyKhz": 104200
+    },
+    {
+      "id": "tyumen-73-krasnaya-armiya-6168",
+      "name": "Красная Армия",
+      "band": "FM",
+      "frequencyKhz": 104600
+    },
+    {
+      "id": "tyumen-73-retro-fm-6169",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 105100
+    },
+    {
+      "id": "tyumen-73-dipol-fm-6170",
+      "name": "Диполь FM",
+      "band": "FM",
+      "frequencyKhz": 105600
+    },
+    {
+      "id": "tyumen-73-avtoradio-6171",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 106100
+    },
+    {
+      "id": "tyumen-73-love-radio-6172",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 106500
+    },
+    {
+      "id": "tyumen-73-dorozhnoe-radio-6173",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 107000
+    },
+    {
+      "id": "tyumen-73-radio-yugra-6174",
+      "name": "Радио Югра",
+      "band": "FM",
+      "frequencyKhz": 107400
+    }
+  ]
+}

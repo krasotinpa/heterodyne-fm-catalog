@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "artemovskiy-67",
+    "name": "Артемовский"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%90%D1%80%D1%82%D0%B5%D0%BC%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9&obl=67"
+  },
+  "stations": [
+    {
+      "id": "artemovskiy-67-avtoradio-16450",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 89400
+    },
+    {
+      "id": "artemovskiy-67-novoe-radio-16455",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 90600
+    }
+  ]
+}

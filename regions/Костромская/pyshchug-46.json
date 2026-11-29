@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "pyshchug-46",
+    "name": "Пыщуг"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9F%D1%8B%D1%89%D1%83%D0%B3&obl=46"
+  },
+  "stations": [
+    {
+      "id": "pyshchug-46-radio-rossii-13953",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103500
+    }
+  ]
+}

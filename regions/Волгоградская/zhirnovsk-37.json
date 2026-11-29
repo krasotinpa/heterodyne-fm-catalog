@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "zhirnovsk-37",
+    "name": "Жирновск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%96%D0%B8%D1%80%D0%BD%D0%BE%D0%B2%D1%81%D0%BA&obl=37"
+  },
+  "stations": [
+    {
+      "id": "zhirnovsk-37-novaya-volna-17057",
+      "name": "Новая волна",
+      "band": "FM",
+      "frequencyKhz": 90000
+    },
+    {
+      "id": "zhirnovsk-37-radio-vilgan-11465",
+      "name": "Радио Вилган",
+      "band": "FM",
+      "frequencyKhz": 101600
+    },
+    {
+      "id": "zhirnovsk-37-volgograd-fm-13040",
+      "name": "Волгоград FM",
+      "band": "FM",
+      "frequencyKhz": 102000
+    },
+    {
+      "id": "zhirnovsk-37-dorozhnoe-radio-11991",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 103200
+    },
+    {
+      "id": "zhirnovsk-37-radio-rossii-14002",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103600
+    },
+    {
+      "id": "zhirnovsk-37-avtoradio-16048",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 104000
+    },
+    {
+      "id": "zhirnovsk-37-radio-zhirnovsk-12539",
+      "name": "Радио Жирновск",
+      "band": "FM",
+      "frequencyKhz": 105900
+    }
+  ]
+}

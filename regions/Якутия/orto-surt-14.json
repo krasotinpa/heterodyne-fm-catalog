@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "orto-surt-14",
+    "name": "Орто-Сурт"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9E%D1%80%D1%82%D0%BE-%D0%A1%D1%83%D1%80%D1%82&obl=14"
+  },
+  "stations": [
+    {
+      "id": "orto-surt-14-radio-sakha-10885",
+      "name": "Радио Саха",
+      "band": "FM",
+      "frequencyKhz": 102100
+    }
+  ]
+}

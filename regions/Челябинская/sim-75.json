@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "sim-75",
+    "name": "Сим"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D0%B8%D0%BC&obl=75"
+  },
+  "stations": [
+    {
+      "id": "sim-75-avtoradio-12669",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 104300
+    },
+    {
+      "id": "sim-75-radio-rossii-14710",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 104800
+    },
+    {
+      "id": "sim-75-radio-dacha-11061",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 106900
+    }
+  ]
+}

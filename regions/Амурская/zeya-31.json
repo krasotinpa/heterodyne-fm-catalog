@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "zeya-31",
+    "name": "Зея"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%97%D0%B5%D1%8F&obl=31"
+  },
+  "stations": [
+    {
+      "id": "zeya-31-evropa-11407",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 102800
+    },
+    {
+      "id": "zeya-31-radio-rossii-8119",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103400
+    },
+    {
+      "id": "zeya-31-dorozhnoe-radio-13016",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 105400
+    }
+  ]
+}

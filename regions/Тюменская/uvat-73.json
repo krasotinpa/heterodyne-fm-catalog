@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "uvat-73",
+    "name": "Уват"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A3%D0%B2%D0%B0%D1%82&obl=73"
+  },
+  "stations": [
+    {
+      "id": "uvat-73-radio-vera-10321",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 100400
+    },
+    {
+      "id": "uvat-73-radio-rossii-15246",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 101800
+    },
+    {
+      "id": "uvat-73-semyorka-6236",
+      "name": "Семёрка",
+      "band": "FM",
+      "frequencyKhz": 102300
+    },
+    {
+      "id": "uvat-73-avtoradio-6257",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 103400
+    }
+  ]
+}

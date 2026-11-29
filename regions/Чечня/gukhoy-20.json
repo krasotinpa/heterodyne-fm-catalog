@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "gukhoy-20",
+    "name": "Гухой"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%93%D1%83%D1%85%D0%BE%D0%B9&obl=20"
+  },
+  "stations": [
+    {
+      "id": "gukhoy-20-radio-rossii-4481",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 88100
+    },
+    {
+      "id": "gukhoy-20-mayak-4483",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 88500
+    }
+  ]
+}

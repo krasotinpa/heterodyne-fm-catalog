@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "mgachi-66",
+    "name": "Мгачи"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9C%D0%B3%D0%B0%D1%87%D0%B8&obl=66"
+  },
+  "stations": [
+    {
+      "id": "mgachi-66-radio-rossii-14330",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103900
+    },
+    {
+      "id": "mgachi-66-radio-astv-15926",
+      "name": "Радио АСТВ",
+      "band": "FM",
+      "frequencyKhz": 105100
+    }
+  ]
+}

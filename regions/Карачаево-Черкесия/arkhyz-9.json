@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "arkhyz-9",
+    "name": "Архыз"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%90%D1%80%D1%85%D1%8B%D0%B7&obl=9"
+  },
+  "stations": [
+    {
+      "id": "arkhyz-9-radio-rossii-11853",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102800
+    },
+    {
+      "id": "arkhyz-9-kchr-fm-12486",
+      "name": "КЧР FM",
+      "band": "FM",
+      "frequencyKhz": 103200
+    }
+  ]
+}

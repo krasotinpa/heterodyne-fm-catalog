@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kyra-23",
+    "name": "Кыра"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D1%8B%D1%80%D0%B0&obl=23"
+  },
+  "stations": [
+    {
+      "id": "kyra-23-radio-rossii-7934",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103700
+    }
+  ]
+}

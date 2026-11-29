@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "krivosheino-71",
+    "name": "Кривошеино"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D1%80%D0%B8%D0%B2%D0%BE%D1%88%D0%B5%D0%B8%D0%BD%D0%BE&obl=71"
+  },
+  "stations": [
+    {
+      "id": "krivosheino-71-radio-sibir-9516",
+      "name": "Радио Сибирь",
+      "band": "FM",
+      "frequencyKhz": 102700
+    },
+    {
+      "id": "krivosheino-71-radio-rossii-15469",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 104500
+    }
+  ]
+}

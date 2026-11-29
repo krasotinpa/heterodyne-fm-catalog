@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "babayurt-5",
+    "name": "Бабаюрт"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D0%B0%D0%B1%D0%B0%D1%8E%D1%80%D1%82&obl=5"
+  },
+  "stations": [
+    {
+      "id": "babayurt-5-dialog-fm-16404",
+      "name": "Диалог FM",
+      "band": "FM",
+      "frequencyKhz": 87800
+    }
+  ]
+}

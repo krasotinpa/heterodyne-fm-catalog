@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "ostrovnoy-53",
+    "name": "Островной"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9E%D1%81%D1%82%D1%80%D0%BE%D0%B2%D0%BD%D0%BE%D0%B9&obl=53"
+  },
+  "stations": [
+    {
+      "id": "ostrovnoy-53-militseyskaya-volna-515",
+      "name": "Милицейская волна",
+      "band": "FM",
+      "frequencyKhz": 102600
+    },
+    {
+      "id": "ostrovnoy-53-radio-rossii-516",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 106100
+    }
+  ]
+}

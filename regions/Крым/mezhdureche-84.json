@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "mezhdureche-84",
+    "name": "Междуречье"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9C%D0%B5%D0%B6%D0%B4%D1%83%D1%80%D0%B5%D1%87%D1%8C%D0%B5&obl=84"
+  },
+  "stations": [
+    {
+      "id": "mezhdureche-84-radio-more-13770",
+      "name": "Радио Море",
+      "band": "FM",
+      "frequencyKhz": 104300
+    },
+    {
+      "id": "mezhdureche-84-radio-krym-13890",
+      "name": "Радио Крым",
+      "band": "FM",
+      "frequencyKhz": 106600
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "yuzhnyy-30",
+    "name": "Южный"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%AE%D0%B6%D0%BD%D1%8B%D0%B9&obl=30"
+  },
+  "stations": [
+    {
+      "id": "yuzhnyy-30-radio-rossii-14313",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102000
+    }
+  ]
+}

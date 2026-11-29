@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "krabozavodskoe-66",
+    "name": "Крабозаводское"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D1%80%D0%B0%D0%B1%D0%BE%D0%B7%D0%B0%D0%B2%D0%BE%D0%B4%D1%81%D0%BA%D0%BE%D0%B5&obl=66"
+  },
+  "stations": [
+    {
+      "id": "krabozavodskoe-66-radio-rossii-8500",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102600
+    },
+    {
+      "id": "krabozavodskoe-66-radio-astv-15776",
+      "name": "Радио АСТВ",
+      "band": "FM",
+      "frequencyKhz": 104700
+    }
+  ]
+}

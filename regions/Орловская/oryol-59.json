@@ -1,0 +1,170 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "oryol-59",
+    "name": "Орёл"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9E%D1%80%D1%91%D0%BB&obl=59"
+  },
+  "stations": [
+    {
+      "id": "oryol-59-nashe-radio-14614",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 91500
+    },
+    {
+      "id": "oryol-59-vesti-fm-11506",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 92000
+    },
+    {
+      "id": "oryol-59-marusya-fm-15999",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 92500
+    },
+    {
+      "id": "oryol-59-radio-vera-13813",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 95600
+    },
+    {
+      "id": "oryol-59-retro-fm-11540",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 96200
+    },
+    {
+      "id": "oryol-59-radio-shanson-13814",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 96700
+    },
+    {
+      "id": "oryol-59-comedy-radio-16000",
+      "name": "Comedy Radio",
+      "band": "FM",
+      "frequencyKhz": 97900
+    },
+    {
+      "id": "oryol-59-kalina-krasnaya-391",
+      "name": "Калина красная",
+      "band": "FM",
+      "frequencyKhz": 98500
+    },
+    {
+      "id": "oryol-59-mayak-11559",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 99200
+    },
+    {
+      "id": "oryol-59-dorozhnoe-radio-392",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 99600
+    },
+    {
+      "id": "oryol-59-russkoe-radio-393",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 100000
+    },
+    {
+      "id": "oryol-59-ekspress-radio-394",
+      "name": "Экспресс Радио",
+      "band": "FM",
+      "frequencyKhz": 100400
+    },
+    {
+      "id": "oryol-59-evropa-396",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 100900
+    },
+    {
+      "id": "oryol-59-nrj-397",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 101400
+    },
+    {
+      "id": "oryol-59-radio-7-398",
+      "name": "Радио 7",
+      "band": "FM",
+      "frequencyKhz": 101800
+    },
+    {
+      "id": "oryol-59-radio-rossii-399",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102300
+    },
+    {
+      "id": "oryol-59-love-radio-400",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 103000
+    },
+    {
+      "id": "oryol-59-radio-vanya-401",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 103500
+    },
+    {
+      "id": "oryol-59-yumor-fm-11580",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 103900
+    },
+    {
+      "id": "oryol-59-avtoradio-402",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 104300
+    },
+    {
+      "id": "oryol-59-radio-monte-karlo-403",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 104800
+    },
+    {
+      "id": "oryol-59-dfm-404",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 105500
+    },
+    {
+      "id": "oryol-59-radio-dacha-12113",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 106100
+    },
+    {
+      "id": "oryol-59-like-fm-405",
+      "name": "Like FM",
+      "band": "FM",
+      "frequencyKhz": 106800
+    },
+    {
+      "id": "oryol-59-radio-maksimum-406",
+      "name": "Радио Максимум",
+      "band": "FM",
+      "frequencyKhz": 107400
+    },
+    {
+      "id": "oryol-59-novoe-radio-407",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 107800
+    }
+  ]
+}

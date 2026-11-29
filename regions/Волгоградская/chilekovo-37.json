@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "chilekovo-37",
+    "name": "Чилеково"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A7%D0%B8%D0%BB%D0%B5%D0%BA%D0%BE%D0%B2%D0%BE&obl=37"
+  },
+  "stations": [
+    {
+      "id": "chilekovo-37-evropa-16250",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 87700
+    },
+    {
+      "id": "chilekovo-37-radio-rossii-13971",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 100400
+    }
+  ]
+}

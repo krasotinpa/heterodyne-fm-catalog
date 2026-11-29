@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "vakhovsk-81",
+    "name": "Ваховск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%92%D0%B0%D1%85%D0%BE%D0%B2%D1%81%D0%BA&obl=81"
+  },
+  "stations": [
+    {
+      "id": "vakhovsk-81-radio-rossii-14796",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 100000
+    },
+    {
+      "id": "vakhovsk-81-radio-yugra-9210",
+      "name": "Радио Югра",
+      "band": "FM",
+      "frequencyKhz": 103600
+    }
+  ]
+}

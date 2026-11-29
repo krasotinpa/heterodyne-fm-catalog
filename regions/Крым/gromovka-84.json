@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "gromovka-84",
+    "name": "Громовка"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%93%D1%80%D0%BE%D0%BC%D0%BE%D0%B2%D0%BA%D0%B0&obl=84"
+  },
+  "stations": [
+    {
+      "id": "gromovka-84-radio-more-14409",
+      "name": "Радио Море",
+      "band": "FM",
+      "frequencyKhz": 91800
+    },
+    {
+      "id": "gromovka-84-radio-krym-13879",
+      "name": "Радио Крым",
+      "band": "FM",
+      "frequencyKhz": 100800
+    }
+  ]
+}

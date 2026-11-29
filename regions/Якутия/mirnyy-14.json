@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "mirnyy-14",
+    "name": "Мирный"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9C%D0%B8%D1%80%D0%BD%D1%8B%D0%B9&obl=14"
+  },
+  "stations": [
+    {
+      "id": "mirnyy-14-almaznyy-kray-10652",
+      "name": "Алмазный край",
+      "band": "FM",
+      "frequencyKhz": 102400
+    },
+    {
+      "id": "mirnyy-14-russkoe-radio-10654",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 103500
+    },
+    {
+      "id": "mirnyy-14-evropa-10655",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 104400
+    },
+    {
+      "id": "mirnyy-14-radio-sakha-10657",
+      "name": "Радио Саха",
+      "band": "FM",
+      "frequencyKhz": 105400
+    }
+  ]
+}

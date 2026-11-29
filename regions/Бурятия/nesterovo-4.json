@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "nesterovo-4",
+    "name": "Нестерово"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9D%D0%B5%D1%81%D1%82%D0%B5%D1%80%D0%BE%D0%B2%D0%BE&obl=4"
+  },
+  "stations": [
+    {
+      "id": "nesterovo-4-radio-rossii-12032",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 107500
+    }
+  ]
+}

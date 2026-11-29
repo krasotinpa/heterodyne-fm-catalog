@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "artyomovskiy-67",
+    "name": "Артёмовский"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%90%D1%80%D1%82%D1%91%D0%BC%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9&obl=67"
+  },
+  "stations": [
+    {
+      "id": "artyomovskiy-67-volna-fm-15736",
+      "name": "Волна FM",
+      "band": "FM",
+      "frequencyKhz": 88400
+    },
+    {
+      "id": "artyomovskiy-67-radio-dacha-11915",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 99300
+    },
+    {
+      "id": "artyomovskiy-67-radio-si-5558",
+      "name": "Радио Си",
+      "band": "FM",
+      "frequencyKhz": 100700
+    },
+    {
+      "id": "artyomovskiy-67-russkoe-radio-14143",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 101400
+    },
+    {
+      "id": "artyomovskiy-67-radio-rossii-11914",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103800
+    },
+    {
+      "id": "artyomovskiy-67-kanal-voskresenie-14728",
+      "name": "Канал Воскресение",
+      "band": "FM",
+      "frequencyKhz": 106700
+    }
+  ]
+}

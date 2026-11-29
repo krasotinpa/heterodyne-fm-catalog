@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "troitskoe-30",
+    "name": "Троицкое"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A2%D1%80%D0%BE%D0%B8%D1%86%D0%BA%D0%BE%D0%B5&obl=30"
+  },
+  "stations": [
+    {
+      "id": "troitskoe-30-radio-rossii-14318",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 100000
+    },
+    {
+      "id": "troitskoe-30-vostok-rossii-17246",
+      "name": "Восток России",
+      "band": "FM",
+      "frequencyKhz": 103900
+    }
+  ]
+}

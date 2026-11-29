@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "shipunovo-22",
+    "name": "Шипуново"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A8%D0%B8%D0%BF%D1%83%D0%BD%D0%BE%D0%B2%D0%BE&obl=22"
+  },
+  "stations": [
+    {
+      "id": "shipunovo-22-radio-rossii-13522",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 100900
+    },
+    {
+      "id": "shipunovo-22-militseyskaya-volna-13862",
+      "name": "Милицейская волна",
+      "band": "FM",
+      "frequencyKhz": 105000
+    }
+  ]
+}

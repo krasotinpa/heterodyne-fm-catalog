@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "sovetskaya-gavan-30",
+    "name": "Советская Гавань"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%93%D0%B0%D0%B2%D0%B0%D0%BD%D1%8C&obl=30"
+  },
+  "stations": [
+    {
+      "id": "sovetskaya-gavan-30-radio-rossii-8207",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102600
+    },
+    {
+      "id": "sovetskaya-gavan-30-shokolad-fm-8208",
+      "name": "Шоколад FM",
+      "band": "FM",
+      "frequencyKhz": 103100
+    },
+    {
+      "id": "sovetskaya-gavan-30-vostok-rossii-8209",
+      "name": "Восток России",
+      "band": "FM",
+      "frequencyKhz": 103600
+    },
+    {
+      "id": "sovetskaya-gavan-30-retro-fm-8211",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 104500
+    },
+    {
+      "id": "sovetskaya-gavan-30-evropa-8212",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 105000
+    },
+    {
+      "id": "sovetskaya-gavan-30-radio-shanson-8213",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 105400
+    },
+    {
+      "id": "sovetskaya-gavan-30-vostok-rossii-12262",
+      "name": "Восток России",
+      "band": "FM",
+      "frequencyKhz": 105800
+    },
+    {
+      "id": "sovetskaya-gavan-30-radio-kp-12831",
+      "name": "Радио КП",
+      "band": "FM",
+      "frequencyKhz": 107100
+    }
+  ]
+}

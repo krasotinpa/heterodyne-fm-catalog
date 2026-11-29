@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "novopokrovskaya-25",
+    "name": "Новопокровская"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9D%D0%BE%D0%B2%D0%BE%D0%BF%D0%BE%D0%BA%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F&obl=25"
+  },
+  "stations": [
+    {
+      "id": "novopokrovskaya-25-pervoe-radio-4371",
+      "name": "Первое радио",
+      "band": "FM",
+      "frequencyKhz": 104000
+    },
+    {
+      "id": "novopokrovskaya-25-retro-fm-13756",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 105500
+    },
+    {
+      "id": "novopokrovskaya-25-dorozhnoe-radio-11701",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 106900
+    },
+    {
+      "id": "novopokrovskaya-25-avtoradio-11705",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 107600
+    }
+  ]
+}

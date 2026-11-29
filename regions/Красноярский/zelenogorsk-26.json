@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "zelenogorsk-26",
+    "name": "Зеленогорск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%97%D0%B5%D0%BB%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA&obl=26"
+  },
+  "stations": [
+    {
+      "id": "zelenogorsk-26-russkoe-radio-7296",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 101500
+    },
+    {
+      "id": "zelenogorsk-26-dorozhnoe-radio-7297",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 102100
+    },
+    {
+      "id": "zelenogorsk-26-evropa-7298",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 102500
+    },
+    {
+      "id": "zelenogorsk-26-yumor-fm-7300",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 104500
+    },
+    {
+      "id": "zelenogorsk-26-radio-rossii-14940",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 106400
+    },
+    {
+      "id": "zelenogorsk-26-zelyonyy-gorod-7301",
+      "name": "Зелёный город",
+      "band": "FM",
+      "frequencyKhz": 107000
+    }
+  ]
+}

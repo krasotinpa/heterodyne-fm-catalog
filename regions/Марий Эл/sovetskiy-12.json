@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "sovetskiy-12",
+    "name": "Советский"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%B8%D0%B9&obl=12"
+  },
+  "stations": [
+    {
+      "id": "sovetskiy-12-radio-rossii-14669",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 106900
+    }
+  ]
+}

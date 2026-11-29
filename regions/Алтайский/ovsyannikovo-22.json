@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "ovsyannikovo-22",
+    "name": "Овсянниково"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9E%D0%B2%D1%81%D1%8F%D0%BD%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D0%BE&obl=22"
+  },
+  "stations": [
+    {
+      "id": "ovsyannikovo-22-radio-rossii-13519",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 100300
+    }
+  ]
+}

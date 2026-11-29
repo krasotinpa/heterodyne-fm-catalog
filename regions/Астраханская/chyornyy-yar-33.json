@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "chyornyy-yar-33",
+    "name": "Чёрный Яр"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A7%D1%91%D1%80%D0%BD%D1%8B%D0%B9+%D0%AF%D1%80&obl=33"
+  },
+  "stations": [
+    {
+      "id": "chyornyy-yar-33-yuzhnaya-volna-3673",
+      "name": "Южная волна",
+      "band": "FM",
+      "frequencyKhz": 103700
+    },
+    {
+      "id": "chyornyy-yar-33-radio-rossii-3674",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 105300
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "belovo-44",
+    "name": "Белово"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D0%B5%D0%BB%D0%BE%D0%B2%D0%BE&obl=44"
+  },
+  "stations": [
+    {
+      "id": "belovo-44-russkoe-radio-13205",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 94400
+    },
+    {
+      "id": "belovo-44-love-radio-7116",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 95400
+    },
+    {
+      "id": "belovo-44-novoe-radio-7117",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 95800
+    },
+    {
+      "id": "belovo-44-evropa-7118",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 96300
+    },
+    {
+      "id": "belovo-44-radio-dacha-9445",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 96700
+    },
+    {
+      "id": "belovo-44-radio-monte-karlo-11470",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 98400
+    },
+    {
+      "id": "belovo-44-avtoradio-7109",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 101300
+    },
+    {
+      "id": "belovo-44-radio-vanya-7119",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 102100
+    },
+    {
+      "id": "belovo-44-kuzbass-fm-7122",
+      "name": "Кузбасс FM",
+      "band": "FM",
+      "frequencyKhz": 104500
+    },
+    {
+      "id": "belovo-44-nrj-7123",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 106100
+    },
+    {
+      "id": "belovo-44-avtoradio-7124",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 107000
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "golovnino-66",
+    "name": "Головнино"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%93%D0%BE%D0%BB%D0%BE%D0%B2%D0%BD%D0%B8%D0%BD%D0%BE&obl=66"
+  },
+  "stations": [
+    {
+      "id": "golovnino-66-radio-rossii-14217",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102800
+    },
+    {
+      "id": "golovnino-66-radio-astv-15774",
+      "name": "Радио АСТВ",
+      "band": "FM",
+      "frequencyKhz": 104400
+    }
+  ]
+}

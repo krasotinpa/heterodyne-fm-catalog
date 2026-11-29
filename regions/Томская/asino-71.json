@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "asino-71",
+    "name": "Асино"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%90%D1%81%D0%B8%D0%BD%D0%BE&obl=71"
+  },
+  "stations": [
+    {
+      "id": "asino-71-dorozhnoe-radio-6606",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 101500
+    },
+    {
+      "id": "asino-71-radio-rossii-6607",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102300
+    },
+    {
+      "id": "asino-71-radio-shanson-14146",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 103200
+    },
+    {
+      "id": "asino-71-radio-sibir-7621",
+      "name": "Радио Сибирь",
+      "band": "FM",
+      "frequencyKhz": 103600
+    },
+    {
+      "id": "asino-71-mayo-radio-13846",
+      "name": "Маё радио",
+      "band": "FM",
+      "frequencyKhz": 104400
+    },
+    {
+      "id": "asino-71-radio-vanya-16228",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 104800
+    }
+  ]
+}

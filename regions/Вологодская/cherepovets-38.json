@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "cherepovets-38",
+    "name": "Череповец"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A7%D0%B5%D1%80%D0%B5%D0%BF%D0%BE%D0%B2%D0%B5%D1%86&obl=38"
+  },
+  "stations": [
+    {
+      "id": "cherepovets-38-dfm-15268",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 87500
+    },
+    {
+      "id": "cherepovets-38-radio-dacha-15269",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 87900
+    },
+    {
+      "id": "cherepovets-38-radio-shanson-16442",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 88400
+    },
+    {
+      "id": "cherepovets-38-like-fm-16443",
+      "name": "Like FM",
+      "band": "FM",
+      "frequencyKhz": 90600
+    },
+    {
+      "id": "cherepovets-38-nrj-13331",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 91000
+    },
+    {
+      "id": "cherepovets-38-detskoe-radio-16517",
+      "name": "Детское радио",
+      "band": "FM",
+      "frequencyKhz": 91600
+    },
+    {
+      "id": "cherepovets-38-vesti-fm-14695",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 100700
+    },
+    {
+      "id": "cherepovets-38-avtoradio-606",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 101200
+    },
+    {
+      "id": "cherepovets-38-evropa-607",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 101600
+    },
+    {
+      "id": "cherepovets-38-russkoe-radio-608",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 102100
+    },
+    {
+      "id": "cherepovets-38-mayak-609",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 102500
+    },
+    {
+      "id": "cherepovets-38-retro-fm-610",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 103000
+    },
+    {
+      "id": "cherepovets-38-radio-rossii-611",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103400
+    },
+    {
+      "id": "cherepovets-38-dorozhnoe-radio-612",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 103900
+    },
+    {
+      "id": "cherepovets-38-radio-transmit-613",
+      "name": "Радио Трансмит",
+      "band": "FM",
+      "frequencyKhz": 104600
+    },
+    {
+      "id": "cherepovets-38-love-radio-14295",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 105000
+    },
+    {
+      "id": "cherepovets-38-nashe-radio-13332",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 105400
+    },
+    {
+      "id": "cherepovets-38-radio-vera-616",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 106700
+    }
+  ]
+}

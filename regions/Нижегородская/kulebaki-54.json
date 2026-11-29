@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kulebaki-54",
+    "name": "Кулебаки"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D1%83%D0%BB%D0%B5%D0%B1%D0%B0%D0%BA%D0%B8&obl=54"
+  },
+  "stations": [
+    {
+      "id": "kulebaki-54-dorozhnoe-radio-17067",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 91900
+    },
+    {
+      "id": "kulebaki-54-radio-landysh-12214",
+      "name": "Радио Ландыш",
+      "band": "FM",
+      "frequencyKhz": 98200
+    },
+    {
+      "id": "kulebaki-54-evropa-16274",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 100100
+    }
+  ]
+}

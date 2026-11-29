@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "isyangulovo-3",
+    "name": "Исянгулово"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%98%D1%81%D1%8F%D0%BD%D0%B3%D1%83%D0%BB%D0%BE%D0%B2%D0%BE&obl=3"
+  },
+  "stations": [
+    {
+      "id": "isyangulovo-3-radio-rossii-14154",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102000
+    }
+  ]
+}

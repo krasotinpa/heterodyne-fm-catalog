@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "chudovo-55",
+    "name": "Чудово"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A7%D1%83%D0%B4%D0%BE%D0%B2%D0%BE&obl=55"
+  },
+  "stations": [
+    {
+      "id": "chudovo-55-radio-rossii-244",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 107300
+    }
+  ]
+}

@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "revision": "2024-12-07",
+  "revision": "2026-11-29",
   "region": {
     "id": "moskva",
     "name": "Москва"
   },
   "source": {
     "text": "vcfm.ru",
-    "url": "https://vcfm.ru/"
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0&obl=77"
   },
   "stations": [
     {
@@ -89,8 +89,8 @@
       "frequencyKhz": 92400
     },
     {
-      "id": "moskva-radio-karnaval",
-      "name": "Радио Карнавал",
+      "id": "moskva-radio-rbk-1470",
+      "name": "Радио РБК",
       "band": "FM",
       "frequencyKhz": 92800
     },
@@ -281,8 +281,8 @@
       "frequencyKhz": 105000
     },
     {
-      "id": "moskva-capital-fm",
-      "name": "Capital FM",
+      "id": "moskva-radio-moskvy-1503",
+      "name": "Радио Москвы",
       "band": "FM",
       "frequencyKhz": 105300
     },
@@ -305,8 +305,8 @@
       "frequencyKhz": 106600
     },
     {
-      "id": "moskva-kiss-fm",
-      "name": "Kiss FM",
+      "id": "moskva-marusya-fm-1507",
+      "name": "Маруся FM",
       "band": "FM",
       "frequencyKhz": 107000
     },

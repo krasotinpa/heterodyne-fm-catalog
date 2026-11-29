@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "payuta-83",
+    "name": "Паюта"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9F%D0%B0%D1%8E%D1%82%D0%B0&obl=83"
+  },
+  "stations": [
+    {
+      "id": "payuta-83-avtoradio-14246",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 100300
+    }
+  ]
+}

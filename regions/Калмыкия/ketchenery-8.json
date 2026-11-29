@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "ketchenery-8",
+    "name": "Кетченеры"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%B5%D1%82%D1%87%D0%B5%D0%BD%D0%B5%D1%80%D1%8B&obl=8"
+  },
+  "stations": [
+    {
+      "id": "ketchenery-8-radio-rossii-3599",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102800
+    }
+  ]
+}

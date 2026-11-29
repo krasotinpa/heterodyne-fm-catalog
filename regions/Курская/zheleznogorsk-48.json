@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "zheleznogorsk-48",
+    "name": "Железногорск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%96%D0%B5%D0%BB%D0%B5%D0%B7%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA&obl=48"
+  },
+  "stations": [
+    {
+      "id": "zheleznogorsk-48-nashe-radio-16918",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 88200
+    },
+    {
+      "id": "zheleznogorsk-48-yumor-fm-2075",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 92800
+    },
+    {
+      "id": "zheleznogorsk-48-radio-vera-16924",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 94000
+    },
+    {
+      "id": "zheleznogorsk-48-love-radio-2076",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 95800
+    },
+    {
+      "id": "zheleznogorsk-48-dorozhnoe-radio-2078",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 96900
+    },
+    {
+      "id": "zheleznogorsk-48-radio-dacha-2079",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 98600
+    },
+    {
+      "id": "zheleznogorsk-48-zhelezo-fm-2080",
+      "name": "Железо ФМ",
+      "band": "FM",
+      "frequencyKhz": 99000
+    },
+    {
+      "id": "zheleznogorsk-48-evropa-2081",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 100200
+    },
+    {
+      "id": "zheleznogorsk-48-radio-7-2082",
+      "name": "Радио 7",
+      "band": "FM",
+      "frequencyKhz": 100600
+    },
+    {
+      "id": "zheleznogorsk-48-radio-shanson-2084",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 101900
+    },
+    {
+      "id": "zheleznogorsk-48-avtoradio-2085",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 102700
+    },
+    {
+      "id": "zheleznogorsk-48-russkoe-radio-2086",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 103200
+    },
+    {
+      "id": "zheleznogorsk-48-radio-kurs-2088",
+      "name": "Радио Курс",
+      "band": "FM",
+      "frequencyKhz": 105200
+    }
+  ]
+}

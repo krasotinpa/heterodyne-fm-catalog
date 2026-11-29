@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kochubey-5",
+    "name": "Кочубей"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%BE%D1%87%D1%83%D0%B1%D0%B5%D0%B9&obl=5"
+  },
+  "stations": [
+    {
+      "id": "kochubey-5-dialog-fm-6782",
+      "name": "Диалог FM",
+      "band": "FM",
+      "frequencyKhz": 102000
+    },
+    {
+      "id": "kochubey-5-radio-rossii-15162",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102900
+    }
+  ]
+}

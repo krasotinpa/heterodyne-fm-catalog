@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "bogoroditsk-72",
+    "name": "Богородицк"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D0%BE%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%B8%D1%86%D0%BA&obl=72"
+  },
+  "stations": [
+    {
+      "id": "bogoroditsk-72-avtoradio-16385",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 88600
+    },
+    {
+      "id": "bogoroditsk-72-radio-vanya-6717",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 102300
+    }
+  ]
+}

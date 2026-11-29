@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "usinsk-11",
+    "name": "Усинск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A3%D1%81%D0%B8%D0%BD%D1%81%D0%BA&obl=11"
+  },
+  "stations": [
+    {
+      "id": "usinsk-11-dorozhnoe-radio-16864",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 100400
+    },
+    {
+      "id": "usinsk-11-radio-rossii-2641",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102500
+    },
+    {
+      "id": "usinsk-11-avtoradio-2644",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 102900
+    },
+    {
+      "id": "usinsk-11-radio-dacha-13787",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 105300
+    },
+    {
+      "id": "usinsk-11-russkoe-radio-2639",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 105700
+    },
+    {
+      "id": "usinsk-11-evropa-2640",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 106200
+    },
+    {
+      "id": "usinsk-11-khit-fm-2643",
+      "name": "Хит FM",
+      "band": "FM",
+      "frequencyKhz": 107400
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "biryuch-34",
+    "name": "Бирюч"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D0%B8%D1%80%D1%8E%D1%87&obl=34"
+  },
+  "stations": [
+    {
+      "id": "biryuch-34-marusya-fm-2231",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 90800
+    },
+    {
+      "id": "biryuch-34-radio-rus-6733",
+      "name": "Радио Русь",
+      "band": "FM",
+      "frequencyKhz": 99500
+    },
+    {
+      "id": "biryuch-34-mir-belogorya-2230",
+      "name": "Мир Белогорья",
+      "band": "FM",
+      "frequencyKhz": 104700
+    },
+    {
+      "id": "biryuch-34-radio-vanya-2229",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 106000
+    }
+  ]
+}

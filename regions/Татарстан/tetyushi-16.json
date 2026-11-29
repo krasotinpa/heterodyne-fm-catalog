@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "tetyushi-16",
+    "name": "Тетюши"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A2%D0%B5%D1%82%D1%8E%D1%88%D0%B8&obl=16"
+  },
+  "stations": [
+    {
+      "id": "tetyushi-16-mariya-fm-3189",
+      "name": "Мария FM",
+      "band": "FM",
+      "frequencyKhz": 88200
+    },
+    {
+      "id": "tetyushi-16-radio-rossii-13715",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 104800
+    }
+  ]
+}

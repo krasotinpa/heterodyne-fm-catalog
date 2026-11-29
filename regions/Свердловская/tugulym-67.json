@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "tugulym-67",
+    "name": "Тугулым"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A2%D1%83%D0%B3%D1%83%D0%BB%D1%8B%D0%BC&obl=67"
+  },
+  "stations": [
+    {
+      "id": "tugulym-67-kanal-voskresenie-15577",
+      "name": "Канал Воскресение",
+      "band": "FM",
+      "frequencyKhz": 88600
+    },
+    {
+      "id": "tugulym-67-radio-rossii-16129",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 95500
+    }
+  ]
+}

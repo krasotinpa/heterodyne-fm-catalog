@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kirovo-14",
+    "name": "Кирово"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%B8%D1%80%D0%BE%D0%B2%D0%BE&obl=14"
+  },
+  "stations": [
+    {
+      "id": "kirovo-14-radio-sakha-10819",
+      "name": "Радио Саха",
+      "band": "FM",
+      "frequencyKhz": 103000
+    }
+  ]
+}

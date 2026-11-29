@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "zheleznogorsk-ilimskiy-41",
+    "name": "Железногорск-Илимский"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%96%D0%B5%D0%BB%D0%B5%D0%B7%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA-%D0%98%D0%BB%D0%B8%D0%BC%D1%81%D0%BA%D0%B8%D0%B9&obl=41"
+  },
+  "stations": [
+    {
+      "id": "zheleznogorsk-ilimskiy-41-avtoradio-12235",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 87500
+    },
+    {
+      "id": "zheleznogorsk-ilimskiy-41-khit-fm-9493",
+      "name": "Хит FM",
+      "band": "FM",
+      "frequencyKhz": 89500
+    },
+    {
+      "id": "zheleznogorsk-ilimskiy-41-radio-dacha-12236",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 102700
+    },
+    {
+      "id": "zheleznogorsk-ilimskiy-41-russkoe-radio-7466",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 104000
+    },
+    {
+      "id": "zheleznogorsk-ilimskiy-41-radio-rossii-15171",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 106400
+    }
+  ]
+}

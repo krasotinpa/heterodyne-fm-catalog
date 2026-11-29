@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "agzu-28",
+    "name": "Агзу"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%90%D0%B3%D0%B7%D1%83&obl=28"
+  },
+  "stations": [
+    {
+      "id": "agzu-28-radio-rossii-8423",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103500
+    }
+  ]
+}

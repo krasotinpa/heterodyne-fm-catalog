@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "lensk-14",
+    "name": "Ленск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9B%D0%B5%D0%BD%D1%81%D0%BA&obl=14"
+  },
+  "stations": [
+    {
+      "id": "lensk-14-radio-rossii-14754",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 100900
+    },
+    {
+      "id": "lensk-14-radio-sakha-10891",
+      "name": "Радио Саха",
+      "band": "FM",
+      "frequencyKhz": 102000
+    },
+    {
+      "id": "lensk-14-retro-fm-12275",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 103900
+    },
+    {
+      "id": "lensk-14-almaznyy-kray-10756",
+      "name": "Алмазный край",
+      "band": "FM",
+      "frequencyKhz": 105000
+    }
+  ]
+}

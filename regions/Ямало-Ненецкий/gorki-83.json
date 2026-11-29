@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "gorki-83",
+    "name": "Горки"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%93%D0%BE%D1%80%D0%BA%D0%B8&obl=83"
+  },
+  "stations": [
+    {
+      "id": "gorki-83-like-fm-16424",
+      "name": "Like FM",
+      "band": "FM",
+      "frequencyKhz": 99000
+    },
+    {
+      "id": "gorki-83-avtoradio-13851",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 104000
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "issa-60",
+    "name": "Исса"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%98%D1%81%D1%81%D0%B0&obl=60"
+  },
+  "stations": [
+    {
+      "id": "issa-60-radio-rossii-15359",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 107700
+    }
+  ]
+}

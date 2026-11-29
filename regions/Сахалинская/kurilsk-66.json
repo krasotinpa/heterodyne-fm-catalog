@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kurilsk-66",
+    "name": "Курильск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D1%83%D1%80%D0%B8%D0%BB%D1%8C%D1%81%D0%BA&obl=66"
+  },
+  "stations": [
+    {
+      "id": "kurilsk-66-radio-rossii-14214",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102500
+    },
+    {
+      "id": "kurilsk-66-radio-astv-14083",
+      "name": "Радио АСТВ",
+      "band": "FM",
+      "frequencyKhz": 105500
+    }
+  ]
+}

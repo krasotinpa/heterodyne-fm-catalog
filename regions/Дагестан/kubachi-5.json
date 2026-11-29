@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kubachi-5",
+    "name": "Кубачи"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D1%83%D0%B1%D0%B0%D1%87%D0%B8&obl=5"
+  },
+  "stations": [
+    {
+      "id": "kubachi-5-radio-strana-gor-4684",
+      "name": "Радио Страна гор",
+      "band": "FM",
+      "frequencyKhz": 105500
+    }
+  ]
+}

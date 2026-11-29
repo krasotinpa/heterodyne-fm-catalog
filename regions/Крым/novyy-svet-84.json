@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "novyy-svet-84",
+    "name": "Новый Свет"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9D%D0%BE%D0%B2%D1%8B%D0%B9+%D0%A1%D0%B2%D0%B5%D1%82&obl=84"
+  },
+  "stations": [
+    {
+      "id": "novyy-svet-84-radio-vera-14625",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 105600
+    }
+  ]
+}

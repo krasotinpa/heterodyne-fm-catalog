@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "samburg-83",
+    "name": "Самбург"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D0%B0%D0%BC%D0%B1%D1%83%D1%80%D0%B3&obl=83"
+  },
+  "stations": [
+    {
+      "id": "samburg-83-dfm-9373",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 100700
+    }
+  ]
+}

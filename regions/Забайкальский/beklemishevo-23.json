@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "beklemishevo-23",
+    "name": "Беклемишево"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D0%B5%D0%BA%D0%BB%D0%B5%D0%BC%D0%B8%D1%88%D0%B5%D0%B2%D0%BE&obl=23"
+  },
+  "stations": [
+    {
+      "id": "beklemishevo-23-radio-rossii-15193",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102300
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "ugra-68",
+    "name": "Угра"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A3%D0%B3%D1%80%D0%B0&obl=68"
+  },
+  "stations": [
+    {
+      "id": "ugra-68-radio-rossii-15398",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 107400
+    }
+  ]
+}

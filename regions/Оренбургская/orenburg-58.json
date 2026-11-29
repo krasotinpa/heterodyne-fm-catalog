@@ -1,0 +1,158 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "orenburg-58",
+    "name": "Оренбург"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9E%D1%80%D0%B5%D0%BD%D0%B1%D1%83%D1%80%D0%B3&obl=58"
+  },
+  "stations": [
+    {
+      "id": "orenburg-58-planeta-fm-5323",
+      "name": "Планета FM",
+      "band": "FM",
+      "frequencyKhz": 87900
+    },
+    {
+      "id": "orenburg-58-radio-vera-5324",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 88300
+    },
+    {
+      "id": "orenburg-58-radio-shokolad-16258",
+      "name": "Радио Шоколад",
+      "band": "FM",
+      "frequencyKhz": 88900
+    },
+    {
+      "id": "orenburg-58-radio-sibir-15284",
+      "name": "Радио Сибирь",
+      "band": "FM",
+      "frequencyKhz": 89300
+    },
+    {
+      "id": "orenburg-58-comedy-radio-16259",
+      "name": "Comedy Radio",
+      "band": "FM",
+      "frequencyKhz": 89700
+    },
+    {
+      "id": "orenburg-58-radio-monte-karlo-15285",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 90100
+    },
+    {
+      "id": "orenburg-58-vesti-fm-5325",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 90500
+    },
+    {
+      "id": "orenburg-58-radio-rossii-5326",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 91000
+    },
+    {
+      "id": "orenburg-58-relaks-fm-5327",
+      "name": "Релакс FM",
+      "band": "FM",
+      "frequencyKhz": 91400
+    },
+    {
+      "id": "orenburg-58-detskoe-radio-16509",
+      "name": "Детское радио",
+      "band": "FM",
+      "frequencyKhz": 99300
+    },
+    {
+      "id": "orenburg-58-radio-7-17104",
+      "name": "Радио 7",
+      "band": "FM",
+      "frequencyKhz": 99700
+    },
+    {
+      "id": "orenburg-58-evropa-5328",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 100800
+    },
+    {
+      "id": "orenburg-58-retro-fm-5330",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 101800
+    },
+    {
+      "id": "orenburg-58-avtoradio-5331",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 102300
+    },
+    {
+      "id": "orenburg-58-khit-fm-5332",
+      "name": "Хит FM",
+      "band": "FM",
+      "frequencyKhz": 103000
+    },
+    {
+      "id": "orenburg-58-nrj-5333",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 103700
+    },
+    {
+      "id": "orenburg-58-dfm-5334",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 104300
+    },
+    {
+      "id": "orenburg-58-dorozhnoe-radio-5335",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 104800
+    },
+    {
+      "id": "orenburg-58-radio-dacha-5336",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 105300
+    },
+    {
+      "id": "orenburg-58-yumor-fm-5337",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 105800
+    },
+    {
+      "id": "orenburg-58-mayak-5338",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 106300
+    },
+    {
+      "id": "orenburg-58-radio-mir-5339",
+      "name": "Радио Мир",
+      "band": "FM",
+      "frequencyKhz": 106800
+    },
+    {
+      "id": "orenburg-58-russkoe-radio-5340",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 107200
+    },
+    {
+      "id": "orenburg-58-novoe-radio-5341",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 107700
+    }
+  ]
+}

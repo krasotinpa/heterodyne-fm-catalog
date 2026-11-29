@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kytmanovo-22",
+    "name": "Кытманово"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D1%8B%D1%82%D0%BC%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE&obl=22"
+  },
+  "stations": [
+    {
+      "id": "kytmanovo-22-radio-rossii-13518",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 100200
+    }
+  ]
+}

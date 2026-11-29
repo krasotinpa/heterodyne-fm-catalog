@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "bashkarka-67",
+    "name": "Башкарка"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D0%B0%D1%88%D0%BA%D0%B0%D1%80%D0%BA%D0%B0&obl=67"
+  },
+  "stations": [
+    {
+      "id": "bashkarka-67-radio-rossii-14730",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 107500
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "vyatskie-polyany-45",
+    "name": "Вятские Поляны"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%92%D1%8F%D1%82%D1%81%D0%BA%D0%B8%D0%B5+%D0%9F%D0%BE%D0%BB%D1%8F%D0%BD%D1%8B&obl=45"
+  },
+  "stations": [
+    {
+      "id": "vyatskie-polyany-45-radio-shanson-12508",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 101000
+    },
+    {
+      "id": "vyatskie-polyany-45-tatarskoe-radio-12480",
+      "name": "Татарское радио",
+      "band": "FM",
+      "frequencyKhz": 101700
+    },
+    {
+      "id": "vyatskie-polyany-45-avtoradio-2749",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 103400
+    },
+    {
+      "id": "vyatskie-polyany-45-radio-rossii-13719",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103800
+    },
+    {
+      "id": "vyatskie-polyany-45-dorozhnoe-radio-2847",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 105400
+    },
+    {
+      "id": "vyatskie-polyany-45-radio-rekord-12477",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 105900
+    },
+    {
+      "id": "vyatskie-polyany-45-russkoe-radio-12459",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 106300
+    },
+    {
+      "id": "vyatskie-polyany-45-evropa-6749",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 106700
+    },
+    {
+      "id": "vyatskie-polyany-45-mariya-fm-2750",
+      "name": "Мария FM",
+      "band": "FM",
+      "frequencyKhz": 107100
+    }
+  ]
+}

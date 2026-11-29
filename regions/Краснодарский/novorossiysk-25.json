@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "novorossiysk-25",
+    "name": "Новороссийск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9D%D0%BE%D0%B2%D0%BE%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA&obl=25"
+  },
+  "stations": [
+    {
+      "id": "novorossiysk-25-radio-vanya-13894",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 90900
+    },
+    {
+      "id": "novorossiysk-25-mayak-16532",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 96100
+    },
+    {
+      "id": "novorossiysk-25-vesti-fm-16339",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 96800
+    },
+    {
+      "id": "novorossiysk-25-comedy-radio-14045",
+      "name": "Comedy Radio",
+      "band": "FM",
+      "frequencyKhz": 100200
+    },
+    {
+      "id": "novorossiysk-25-retro-fm-4227",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 100900
+    },
+    {
+      "id": "novorossiysk-25-avtoradio-4228",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 101500
+    },
+    {
+      "id": "novorossiysk-25-evropa-4229",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 101900
+    },
+    {
+      "id": "novorossiysk-25-kazak-fm-4230",
+      "name": "Казак FM",
+      "band": "FM",
+      "frequencyKhz": 102400
+    },
+    {
+      "id": "novorossiysk-25-novaya-rossiya-4231",
+      "name": "Новая Россия",
+      "band": "FM",
+      "frequencyKhz": 104000
+    },
+    {
+      "id": "novorossiysk-25-pervoe-radio-4232",
+      "name": "Первое радио",
+      "band": "FM",
+      "frequencyKhz": 104900
+    },
+    {
+      "id": "novorossiysk-25-russkoe-radio-4233",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 107400
+    },
+    {
+      "id": "novorossiysk-25-radio-7-4234",
+      "name": "Радио 7",
+      "band": "FM",
+      "frequencyKhz": 107800
+    }
+  ]
+}

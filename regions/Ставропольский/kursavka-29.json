@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kursavka-29",
+    "name": "Курсавка"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D1%83%D1%80%D1%81%D0%B0%D0%B2%D0%BA%D0%B0&obl=29"
+  },
+  "stations": [
+    {
+      "id": "kursavka-29-marusya-fm-17185",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 89400
+    }
+  ]
+}

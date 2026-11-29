@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "vikulovo-73",
+    "name": "Викулово"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%92%D0%B8%D0%BA%D1%83%D0%BB%D0%BE%D0%B2%D0%BE&obl=73"
+  },
+  "stations": [
+    {
+      "id": "vikulovo-73-semyorka-6244",
+      "name": "Семёрка",
+      "band": "FM",
+      "frequencyKhz": 102400
+    },
+    {
+      "id": "vikulovo-73-radio-vera-6287",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 103600
+    },
+    {
+      "id": "vikulovo-73-radio-rossii-15354",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 104100
+    },
+    {
+      "id": "vikulovo-73-love-radio-16306",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 104500
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "ust-omchug-51",
+    "name": "Усть-Омчуг"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A3%D1%81%D1%82%D1%8C-%D0%9E%D0%BC%D1%87%D1%83%D0%B3&obl=51"
+  },
+  "stations": [
+    {
+      "id": "ust-omchug-51-radio-kolyma-8646",
+      "name": "Радио Колыма",
+      "band": "FM",
+      "frequencyKhz": 100000
+    },
+    {
+      "id": "ust-omchug-51-radio-rossii-14943",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 100400
+    }
+  ]
+}

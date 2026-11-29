@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "russkoe-uste-14",
+    "name": "Русское Устье"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B5+%D0%A3%D1%81%D1%82%D1%8C%D0%B5&obl=14"
+  },
+  "stations": [
+    {
+      "id": "russkoe-uste-14-radio-sakha-12737",
+      "name": "Радио Саха",
+      "band": "FM",
+      "frequencyKhz": 103000
+    }
+  ]
+}

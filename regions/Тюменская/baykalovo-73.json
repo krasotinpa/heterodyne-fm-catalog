@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "baykalovo-73",
+    "name": "Байкалово"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D0%B0%D0%B9%D0%BA%D0%B0%D0%BB%D0%BE%D0%B2%D0%BE&obl=73"
+  },
+  "stations": [
+    {
+      "id": "baykalovo-73-semyorka-10186",
+      "name": "Семёрка",
+      "band": "FM",
+      "frequencyKhz": 99300
+    },
+    {
+      "id": "baykalovo-73-avtoradio-6240",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 102600
+    },
+    {
+      "id": "baykalovo-73-radio-vera-6283",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 105500
+    }
+  ]
+}

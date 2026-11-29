@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "aginskoe-23",
+    "name": "Агинское"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%90%D0%B3%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B5&obl=23"
+  },
+  "stations": [
+    {
+      "id": "aginskoe-23-radio-sibir-7849",
+      "name": "Радио Сибирь",
+      "band": "FM",
+      "frequencyKhz": 100900
+    },
+    {
+      "id": "aginskoe-23-radio-rossii-15120",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103500
+    },
+    {
+      "id": "aginskoe-23-russkoe-radio-11307",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 105300
+    }
+  ]
+}

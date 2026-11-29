@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "klyuchi-22",
+    "name": "Ключи"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%BB%D1%8E%D1%87%D0%B8&obl=22"
+  },
+  "stations": [
+    {
+      "id": "klyuchi-22-radio-rossii-13540",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103200
+    },
+    {
+      "id": "klyuchi-22-militseyskaya-volna-14117",
+      "name": "Милицейская волна",
+      "band": "FM",
+      "frequencyKhz": 104500
+    }
+  ]
+}

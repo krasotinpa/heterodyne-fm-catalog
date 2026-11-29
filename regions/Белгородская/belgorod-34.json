@@ -1,0 +1,152 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "belgorod-34",
+    "name": "Белгород"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D0%B5%D0%BB%D0%B3%D0%BE%D1%80%D0%BE%D0%B4&obl=34"
+  },
+  "stations": [
+    {
+      "id": "belgorod-34-evropa-2156",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 87600
+    },
+    {
+      "id": "belgorod-34-rfm-9868",
+      "name": "RFM",
+      "band": "FM",
+      "frequencyKhz": 88300
+    },
+    {
+      "id": "belgorod-34-mayak-12974",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 88700
+    },
+    {
+      "id": "belgorod-34-radio-gordost-2157",
+      "name": "Радио Гордость",
+      "band": "FM",
+      "frequencyKhz": 89600
+    },
+    {
+      "id": "belgorod-34-radio-kp-9875",
+      "name": "Радио КП",
+      "band": "FM",
+      "frequencyKhz": 90700
+    },
+    {
+      "id": "belgorod-34-marusya-fm-2158",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 91400
+    },
+    {
+      "id": "belgorod-34-radio-rus-9879",
+      "name": "Радио Русь",
+      "band": "FM",
+      "frequencyKhz": 91800
+    },
+    {
+      "id": "belgorod-34-z-fm-16953",
+      "name": "Z-FM",
+      "band": "FM",
+      "frequencyKhz": 92200
+    },
+    {
+      "id": "belgorod-34-retro-fm-16954",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 92600
+    },
+    {
+      "id": "belgorod-34-mir-belogorya-2159",
+      "name": "Мир Белогорья",
+      "band": "FM",
+      "frequencyKhz": 100900
+    },
+    {
+      "id": "belgorod-34-novoe-radio-2160",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 101700
+    },
+    {
+      "id": "belgorod-34-russkoe-radio-2161",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 102200
+    },
+    {
+      "id": "belgorod-34-radio-vanya-2162",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 102700
+    },
+    {
+      "id": "belgorod-34-radio-vera-2163",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 103200
+    },
+    {
+      "id": "belgorod-34-khit-fm-2164",
+      "name": "Хит FM",
+      "band": "FM",
+      "frequencyKhz": 103600
+    },
+    {
+      "id": "belgorod-34-nrj-2165",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 104200
+    },
+    {
+      "id": "belgorod-34-comedy-radio-2166",
+      "name": "Comedy Radio",
+      "band": "FM",
+      "frequencyKhz": 104700
+    },
+    {
+      "id": "belgorod-34-z-fm-16537",
+      "name": "Z-FM",
+      "band": "FM",
+      "frequencyKhz": 105200
+    },
+    {
+      "id": "belgorod-34-vesti-fm-2167",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 105900
+    },
+    {
+      "id": "belgorod-34-radio-monte-karlo-2168",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 106300
+    },
+    {
+      "id": "belgorod-34-dorozhnoe-radio-2169",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 106800
+    },
+    {
+      "id": "belgorod-34-radio-rossii-2170",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 107200
+    },
+    {
+      "id": "belgorod-34-avtoradio-2171",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 107700
+    }
+  ]
+}

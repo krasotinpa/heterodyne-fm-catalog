@@ -1,0 +1,146 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "orsk-58",
+    "name": "Орск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9E%D1%80%D1%81%D0%BA&obl=58"
+  },
+  "stations": [
+    {
+      "id": "orsk-58-detskoe-radio-16510",
+      "name": "Детское радио",
+      "band": "FM",
+      "frequencyKhz": 93500
+    },
+    {
+      "id": "orsk-58-dorozhnoe-radio-16562",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 95000
+    },
+    {
+      "id": "orsk-58-vesti-fm-15932",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 95400
+    },
+    {
+      "id": "orsk-58-radio-vera-15270",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 95800
+    },
+    {
+      "id": "orsk-58-love-radio-13383",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 96200
+    },
+    {
+      "id": "orsk-58-radio-monte-karlo-16563",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 96900
+    },
+    {
+      "id": "orsk-58-mayak-15933",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 97300
+    },
+    {
+      "id": "orsk-58-nrj-5394",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 98800
+    },
+    {
+      "id": "orsk-58-russkoe-radio-5395",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 99600
+    },
+    {
+      "id": "orsk-58-avtoradio-5396",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 100200
+    },
+    {
+      "id": "orsk-58-radio-vanya-5397",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 100700
+    },
+    {
+      "id": "orsk-58-planeta-fm-5399",
+      "name": "Планета FM",
+      "band": "FM",
+      "frequencyKhz": 101600
+    },
+    {
+      "id": "orsk-58-radio-shanson-5400",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 102000
+    },
+    {
+      "id": "orsk-58-evropa-5401",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 102800
+    },
+    {
+      "id": "orsk-58-radio-dacha-5402",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 103300
+    },
+    {
+      "id": "orsk-58-radio-khit-5403",
+      "name": "Радио Хит",
+      "band": "FM",
+      "frequencyKhz": 103700
+    },
+    {
+      "id": "orsk-58-dfm-5404",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 104100
+    },
+    {
+      "id": "orsk-58-radio-zvezda-5405",
+      "name": "Радио Звезда",
+      "band": "FM",
+      "frequencyKhz": 105100
+    },
+    {
+      "id": "orsk-58-khit-fm-5406",
+      "name": "Хит FM",
+      "band": "FM",
+      "frequencyKhz": 105800
+    },
+    {
+      "id": "orsk-58-retro-fm-5408",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 106200
+    },
+    {
+      "id": "orsk-58-radio-sibir-11593",
+      "name": "Радио Сибирь",
+      "band": "FM",
+      "frequencyKhz": 106700
+    },
+    {
+      "id": "orsk-58-radio-rossii-5407",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 107500
+    }
+  ]
+}

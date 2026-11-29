@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "yasnyy-58",
+    "name": "Ясный"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%AF%D1%81%D0%BD%D1%8B%D0%B9&obl=58"
+  },
+  "stations": [
+    {
+      "id": "yasnyy-58-radio-rossii-15393",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 100000
+    },
+    {
+      "id": "yasnyy-58-radio-shanson-12135",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 101700
+    },
+    {
+      "id": "yasnyy-58-radio-khit-5344",
+      "name": "Радио Хит",
+      "band": "FM",
+      "frequencyKhz": 102200
+    },
+    {
+      "id": "yasnyy-58-dfm-13082",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 103200
+    },
+    {
+      "id": "yasnyy-58-avtoradio-5445",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 103600
+    },
+    {
+      "id": "yasnyy-58-radio-vanya-12631",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 104500
+    },
+    {
+      "id": "yasnyy-58-radio-dacha-5446",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 105200
+    },
+    {
+      "id": "yasnyy-58-dorozhnoe-radio-12536",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 105600
+    }
+  ]
+}

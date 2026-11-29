@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "raduzhnyy-81",
+    "name": "Радужный"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A0%D0%B0%D0%B4%D1%83%D0%B6%D0%BD%D1%8B%D0%B9&obl=81"
+  },
+  "stations": [
+    {
+      "id": "raduzhnyy-81-radio-yugra-9009",
+      "name": "Радио Югра",
+      "band": "FM",
+      "frequencyKhz": 101900
+    },
+    {
+      "id": "raduzhnyy-81-radio-rossii-9010",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102400
+    },
+    {
+      "id": "raduzhnyy-81-avtoradio-9013",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 105500
+    },
+    {
+      "id": "raduzhnyy-81-novoe-radio-16806",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 107500
+    }
+  ]
+}

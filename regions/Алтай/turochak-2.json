@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "turochak-2",
+    "name": "Турочак"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A2%D1%83%D1%80%D0%BE%D1%87%D0%B0%D0%BA&obl=2"
+  },
+  "stations": [
+    {
+      "id": "turochak-2-radio-rossii-14342",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103800
+    }
+  ]
+}

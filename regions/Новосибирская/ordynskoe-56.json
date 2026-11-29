@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "ordynskoe-56",
+    "name": "Ордынское"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9E%D1%80%D0%B4%D1%8B%D0%BD%D1%81%D0%BA%D0%BE%D0%B5&obl=56"
+  },
+  "stations": [
+    {
+      "id": "ordynskoe-56-radio-rossii-6412",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103000
+    },
+    {
+      "id": "ordynskoe-56-radio-54-13430",
+      "name": "Радио 54",
+      "band": "FM",
+      "frequencyKhz": 104900
+    }
+  ]
+}

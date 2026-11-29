@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "apsheronsk-25",
+    "name": "Апшеронск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%90%D0%BF%D1%88%D0%B5%D1%80%D0%BE%D0%BD%D1%81%D0%BA&obl=25"
+  },
+  "stations": [
+    {
+      "id": "apsheronsk-25-radio-shanson-12616",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 95200
+    },
+    {
+      "id": "apsheronsk-25-dfm-12493",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 95600
+    },
+    {
+      "id": "apsheronsk-25-radio-monte-karlo-4330",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 96300
+    },
+    {
+      "id": "apsheronsk-25-evropa-11624",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 96700
+    },
+    {
+      "id": "apsheronsk-25-khit-fm-11832",
+      "name": "Хит FM",
+      "band": "FM",
+      "frequencyKhz": 97100
+    },
+    {
+      "id": "apsheronsk-25-retro-fm-12106",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 98100
+    },
+    {
+      "id": "apsheronsk-25-radio-rossii-12089",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 99900
+    },
+    {
+      "id": "apsheronsk-25-kazak-fm-4331",
+      "name": "Казак FM",
+      "band": "FM",
+      "frequencyKhz": 100300
+    },
+    {
+      "id": "apsheronsk-25-avtoradio-4332",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 102900
+    },
+    {
+      "id": "apsheronsk-25-novoe-radio-4182",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 104400
+    },
+    {
+      "id": "apsheronsk-25-russkoe-radio-4333",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 106100
+    },
+    {
+      "id": "apsheronsk-25-dorozhnoe-radio-4334",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 106900
+    },
+    {
+      "id": "apsheronsk-25-pervoe-radio-4329",
+      "name": "Первое радио",
+      "band": "FM",
+      "frequencyKhz": 107300
+    }
+  ]
+}

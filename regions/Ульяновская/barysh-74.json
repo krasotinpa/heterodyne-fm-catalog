@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "barysh-74",
+    "name": "Барыш"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D0%B0%D1%80%D1%8B%D1%88&obl=74"
+  },
+  "stations": [
+    {
+      "id": "barysh-74-dorozhnoe-radio-2887",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 100200
+    },
+    {
+      "id": "barysh-74-militseyskaya-volna-11133",
+      "name": "Милицейская волна",
+      "band": "FM",
+      "frequencyKhz": 100800
+    },
+    {
+      "id": "barysh-74-radio-rossii-15028",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103300
+    }
+  ]
+}

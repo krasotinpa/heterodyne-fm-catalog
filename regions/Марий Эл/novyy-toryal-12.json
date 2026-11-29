@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "novyy-toryal-12",
+    "name": "Новый Торъял"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9D%D0%BE%D0%B2%D1%8B%D0%B9+%D0%A2%D0%BE%D1%80%D1%8A%D1%8F%D0%BB&obl=12"
+  },
+  "stations": [
+    {
+      "id": "novyy-toryal-12-radio-rossii-14672",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 107900
+    }
+  ]
+}

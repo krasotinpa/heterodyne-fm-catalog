@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "krasnyy-sulin-62",
+    "name": "Красный Сулин"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D1%8B%D0%B9+%D0%A1%D1%83%D0%BB%D0%B8%D0%BD&obl=62"
+  },
+  "stations": [
+    {
+      "id": "krasnyy-sulin-62-radio-dacha-9903",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 100200
+    },
+    {
+      "id": "krasnyy-sulin-62-fm-na-donu-12151",
+      "name": "ФМ-на Дону",
+      "band": "FM",
+      "frequencyKhz": 101500
+    }
+  ]
+}

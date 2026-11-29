@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "belogorsk-31",
+    "name": "Белогорск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D0%B5%D0%BB%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA&obl=31"
+  },
+  "stations": [
+    {
+      "id": "belogorsk-31-radio-rossii-15396",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 100300
+    },
+    {
+      "id": "belogorsk-31-nrj-15798",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 101300
+    },
+    {
+      "id": "belogorsk-31-avtoradio-8132",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 102300
+    },
+    {
+      "id": "belogorsk-31-russkoe-radio-8133",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 102800
+    },
+    {
+      "id": "belogorsk-31-evropa-15062",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 104200
+    },
+    {
+      "id": "belogorsk-31-dorozhnoe-radio-13020",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 106100
+    }
+  ]
+}

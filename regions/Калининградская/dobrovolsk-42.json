@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "dobrovolsk-42",
+    "name": "Добровольск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%94%D0%BE%D0%B1%D1%80%D0%BE%D0%B2%D0%BE%D0%BB%D1%8C%D1%81%D0%BA&obl=42"
+  },
+  "stations": [
+    {
+      "id": "dobrovolsk-42-baltik-plyus-2490",
+      "name": "Балтик плюс",
+      "band": "FM",
+      "frequencyKhz": 103300
+    },
+    {
+      "id": "dobrovolsk-42-radio-rodnykh-dorog-16890",
+      "name": "Радио Родных дорог",
+      "band": "FM",
+      "frequencyKhz": 105800
+    }
+  ]
+}

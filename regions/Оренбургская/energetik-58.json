@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "energetik-58",
+    "name": "Энергетик"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%AD%D0%BD%D0%B5%D1%80%D0%B3%D0%B5%D1%82%D0%B8%D0%BA&obl=58"
+  },
+  "stations": [
+    {
+      "id": "energetik-58-radio-rossii-15173",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103000
+    }
+  ]
+}

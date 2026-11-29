@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "balakhta-26",
+    "name": "Балахта"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D0%B0%D0%BB%D0%B0%D1%85%D1%82%D0%B0&obl=26"
+  },
+  "stations": [
+    {
+      "id": "balakhta-26-radio-rossii-12835",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102600
+    },
+    {
+      "id": "balakhta-26-radio-mir-13968",
+      "name": "Радио Мир",
+      "band": "FM",
+      "frequencyKhz": 103100
+    }
+  ]
+}

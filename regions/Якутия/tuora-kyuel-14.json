@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "tuora-kyuel-14",
+    "name": "Туора-Кюель"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A2%D1%83%D0%BE%D1%80%D0%B0-%D0%9A%D1%8E%D0%B5%D0%BB%D1%8C&obl=14"
+  },
+  "stations": [
+    {
+      "id": "tuora-kyuel-14-radio-sakha-10867",
+      "name": "Радио Саха",
+      "band": "FM",
+      "frequencyKhz": 103000
+    },
+    {
+      "id": "tuora-kyuel-14-radio-sakha-12658",
+      "name": "Радио Саха",
+      "band": "FM",
+      "frequencyKhz": 103900
+    }
+  ]
+}

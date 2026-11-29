@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "elista-8",
+    "name": "Элиста"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%AD%D0%BB%D0%B8%D1%81%D1%82%D0%B0&obl=8"
+  },
+  "stations": [
+    {
+      "id": "elista-8-detskoe-radio-16519",
+      "name": "Детское радио",
+      "band": "FM",
+      "frequencyKhz": 99900
+    },
+    {
+      "id": "elista-8-russkoe-radio-3583",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 101700
+    },
+    {
+      "id": "elista-8-mayak-3584",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 102200
+    },
+    {
+      "id": "elista-8-radio-rossii-3585",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102700
+    },
+    {
+      "id": "elista-8-novoe-radio-3586",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 103200
+    },
+    {
+      "id": "elista-8-retro-fm-3587",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 103700
+    },
+    {
+      "id": "elista-8-evropa-3590",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 105200
+    },
+    {
+      "id": "elista-8-vesti-fm-15128",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 105600
+    },
+    {
+      "id": "elista-8-radio-zvezda-3591",
+      "name": "Радио Звезда",
+      "band": "FM",
+      "frequencyKhz": 106100
+    },
+    {
+      "id": "elista-8-pi-fm-3593",
+      "name": "Пи FM",
+      "band": "FM",
+      "frequencyKhz": 107100
+    },
+    {
+      "id": "elista-8-avtoradio-14682",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 107500
+    },
+    {
+      "id": "elista-8-dorozhnoe-radio-9442",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 107900
+    }
+  ]
+}

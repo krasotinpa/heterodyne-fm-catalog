@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "bodaybo-41",
+    "name": "Бодайбо"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D0%BE%D0%B4%D0%B0%D0%B9%D0%B1%D0%BE&obl=41"
+  },
+  "stations": [
+    {
+      "id": "bodaybo-41-bodaybo-fm-7533",
+      "name": "Бодайбо ФМ",
+      "band": "FM",
+      "frequencyKhz": 102000
+    },
+    {
+      "id": "bodaybo-41-avtoradio-12469",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 103800
+    },
+    {
+      "id": "bodaybo-41-radio-rossii-14970",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 104300
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "ershov-65",
+    "name": "Ершов"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%95%D1%80%D1%88%D0%BE%D0%B2&obl=65"
+  },
+  "stations": [
+    {
+      "id": "ershov-65-radio-rossii-11096",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102200
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "slavgorod-22",
+    "name": "Славгород"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D0%BB%D0%B0%D0%B2%D0%B3%D0%BE%D1%80%D0%BE%D0%B4&obl=22"
+  },
+  "stations": [
+    {
+      "id": "slavgorod-22-russkoe-radio-6866",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 102500
+    },
+    {
+      "id": "slavgorod-22-radio-rossii-13642",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103500
+    },
+    {
+      "id": "slavgorod-22-militseyskaya-volna-6869",
+      "name": "Милицейская волна",
+      "band": "FM",
+      "frequencyKhz": 104300
+    },
+    {
+      "id": "slavgorod-22-avtoradio-6867",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 105800
+    },
+    {
+      "id": "slavgorod-22-dorozhnoe-radio-13025",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 107600
+    }
+  ]
+}

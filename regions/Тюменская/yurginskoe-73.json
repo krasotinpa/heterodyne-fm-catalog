@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "yurginskoe-73",
+    "name": "Юргинское"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%AE%D1%80%D0%B3%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B5&obl=73"
+  },
+  "stations": [
+    {
+      "id": "yurginskoe-73-semyorka-6254",
+      "name": "Семёрка",
+      "band": "FM",
+      "frequencyKhz": 102400
+    },
+    {
+      "id": "yurginskoe-73-radio-rossii-15352",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103000
+    },
+    {
+      "id": "yurginskoe-73-love-radio-16316",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 105000
+    }
+  ]
+}

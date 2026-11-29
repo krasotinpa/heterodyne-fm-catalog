@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "severodvinsk-32",
+    "name": "Северодвинск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BE%D0%B4%D0%B2%D0%B8%D0%BD%D1%81%D0%BA&obl=32"
+  },
+  "stations": [
+    {
+      "id": "severodvinsk-32-evropa-2511",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 87600
+    },
+    {
+      "id": "severodvinsk-32-love-radio-2512",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 88300
+    },
+    {
+      "id": "severodvinsk-32-radio-rossii-10279",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 88700
+    },
+    {
+      "id": "severodvinsk-32-dorozhnoe-radio-2583",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 89100
+    },
+    {
+      "id": "severodvinsk-32-mayak-13214",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 90400
+    },
+    {
+      "id": "severodvinsk-32-vesti-fm-15864",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 99500
+    },
+    {
+      "id": "severodvinsk-32-radio-modern-2513",
+      "name": "Радио Модерн",
+      "band": "FM",
+      "frequencyKhz": 102400
+    },
+    {
+      "id": "severodvinsk-32-avtoradio-5461",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 103000
+    },
+    {
+      "id": "severodvinsk-32-radio-dacha-10014",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 105100
+    },
+    {
+      "id": "severodvinsk-32-radio-mir-9537",
+      "name": "Радио Мир",
+      "band": "FM",
+      "frequencyKhz": 105700
+    },
+    {
+      "id": "severodvinsk-32-radio-rekord-3921",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 106200
+    },
+    {
+      "id": "severodvinsk-32-russkoe-radio-2514",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 106900
+    },
+    {
+      "id": "severodvinsk-32-retro-fm-2515",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 107900
+    }
+  ]
+}

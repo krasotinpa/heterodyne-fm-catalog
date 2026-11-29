@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kodinsk-26",
+    "name": "Кодинск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%BE%D0%B4%D0%B8%D0%BD%D1%81%D0%BA&obl=26"
+  },
+  "stations": [
+    {
+      "id": "kodinsk-26-love-radio-7354",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 101200
+    },
+    {
+      "id": "kodinsk-26-radio-rossii-14911",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102400
+    },
+    {
+      "id": "kodinsk-26-radio-shanson-7356",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 103200
+    }
+  ]
+}

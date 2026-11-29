@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "volosovo-49",
+    "name": "Волосово"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%92%D0%BE%D0%BB%D0%BE%D1%81%D0%BE%D0%B2%D0%BE&obl=49"
+  },
+  "stations": [
+    {
+      "id": "volosovo-49-radio-rodnykh-dorog-14253",
+      "name": "Радио Родных дорог",
+      "band": "FM",
+      "frequencyKhz": 93900
+    }
+  ]
+}

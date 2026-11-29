@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "chertkovo-62",
+    "name": "Чертково"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A7%D0%B5%D1%80%D1%82%D0%BA%D0%BE%D0%B2%D0%BE&obl=62"
+  },
+  "stations": [
+    {
+      "id": "chertkovo-62-radio-rossii-15812",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 99700
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "novosheshminsk-16",
+    "name": "Новошешминск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9D%D0%BE%D0%B2%D0%BE%D1%88%D0%B5%D1%88%D0%BC%D0%B8%D0%BD%D1%81%D0%BA&obl=16"
+  },
+  "stations": [
+    {
+      "id": "novosheshminsk-16-radio-rossii-13574",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 98800
+    },
+    {
+      "id": "novosheshminsk-16-radio-bolgar-3182",
+      "name": "Радио Болгар",
+      "band": "FM",
+      "frequencyKhz": 107000
+    }
+  ]
+}

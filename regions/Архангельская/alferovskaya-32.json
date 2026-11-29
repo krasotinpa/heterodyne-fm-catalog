@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "alferovskaya-32",
+    "name": "Алферовская"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%90%D0%BB%D1%84%D0%B5%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F&obl=32"
+  },
+  "stations": [
+    {
+      "id": "alferovskaya-32-radio-rossii-15225",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102100
+    }
+  ]
+}

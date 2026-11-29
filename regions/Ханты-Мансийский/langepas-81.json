@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "langepas-81",
+    "name": "Лангепас"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9B%D0%B0%D0%BD%D0%B3%D0%B5%D0%BF%D0%B0%D1%81&obl=81"
+  },
+  "stations": [
+    {
+      "id": "langepas-81-radio-shanson-17085",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 89700
+    },
+    {
+      "id": "langepas-81-avtoradio-15452",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 100000
+    },
+    {
+      "id": "langepas-81-russkoe-radio-8925",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 100400
+    },
+    {
+      "id": "langepas-81-radio-yugra-8926",
+      "name": "Радио Югра",
+      "band": "FM",
+      "frequencyKhz": 101000
+    },
+    {
+      "id": "langepas-81-radio-rossii-14790",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 101400
+    },
+    {
+      "id": "langepas-81-evropa-8928",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 103600
+    },
+    {
+      "id": "langepas-81-radio-shanson-8931",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 106800
+    },
+    {
+      "id": "langepas-81-dfm-13308",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 107200
+    },
+    {
+      "id": "langepas-81-dorozhnoe-radio-8932",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 107600
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "arzgir-29",
+    "name": "Арзгир"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%90%D1%80%D0%B7%D0%B3%D0%B8%D1%80&obl=29"
+  },
+  "stations": [
+    {
+      "id": "arzgir-29-novoe-radio-14662",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 101900
+    },
+    {
+      "id": "arzgir-29-radio-vera-12571",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 103800
+    }
+  ]
+}

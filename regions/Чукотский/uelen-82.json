@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "uelen-82",
+    "name": "Уэлен"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A3%D1%8D%D0%BB%D0%B5%D0%BD&obl=82"
+  },
+  "stations": [
+    {
+      "id": "uelen-82-radio-purga-10570",
+      "name": "Радио Пурга",
+      "band": "FM",
+      "frequencyKhz": 102800
+    },
+    {
+      "id": "uelen-82-radio-rossii-14821",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103200
+    }
+  ]
+}

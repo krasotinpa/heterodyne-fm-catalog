@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "tommot-14",
+    "name": "Томмот"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A2%D0%BE%D0%BC%D0%BC%D0%BE%D1%82&obl=14"
+  },
+  "stations": [
+    {
+      "id": "tommot-14-radio-sakha-10880",
+      "name": "Радио Саха",
+      "band": "FM",
+      "frequencyKhz": 102000
+    },
+    {
+      "id": "tommot-14-mayak-10748",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 103500
+    }
+  ]
+}

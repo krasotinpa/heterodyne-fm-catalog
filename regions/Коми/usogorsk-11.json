@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "usogorsk-11",
+    "name": "Усогорск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A3%D1%81%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA&obl=11"
+  },
+  "stations": [
+    {
+      "id": "usogorsk-11-radio-rossii-14783",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103000
+    },
+    {
+      "id": "usogorsk-11-radio-dacha-2685",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 103800
+    }
+  ]
+}

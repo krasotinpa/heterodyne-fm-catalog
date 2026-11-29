@@ -1,0 +1,158 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "bryansk-35",
+    "name": "Брянск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D1%80%D1%8F%D0%BD%D1%81%D0%BA&obl=35"
+  },
+  "stations": [
+    {
+      "id": "bryansk-35-evropa-12563",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 87500
+    },
+    {
+      "id": "bryansk-35-32-radio-318",
+      "name": "32 радио",
+      "band": "FM",
+      "frequencyKhz": 87900
+    },
+    {
+      "id": "bryansk-35-nrj-13926",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 88600
+    },
+    {
+      "id": "bryansk-35-radio-gordost-13675",
+      "name": "Радио Гордость",
+      "band": "FM",
+      "frequencyKhz": 89300
+    },
+    {
+      "id": "bryansk-35-radio-dacha-13054",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 90200
+    },
+    {
+      "id": "bryansk-35-mayak-319",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 90600
+    },
+    {
+      "id": "bryansk-35-radio-7-320",
+      "name": "Радио 7",
+      "band": "FM",
+      "frequencyKhz": 91100
+    },
+    {
+      "id": "bryansk-35-radio-rossii-321",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 91600
+    },
+    {
+      "id": "bryansk-35-radio-vera-9771",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 98200
+    },
+    {
+      "id": "bryansk-35-kalina-krasnaya-9791",
+      "name": "Калина красная",
+      "band": "FM",
+      "frequencyKhz": 99100
+    },
+    {
+      "id": "bryansk-35-radio-iskatel-16264",
+      "name": "Радио Искатель",
+      "band": "FM",
+      "frequencyKhz": 99500
+    },
+    {
+      "id": "bryansk-35-detskoe-radio-16500",
+      "name": "Детское радио",
+      "band": "FM",
+      "frequencyKhz": 99900
+    },
+    {
+      "id": "bryansk-35-like-fm-322",
+      "name": "Like FM",
+      "band": "FM",
+      "frequencyKhz": 100300
+    },
+    {
+      "id": "bryansk-35-retro-fm-381",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 100800
+    },
+    {
+      "id": "bryansk-35-avtoradio-323",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 101500
+    },
+    {
+      "id": "bryansk-35-dorozhnoe-radio-324",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 102000
+    },
+    {
+      "id": "bryansk-35-russkoe-radio-325",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 102600
+    },
+    {
+      "id": "bryansk-35-dfm-326",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 103500
+    },
+    {
+      "id": "bryansk-35-vesti-fm-327",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 104000
+    },
+    {
+      "id": "bryansk-35-radio-rekord-14131",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 104500
+    },
+    {
+      "id": "bryansk-35-novoe-radio-328",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 106000
+    },
+    {
+      "id": "bryansk-35-yumor-fm-329",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 106500
+    },
+    {
+      "id": "bryansk-35-radio-vanya-330",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 107000
+    },
+    {
+      "id": "bryansk-35-love-radio-331",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 107600
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "belorechensk-25",
+    "name": "Белореченск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D0%B5%D0%BB%D0%BE%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%81%D0%BA&obl=25"
+  },
+  "stations": [
+    {
+      "id": "belorechensk-25-dorozhnoe-radio-4067",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 87800
+    },
+    {
+      "id": "belorechensk-25-dfm-4702",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 88200
+    },
+    {
+      "id": "belorechensk-25-nrj-12316",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 89500
+    },
+    {
+      "id": "belorechensk-25-russkoe-radio-12140",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 90000
+    },
+    {
+      "id": "belorechensk-25-novoe-radio-4703",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 90400
+    },
+    {
+      "id": "belorechensk-25-radio-shanson-4069",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 90800
+    },
+    {
+      "id": "belorechensk-25-evropa-11224",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 91200
+    },
+    {
+      "id": "belorechensk-25-govorit-maykop-9538",
+      "name": "Говорит Майкоп",
+      "band": "FM",
+      "frequencyKhz": 91600
+    },
+    {
+      "id": "belorechensk-25-pervoe-radio-15906",
+      "name": "Первое радио",
+      "band": "FM",
+      "frequencyKhz": 92900
+    },
+    {
+      "id": "belorechensk-25-khit-fm-15905",
+      "name": "Хит FM",
+      "band": "FM",
+      "frequencyKhz": 93500
+    },
+    {
+      "id": "belorechensk-25-chistaya-volna-4070",
+      "name": "Чистая волна",
+      "band": "FM",
+      "frequencyKhz": 101000
+    },
+    {
+      "id": "belorechensk-25-retro-fm-4071",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 102500
+    },
+    {
+      "id": "belorechensk-25-avtoradio-10619",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 103100
+    },
+    {
+      "id": "belorechensk-25-yumor-fm-11417",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 104600
+    },
+    {
+      "id": "belorechensk-25-radio-monte-karlo-10627",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 105000
+    },
+    {
+      "id": "belorechensk-25-nashe-radio-14060",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 105900
+    },
+    {
+      "id": "belorechensk-25-biznes-fm-4072",
+      "name": "Бизнес FM",
+      "band": "FM",
+      "frequencyKhz": 107100
+    }
+  ]
+}

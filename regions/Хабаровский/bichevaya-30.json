@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "bichevaya-30",
+    "name": "Бичевая"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D0%B8%D1%87%D0%B5%D0%B2%D0%B0%D1%8F&obl=30"
+  },
+  "stations": [
+    {
+      "id": "bichevaya-30-vostok-rossii-17237",
+      "name": "Восток России",
+      "band": "FM",
+      "frequencyKhz": 88900
+    },
+    {
+      "id": "bichevaya-30-radio-rossii-14091",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102200
+    }
+  ]
+}

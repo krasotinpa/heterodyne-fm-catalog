@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "makhachkala-5",
+    "name": "Махачкала"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9C%D0%B0%D1%85%D0%B0%D1%87%D0%BA%D0%B0%D0%BB%D0%B0&obl=5"
+  },
+  "stations": [
+    {
+      "id": "makhachkala-5-avtoradio-4570",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 88300
+    },
+    {
+      "id": "makhachkala-5-radio-zvezda-4577",
+      "name": "Радио Звезда",
+      "band": "FM",
+      "frequencyKhz": 94300
+    },
+    {
+      "id": "makhachkala-5-detskoe-radio-4579",
+      "name": "Детское радио",
+      "band": "FM",
+      "frequencyKhz": 95300
+    },
+    {
+      "id": "makhachkala-5-dorozhnoe-radio-4580",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 95800
+    },
+    {
+      "id": "makhachkala-5-khit-fm-4581",
+      "name": "Хит FM",
+      "band": "FM",
+      "frequencyKhz": 96200
+    },
+    {
+      "id": "makhachkala-5-radio-strana-gor-4582",
+      "name": "Радио Страна гор",
+      "band": "FM",
+      "frequencyKhz": 96700
+    },
+    {
+      "id": "makhachkala-5-mayak-4586",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 98600
+    },
+    {
+      "id": "makhachkala-5-avtoradio-4587",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 99000
+    },
+    {
+      "id": "makhachkala-5-radio-nostalzhi-4588",
+      "name": "Радио Ностальжи",
+      "band": "FM",
+      "frequencyKhz": 99500
+    },
+    {
+      "id": "makhachkala-5-vesti-fm-4590",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 100300
+    },
+    {
+      "id": "makhachkala-5-radio-priboy-4591",
+      "name": "Радио Прибой",
+      "band": "FM",
+      "frequencyKhz": 100700
+    },
+    {
+      "id": "makhachkala-5-russkoe-radio-4594",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 101900
+    },
+    {
+      "id": "makhachkala-5-evropa-4595",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 102400
+    },
+    {
+      "id": "makhachkala-5-radio-shanson-4598",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 103700
+    },
+    {
+      "id": "makhachkala-5-dialog-fm-4600",
+      "name": "Диалог FM",
+      "band": "FM",
+      "frequencyKhz": 104800
+    },
+    {
+      "id": "makhachkala-5-radio-kp-4601",
+      "name": "Радио КП",
+      "band": "FM",
+      "frequencyKhz": 105200
+    },
+    {
+      "id": "makhachkala-5-radio-rossii-4602",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 105600
+    },
+    {
+      "id": "makhachkala-5-radio-vatan-4605",
+      "name": "Радио Ватан",
+      "band": "FM",
+      "frequencyKhz": 106600
+    },
+    {
+      "id": "makhachkala-5-nrj-4606",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 107100
+    }
+  ]
+}

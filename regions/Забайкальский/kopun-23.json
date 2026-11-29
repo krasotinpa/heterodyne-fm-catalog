@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kopun-23",
+    "name": "Копунь"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%BE%D0%BF%D1%83%D0%BD%D1%8C&obl=23"
+  },
+  "stations": [
+    {
+      "id": "kopun-23-radio-rossii-15198",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103100
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "obyachevo-11",
+    "name": "Объячево"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9E%D0%B1%D1%8A%D1%8F%D1%87%D0%B5%D0%B2%D0%BE&obl=11"
+  },
+  "stations": [
+    {
+      "id": "obyachevo-11-radio-dacha-16833",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 93000
+    },
+    {
+      "id": "obyachevo-11-radio-priluze-12153",
+      "name": "Радио Прилузье",
+      "band": "FM",
+      "frequencyKhz": 102100
+    },
+    {
+      "id": "obyachevo-11-radio-rossii-15721",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102500
+    },
+    {
+      "id": "obyachevo-11-radio-vanya-15532",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 103000
+    }
+  ]
+}

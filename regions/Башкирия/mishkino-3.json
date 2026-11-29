@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "mishkino-3",
+    "name": "Мишкино"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9C%D0%B8%D1%88%D0%BA%D0%B8%D0%BD%D0%BE&obl=3"
+  },
+  "stations": [
+    {
+      "id": "mishkino-3-radio-ervel-16254",
+      "name": "Радио Эрвел",
+      "band": "FM",
+      "frequencyKhz": 93100
+    },
+    {
+      "id": "mishkino-3-sputnik-fm-5254",
+      "name": "Спутник FM",
+      "band": "FM",
+      "frequencyKhz": 104200
+    },
+    {
+      "id": "mishkino-3-radio-yuldash-5253",
+      "name": "Радио Юлдаш",
+      "band": "FM",
+      "frequencyKhz": 105700
+    }
+  ]
+}

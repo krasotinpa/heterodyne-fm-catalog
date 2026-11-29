@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "pinyug-45",
+    "name": "Пинюг"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9F%D0%B8%D0%BD%D1%8E%D0%B3&obl=45"
+  },
+  "stations": [
+    {
+      "id": "pinyug-45-radio-rossii-15333",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 106200
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kamyshin-37",
+    "name": "Камышин"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%B0%D0%BC%D1%8B%D1%88%D0%B8%D0%BD&obl=37"
+  },
+  "stations": [
+    {
+      "id": "kamyshin-37-kamyshin-fm-3514",
+      "name": "Камышин ФМ",
+      "band": "FM",
+      "frequencyKhz": 88200
+    },
+    {
+      "id": "kamyshin-37-radio-vanya-15063",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 88600
+    },
+    {
+      "id": "kamyshin-37-novaya-volna-16856",
+      "name": "Новая волна",
+      "band": "FM",
+      "frequencyKhz": 89400
+    },
+    {
+      "id": "kamyshin-37-radio-kp-3515",
+      "name": "Радио КП",
+      "band": "FM",
+      "frequencyKhz": 90700
+    },
+    {
+      "id": "kamyshin-37-khit-fm-9864",
+      "name": "Хит FM",
+      "band": "FM",
+      "frequencyKhz": 91100
+    },
+    {
+      "id": "kamyshin-37-radio-dacha-3517",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 91600
+    },
+    {
+      "id": "kamyshin-37-mayak-15439",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 92000
+    },
+    {
+      "id": "kamyshin-37-nrj-16857",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 98600
+    },
+    {
+      "id": "kamyshin-37-vesti-fm-15283",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 99100
+    },
+    {
+      "id": "kamyshin-37-dorozhnoe-radio-3519",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 100700
+    },
+    {
+      "id": "kamyshin-37-radio-rekord-3520",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 101200
+    },
+    {
+      "id": "kamyshin-37-novoe-radio-3521",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 101700
+    },
+    {
+      "id": "kamyshin-37-evropa-3522",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 102200
+    },
+    {
+      "id": "kamyshin-37-retro-fm-3523",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 102800
+    },
+    {
+      "id": "kamyshin-37-yumor-fm-3524",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 103200
+    },
+    {
+      "id": "kamyshin-37-avtoradio-3525",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 103700
+    },
+    {
+      "id": "kamyshin-37-taksi-fm-3528",
+      "name": "Такси FM",
+      "band": "FM",
+      "frequencyKhz": 104700
+    },
+    {
+      "id": "kamyshin-37-radio-rossii-3529",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 105200
+    },
+    {
+      "id": "kamyshin-37-love-radio-3530",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 105700
+    },
+    {
+      "id": "kamyshin-37-russkoe-radio-3531",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 106100
+    }
+  ]
+}

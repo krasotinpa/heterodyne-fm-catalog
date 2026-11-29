@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "ilovlya-37",
+    "name": "Иловля"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%98%D0%BB%D0%BE%D0%B2%D0%BB%D1%8F&obl=37"
+  },
+  "stations": [
+    {
+      "id": "ilovlya-37-novaya-volna-17136",
+      "name": "Новая волна",
+      "band": "FM",
+      "frequencyKhz": 88500
+    },
+    {
+      "id": "ilovlya-37-dorozhnoe-radio-14690",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 100300
+    },
+    {
+      "id": "ilovlya-37-avtoradio-16015",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 100800
+    },
+    {
+      "id": "ilovlya-37-belyy-lebed-3554",
+      "name": "Белый лебедь",
+      "band": "FM",
+      "frequencyKhz": 104800
+    }
+  ]
+}

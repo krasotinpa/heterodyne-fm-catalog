@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "koygorodok-11",
+    "name": "Койгородок"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%BE%D0%B9%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%BE%D0%BA&obl=11"
+  },
+  "stations": [
+    {
+      "id": "koygorodok-11-radio-dacha-9536",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 100200
+    },
+    {
+      "id": "koygorodok-11-radio-rossii-14757",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 101100
+    }
+  ]
+}

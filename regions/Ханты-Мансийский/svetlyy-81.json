@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "svetlyy-81",
+    "name": "Светлый"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D0%B2%D0%B5%D1%82%D0%BB%D1%8B%D0%B9&obl=81"
+  },
+  "stations": [
+    {
+      "id": "svetlyy-81-nord-fm-9108",
+      "name": "Норд FM",
+      "band": "FM",
+      "frequencyKhz": 103000
+    },
+    {
+      "id": "svetlyy-81-radio-yugra-9182",
+      "name": "Радио Югра",
+      "band": "FM",
+      "frequencyKhz": 103700
+    }
+  ]
+}

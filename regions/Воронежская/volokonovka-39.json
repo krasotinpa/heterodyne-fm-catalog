@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "volokonovka-39",
+    "name": "Волоконовка"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%92%D0%BE%D0%BB%D0%BE%D0%BA%D0%BE%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0&obl=39"
+  },
+  "stations": [
+    {
+      "id": "volokonovka-39-radio-rossii-16476",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 96800
+    }
+  ]
+}

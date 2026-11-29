@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "pervomayskiy-58",
+    "name": "Первомайский"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9F%D0%B5%D1%80%D0%B2%D0%BE%D0%BC%D0%B0%D0%B9%D1%81%D0%BA%D0%B8%D0%B9&obl=58"
+  },
+  "stations": [
+    {
+      "id": "pervomayskiy-58-dorozhnoe-radio-16559",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 97200
+    },
+    {
+      "id": "pervomayskiy-58-radio-rossii-5347",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103500
+    }
+  ]
+}

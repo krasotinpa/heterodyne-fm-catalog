@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "krasnye-baki-54",
+    "name": "Красные Баки"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D1%8B%D0%B5+%D0%91%D0%B0%D0%BA%D0%B8&obl=54"
+  },
+  "stations": [
+    {
+      "id": "krasnye-baki-54-radio-rodnykh-dorog-15136",
+      "name": "Радио Родных дорог",
+      "band": "FM",
+      "frequencyKhz": 100700
+    },
+    {
+      "id": "krasnye-baki-54-russkoe-radio-16691",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 103600
+    },
+    {
+      "id": "krasnye-baki-54-radio-rossii-1946",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 104300
+    }
+  ]
+}

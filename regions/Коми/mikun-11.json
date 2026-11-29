@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "mikun-11",
+    "name": "Микунь"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9C%D0%B8%D0%BA%D1%83%D0%BD%D1%8C&obl=11"
+  },
+  "stations": [
+    {
+      "id": "mikun-11-radio-rossii-14772",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102500
+    }
+  ]
+}

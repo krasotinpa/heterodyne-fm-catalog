@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "selty-18",
+    "name": "Селты"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D0%B5%D0%BB%D1%82%D1%8B&obl=18"
+  },
+  "stations": [
+    {
+      "id": "selty-18-moya-udmurtiya-3010",
+      "name": "Моя Удмуртия",
+      "band": "FM",
+      "frequencyKhz": 99700
+    },
+    {
+      "id": "selty-18-russkoe-radio-11982",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 103200
+    }
+  ]
+}

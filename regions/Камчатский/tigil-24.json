@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "tigil-24",
+    "name": "Тигиль"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A2%D0%B8%D0%B3%D0%B8%D0%BB%D1%8C&obl=24"
+  },
+  "stations": [
+    {
+      "id": "tigil-24-radio-rossii-14959",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102100
+    }
+  ]
+}

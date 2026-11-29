@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "altay-81",
+    "name": "Алтай"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%90%D0%BB%D1%82%D0%B0%D0%B9&obl=81"
+  },
+  "stations": [
+    {
+      "id": "altay-81-radio-yugra-9146",
+      "name": "Радио Югра",
+      "band": "FM",
+      "frequencyKhz": 100300
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "seymchan-51",
+    "name": "Сеймчан"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D0%B5%D0%B9%D0%BC%D1%87%D0%B0%D0%BD&obl=51"
+  },
+  "stations": [
+    {
+      "id": "seymchan-51-radio-kolyma-8643",
+      "name": "Радио Колыма",
+      "band": "FM",
+      "frequencyKhz": 100000
+    },
+    {
+      "id": "seymchan-51-radio-rossii-14949",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 100500
+    }
+  ]
+}

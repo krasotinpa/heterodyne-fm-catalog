@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "shumerlya-21",
+    "name": "Шумерля"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A8%D1%83%D0%BC%D0%B5%D1%80%D0%BB%D1%8F&obl=21"
+  },
+  "stations": [
+    {
+      "id": "shumerlya-21-novoe-radio-17026",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 90500
+    },
+    {
+      "id": "shumerlya-21-dorozhnoe-radio-12465",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 102700
+    },
+    {
+      "id": "shumerlya-21-tavan-radio-15295",
+      "name": "Тăван радио",
+      "band": "FM",
+      "frequencyKhz": 104000
+    },
+    {
+      "id": "shumerlya-21-radio-rodnykh-dorog-12512",
+      "name": "Радио Родных дорог",
+      "band": "FM",
+      "frequencyKhz": 105900
+    },
+    {
+      "id": "shumerlya-21-radio-dacha-12933",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 107200
+    }
+  ]
+}

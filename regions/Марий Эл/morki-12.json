@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "morki-12",
+    "name": "Морки"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9C%D0%BE%D1%80%D0%BA%D0%B8&obl=12"
+  },
+  "stations": [
+    {
+      "id": "morki-12-radio-rossii-14670",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 101600
+    }
+  ]
+}

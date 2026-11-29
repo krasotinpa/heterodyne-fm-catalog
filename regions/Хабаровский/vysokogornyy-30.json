@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "vysokogornyy-30",
+    "name": "Высокогорный"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%92%D1%8B%D1%81%D0%BE%D0%BA%D0%BE%D0%B3%D0%BE%D1%80%D0%BD%D1%8B%D0%B9&obl=30"
+  },
+  "stations": [
+    {
+      "id": "vysokogornyy-30-vostok-rossii-15854",
+      "name": "Восток России",
+      "band": "FM",
+      "frequencyKhz": 102800
+    }
+  ]
+}

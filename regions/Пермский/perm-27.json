@@ -1,0 +1,248 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "perm-27",
+    "name": "Пермь"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9F%D0%B5%D1%80%D0%BC%D1%8C&obl=27"
+  },
+  "stations": [
+    {
+      "id": "perm-27-detskoe-radio-4874",
+      "name": "Детское радио",
+      "band": "FM",
+      "frequencyKhz": 87600
+    },
+    {
+      "id": "perm-27-bolid-fm-4875",
+      "name": "Болид FM",
+      "band": "FM",
+      "frequencyKhz": 88000
+    },
+    {
+      "id": "perm-27-vesti-fm-12818",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 88500
+    },
+    {
+      "id": "perm-27-yumor-fm-4876",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 88900
+    },
+    {
+      "id": "perm-27-evropa-4877",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 89400
+    },
+    {
+      "id": "perm-27-comedy-radio-4878",
+      "name": "Comedy Radio",
+      "band": "FM",
+      "frequencyKhz": 89800
+    },
+    {
+      "id": "perm-27-radio-rossii-4879",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 90200
+    },
+    {
+      "id": "perm-27-avtoradio-4880",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 90700
+    },
+    {
+      "id": "perm-27-radio-sputnik-4881",
+      "name": "Радио Спутник",
+      "band": "FM",
+      "frequencyKhz": 91200
+    },
+    {
+      "id": "perm-27-radio-shanson-4882",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 91800
+    },
+    {
+      "id": "perm-27-radio-zvezda-14290",
+      "name": "Радио Звезда",
+      "band": "FM",
+      "frequencyKhz": 92700
+    },
+    {
+      "id": "perm-27-like-fm-16192",
+      "name": "Like FM",
+      "band": "FM",
+      "frequencyKhz": 93100
+    },
+    {
+      "id": "perm-27-radio-orfey-16940",
+      "name": "Радио Орфей",
+      "band": "FM",
+      "frequencyKhz": 93500
+    },
+    {
+      "id": "perm-27-pi-fm-15274",
+      "name": "Пи FM",
+      "band": "FM",
+      "frequencyKhz": 93900
+    },
+    {
+      "id": "perm-27-radio-vera-13482",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 95000
+    },
+    {
+      "id": "perm-27-radio-mir-13483",
+      "name": "Радио Мир",
+      "band": "FM",
+      "frequencyKhz": 95400
+    },
+    {
+      "id": "perm-27-novoe-radio-11190",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 95800
+    },
+    {
+      "id": "perm-27-mayak-4884",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 96200
+    },
+    {
+      "id": "perm-27-radio-kp-4885",
+      "name": "Радио КП",
+      "band": "FM",
+      "frequencyKhz": 96600
+    },
+    {
+      "id": "perm-27-nrj-4886",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 97600
+    },
+    {
+      "id": "perm-27-radio-iskatel-16193",
+      "name": "Радио Искатель",
+      "band": "FM",
+      "frequencyKhz": 98000
+    },
+    {
+      "id": "perm-27-radio-dacha-4887",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 98400
+    },
+    {
+      "id": "perm-27-serebryanyy-dozhd-4888",
+      "name": "Серебряный дождь",
+      "band": "FM",
+      "frequencyKhz": 98900
+    },
+    {
+      "id": "perm-27-retro-fm-4889",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 99400
+    },
+    {
+      "id": "perm-27-nashe-radio-4890",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 100000
+    },
+    {
+      "id": "perm-27-khit-fm-4891",
+      "name": "Хит FM",
+      "band": "FM",
+      "frequencyKhz": 100700
+    },
+    {
+      "id": "perm-27-radio-7-4892",
+      "name": "Радио 7",
+      "band": "FM",
+      "frequencyKhz": 101100
+    },
+    {
+      "id": "perm-27-radio-nostalzhi-4893",
+      "name": "Радио Ностальжи",
+      "band": "FM",
+      "frequencyKhz": 101500
+    },
+    {
+      "id": "perm-27-dorozhnoe-radio-4894",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 102000
+    },
+    {
+      "id": "perm-27-dfm-4895",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 102700
+    },
+    {
+      "id": "perm-27-radio-maksimum-4896",
+      "name": "Радио Максимум",
+      "band": "FM",
+      "frequencyKhz": 103200
+    },
+    {
+      "id": "perm-27-radio-pilot-4897",
+      "name": "Радио Пилот",
+      "band": "FM",
+      "frequencyKhz": 103600
+    },
+    {
+      "id": "perm-27-radio-alfa-4898",
+      "name": "Радио Альфа",
+      "band": "FM",
+      "frequencyKhz": 104100
+    },
+    {
+      "id": "perm-27-radio-rekord-4899",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 104700
+    },
+    {
+      "id": "perm-27-relaks-fm-4900",
+      "name": "Релакс FM",
+      "band": "FM",
+      "frequencyKhz": 105100
+    },
+    {
+      "id": "perm-27-radio-gordost-4901",
+      "name": "Радио Гордость",
+      "band": "FM",
+      "frequencyKhz": 105600
+    },
+    {
+      "id": "perm-27-russkoe-radio-4902",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 106200
+    },
+    {
+      "id": "perm-27-love-radio-14289",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 106700
+    },
+    {
+      "id": "perm-27-radio-monte-karlo-15273",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 107200
+    }
+  ]
+}

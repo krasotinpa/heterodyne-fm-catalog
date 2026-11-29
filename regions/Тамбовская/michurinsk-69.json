@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "michurinsk-69",
+    "name": "Мичуринск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9C%D0%B8%D1%87%D1%83%D1%80%D0%B8%D0%BD%D1%81%D0%BA&obl=69"
+  },
+  "stations": [
+    {
+      "id": "michurinsk-69-terra-fm-1896",
+      "name": "Terra FM",
+      "band": "FM",
+      "frequencyKhz": 87500
+    },
+    {
+      "id": "michurinsk-69-dfm-6760",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 87900
+    },
+    {
+      "id": "michurinsk-69-marusya-fm-16534",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 88700
+    },
+    {
+      "id": "michurinsk-69-radio-russkiy-khit-16535",
+      "name": "Радио Русский хит",
+      "band": "FM",
+      "frequencyKhz": 89500
+    },
+    {
+      "id": "michurinsk-69-radio-shanson-11993",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 90000
+    },
+    {
+      "id": "michurinsk-69-russkoe-radio-1898",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 90500
+    },
+    {
+      "id": "michurinsk-69-radio-vera-16270",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 92400
+    },
+    {
+      "id": "michurinsk-69-radio-monte-karlo-1900",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 100700
+    },
+    {
+      "id": "michurinsk-69-love-radio-10110",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 101100
+    },
+    {
+      "id": "michurinsk-69-yumor-fm-5457",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 102000
+    },
+    {
+      "id": "michurinsk-69-radio-vanya-1901",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 105300
+    },
+    {
+      "id": "michurinsk-69-radio-dacha-13149",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 105700
+    },
+    {
+      "id": "michurinsk-69-radio-rodnykh-dorog-1902",
+      "name": "Радио Родных дорог",
+      "band": "FM",
+      "frequencyKhz": 106100
+    },
+    {
+      "id": "michurinsk-69-avtoradio-1903",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 106900
+    },
+    {
+      "id": "michurinsk-69-evropa-1904",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 107700
+    }
+  ]
+}

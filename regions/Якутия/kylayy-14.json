@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kylayy-14",
+    "name": "Кылайы"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D1%8B%D0%BB%D0%B0%D0%B9%D1%8B&obl=14"
+  },
+  "stations": [
+    {
+      "id": "kylayy-14-radio-sakha-12720",
+      "name": "Радио Саха",
+      "band": "FM",
+      "frequencyKhz": 102000
+    }
+  ]
+}

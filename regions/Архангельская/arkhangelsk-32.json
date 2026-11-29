@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "arkhangelsk-32",
+    "name": "Архангельск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%90%D1%80%D1%85%D0%B0%D0%BD%D0%B3%D0%B5%D0%BB%D1%8C%D1%81%D0%BA&obl=32"
+  },
+  "stations": [
+    {
+      "id": "arkhangelsk-32-nrj-12286",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 87900
+    },
+    {
+      "id": "arkhangelsk-32-radio-russkiy-khit-12287",
+      "name": "Радио Русский хит",
+      "band": "FM",
+      "frequencyKhz": 89600
+    },
+    {
+      "id": "arkhangelsk-32-novoe-radio-12562",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 90000
+    },
+    {
+      "id": "arkhangelsk-32-vesti-fm-13106",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 90800
+    },
+    {
+      "id": "arkhangelsk-32-uezdnoe-radio-13107",
+      "name": "Уездное радио",
+      "band": "FM",
+      "frequencyKhz": 91200
+    },
+    {
+      "id": "arkhangelsk-32-radio-iskatel-13484",
+      "name": "Радио Искатель",
+      "band": "FM",
+      "frequencyKhz": 91600
+    },
+    {
+      "id": "arkhangelsk-32-detskoe-radio-16499",
+      "name": "Детское радио",
+      "band": "FM",
+      "frequencyKhz": 99900
+    },
+    {
+      "id": "arkhangelsk-32-mayak-15875",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 100300
+    },
+    {
+      "id": "arkhangelsk-32-love-radio-13108",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 100800
+    },
+    {
+      "id": "arkhangelsk-32-radio-dacha-10276",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 101200
+    },
+    {
+      "id": "arkhangelsk-32-avtoradio-2500",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 101600
+    },
+    {
+      "id": "arkhangelsk-32-radio-rossii-2501",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102000
+    },
+    {
+      "id": "arkhangelsk-32-radio-monte-karlo-2502",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 102800
+    },
+    {
+      "id": "arkhangelsk-32-dorozhnoe-radio-2503",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 103400
+    },
+    {
+      "id": "arkhangelsk-32-russkoe-radio-2504",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 103800
+    },
+    {
+      "id": "arkhangelsk-32-nashe-radio-2505",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 104700
+    },
+    {
+      "id": "arkhangelsk-32-evropa-2506",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 105400
+    },
+    {
+      "id": "arkhangelsk-32-mega-fm-arkhangelsk-2508",
+      "name": "Мега FM Архангельск",
+      "band": "FM",
+      "frequencyKhz": 106400
+    },
+    {
+      "id": "arkhangelsk-32-radio-29-2509",
+      "name": "Радио 29",
+      "band": "FM",
+      "frequencyKhz": 107400
+    }
+  ]
+}

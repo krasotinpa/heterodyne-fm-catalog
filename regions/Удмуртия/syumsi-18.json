@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "syumsi-18",
+    "name": "Сюмси"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D1%8E%D0%BC%D1%81%D0%B8&obl=18"
+  },
+  "stations": [
+    {
+      "id": "syumsi-18-russkoe-radio-12212",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 102200
+    },
+    {
+      "id": "syumsi-18-moya-udmurtiya-3012",
+      "name": "Моя Удмуртия",
+      "band": "FM",
+      "frequencyKhz": 103500
+    },
+    {
+      "id": "syumsi-18-radio-rossii-3011",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 107200
+    }
+  ]
+}

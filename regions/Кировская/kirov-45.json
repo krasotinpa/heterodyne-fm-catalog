@@ -1,0 +1,158 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kirov-45",
+    "name": "Киров"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%B8%D1%80%D0%BE%D0%B2&obl=45"
+  },
+  "stations": [
+    {
+      "id": "kirov-45-radio-kp-12752",
+      "name": "Радио КП",
+      "band": "FM",
+      "frequencyKhz": 88300
+    },
+    {
+      "id": "kirov-45-yumor-fm-13801",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 88700
+    },
+    {
+      "id": "kirov-45-marusya-fm-16297",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 89200
+    },
+    {
+      "id": "kirov-45-nrj-14645",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 89600
+    },
+    {
+      "id": "kirov-45-novoe-radio-14646",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 90000
+    },
+    {
+      "id": "kirov-45-radio-gordost-13668",
+      "name": "Радио Гордость",
+      "band": "FM",
+      "frequencyKhz": 90400
+    },
+    {
+      "id": "kirov-45-radio-vera-11880",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 90800
+    },
+    {
+      "id": "kirov-45-radio-shanson-13802",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 91200
+    },
+    {
+      "id": "kirov-45-radio-dacha-12753",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 91600
+    },
+    {
+      "id": "kirov-45-radio-rodnykh-dorog-17065",
+      "name": "Радио Родных дорог",
+      "band": "FM",
+      "frequencyKhz": 92000
+    },
+    {
+      "id": "kirov-45-radio-sputnik-2734",
+      "name": "Радио Спутник",
+      "band": "FM",
+      "frequencyKhz": 101000
+    },
+    {
+      "id": "kirov-45-mayak-2735",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 101400
+    },
+    {
+      "id": "kirov-45-studio-21-11617",
+      "name": "Studio 21",
+      "band": "FM",
+      "frequencyKhz": 101800
+    },
+    {
+      "id": "kirov-45-evropa-2736",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 102200
+    },
+    {
+      "id": "kirov-45-mariya-fm-2737",
+      "name": "Мария FM",
+      "band": "FM",
+      "frequencyKhz": 102900
+    },
+    {
+      "id": "kirov-45-avtoradio-2738",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 103400
+    },
+    {
+      "id": "kirov-45-russkoe-radio-2739",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 103900
+    },
+    {
+      "id": "kirov-45-serebryanyy-dozhd-11629",
+      "name": "Серебряный дождь",
+      "band": "FM",
+      "frequencyKhz": 104300
+    },
+    {
+      "id": "kirov-45-retro-fm-2740",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 104900
+    },
+    {
+      "id": "kirov-45-vesti-fm-2741",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 105300
+    },
+    {
+      "id": "kirov-45-relaks-fm-17066",
+      "name": "Релакс FM",
+      "band": "FM",
+      "frequencyKhz": 105800
+    },
+    {
+      "id": "kirov-45-radio-rossii-13302",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 106300
+    },
+    {
+      "id": "kirov-45-dorozhnoe-radio-2742",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 106700
+    },
+    {
+      "id": "kirov-45-detskoe-radio-12131",
+      "name": "Детское радио",
+      "band": "FM",
+      "frequencyKhz": 107900
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "petushki-36",
+    "name": "Петушки"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9F%D0%B5%D1%82%D1%83%D1%88%D0%BA%D0%B8&obl=36"
+  },
+  "stations": [
+    {
+      "id": "petushki-36-retro-fm-10159",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 95400
+    },
+    {
+      "id": "petushki-36-avtoradio-12966",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 95900
+    },
+    {
+      "id": "petushki-36-radio-rodnykh-dorog-14251",
+      "name": "Радио Родных дорог",
+      "band": "FM",
+      "frequencyKhz": 96900
+    },
+    {
+      "id": "petushki-36-yumor-fm-11868",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 98300
+    },
+    {
+      "id": "petushki-36-radio-rossii-15713",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 100400
+    },
+    {
+      "id": "petushki-36-radio-kp-8805",
+      "name": "Радио КП",
+      "band": "FM",
+      "frequencyKhz": 105500
+    },
+    {
+      "id": "petushki-36-dorozhnoe-radio-1191",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 107300
+    }
+  ]
+}

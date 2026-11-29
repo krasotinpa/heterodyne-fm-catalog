@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "lebedyan-50",
+    "name": "Лебедянь"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9B%D0%B5%D0%B1%D0%B5%D0%B4%D1%8F%D0%BD%D1%8C&obl=50"
+  },
+  "stations": [
+    {
+      "id": "lebedyan-50-radio-rossii-15414",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 104900
+    }
+  ]
+}

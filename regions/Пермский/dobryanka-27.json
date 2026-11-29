@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "dobryanka-27",
+    "name": "Добрянка"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%94%D0%BE%D0%B1%D1%80%D1%8F%D0%BD%D0%BA%D0%B0&obl=27"
+  },
+  "stations": [
+    {
+      "id": "dobryanka-27-sol-fm-16231",
+      "name": "Соль FM",
+      "band": "FM",
+      "frequencyKhz": 94400
+    },
+    {
+      "id": "dobryanka-27-volna-fm-12476",
+      "name": "Волна FM",
+      "band": "FM",
+      "frequencyKhz": 100300
+    },
+    {
+      "id": "dobryanka-27-dobroe-dobryanskoe-radio-6761",
+      "name": "Доброе Добрянское радио",
+      "band": "FM",
+      "frequencyKhz": 105800
+    },
+    {
+      "id": "dobryanka-27-evropa-14141",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 107900
+    }
+  ]
+}

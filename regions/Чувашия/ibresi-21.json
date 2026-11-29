@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "ibresi-21",
+    "name": "Ибреси"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%98%D0%B1%D1%80%D0%B5%D1%81%D0%B8&obl=21"
+  },
+  "stations": [
+    {
+      "id": "ibresi-21-natsionalnoe-radio-chuvashii-chavash-en-15678",
+      "name": "Национальное радио Чувашии - Чăваш Ен",
+      "band": "FM",
+      "frequencyKhz": 101200
+    },
+    {
+      "id": "ibresi-21-radio-rodnykh-dorog-12511",
+      "name": "Радио Родных дорог",
+      "band": "FM",
+      "frequencyKhz": 103600
+    },
+    {
+      "id": "ibresi-21-radio-rossii-15376",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 105400
+    },
+    {
+      "id": "ibresi-21-tavan-radio-15646",
+      "name": "Тăван радио",
+      "band": "FM",
+      "frequencyKhz": 107500
+    }
+  ]
+}

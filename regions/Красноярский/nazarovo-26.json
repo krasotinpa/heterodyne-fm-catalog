@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "nazarovo-26",
+    "name": "Назарово"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9D%D0%B0%D0%B7%D0%B0%D1%80%D0%BE%D0%B2%D0%BE&obl=26"
+  },
+  "stations": [
+    {
+      "id": "nazarovo-26-dorozhnoe-radio-7313",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 101000
+    },
+    {
+      "id": "nazarovo-26-radio-piramida-7314",
+      "name": "Радио Пирамида",
+      "band": "FM",
+      "frequencyKhz": 103500
+    },
+    {
+      "id": "nazarovo-26-radio-rossii-7315",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 104800
+    }
+  ]
+}

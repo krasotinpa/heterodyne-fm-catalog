@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "abaza-19",
+    "name": "Абаза"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%90%D0%B1%D0%B0%D0%B7%D0%B0&obl=19"
+  },
+  "stations": [
+    {
+      "id": "abaza-19-radio-iskatel-16721",
+      "name": "Радио Искатель",
+      "band": "FM",
+      "frequencyKhz": 100600
+    },
+    {
+      "id": "abaza-19-radio-rossii-105",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103300
+    },
+    {
+      "id": "abaza-19-radio-dacha-16720",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 105000
+    }
+  ]
+}

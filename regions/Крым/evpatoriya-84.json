@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "evpatoriya-84",
+    "name": "Евпатория"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%95%D0%B2%D0%BF%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D1%8F&obl=84"
+  },
+  "stations": [
+    {
+      "id": "evpatoriya-84-radio-rossii-15883",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 93100
+    },
+    {
+      "id": "evpatoriya-84-radio-orfey-16947",
+      "name": "Радио Орфей",
+      "band": "FM",
+      "frequencyKhz": 94300
+    },
+    {
+      "id": "evpatoriya-84-mayak-15878",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 99800
+    },
+    {
+      "id": "evpatoriya-84-radio-shanson-14389",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 100400
+    },
+    {
+      "id": "evpatoriya-84-russkoe-radio-14390",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 101000
+    },
+    {
+      "id": "evpatoriya-84-radio-sputnik-14388",
+      "name": "Радио Спутник",
+      "band": "FM",
+      "frequencyKhz": 102500
+    },
+    {
+      "id": "evpatoriya-84-vesti-fm-14391",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 103000
+    },
+    {
+      "id": "evpatoriya-84-radio-7-14392",
+      "name": "Радио 7",
+      "band": "FM",
+      "frequencyKhz": 103500
+    },
+    {
+      "id": "evpatoriya-84-retro-fm-14393",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 103900
+    },
+    {
+      "id": "evpatoriya-84-radio-krym-13795",
+      "name": "Радио Крым",
+      "band": "FM",
+      "frequencyKhz": 104700
+    },
+    {
+      "id": "evpatoriya-84-evropa-14394",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 105200
+    },
+    {
+      "id": "evpatoriya-84-avtoradio-14395",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 105900
+    },
+    {
+      "id": "evpatoriya-84-nashe-radio-14396",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 106800
+    },
+    {
+      "id": "evpatoriya-84-dorozhnoe-radio-14397",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 107500
+    },
+    {
+      "id": "evpatoriya-84-radio-zvezda-14398",
+      "name": "Радио Звезда",
+      "band": "FM",
+      "frequencyKhz": 107900
+    }
+  ]
+}

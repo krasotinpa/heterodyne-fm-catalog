@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "tymovskoe-66",
+    "name": "Тымовское"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A2%D1%8B%D0%BC%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B5&obl=66"
+  },
+  "stations": [
+    {
+      "id": "tymovskoe-66-radio-rossii-14333",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 100900
+    },
+    {
+      "id": "tymovskoe-66-radio-astv-13329",
+      "name": "Радио АСТВ",
+      "band": "FM",
+      "frequencyKhz": 105500
+    }
+  ]
+}

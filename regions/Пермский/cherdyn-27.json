@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "cherdyn-27",
+    "name": "Чердынь"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A7%D0%B5%D1%80%D0%B4%D1%8B%D0%BD%D1%8C&obl=27"
+  },
+  "stations": [
+    {
+      "id": "cherdyn-27-sol-fm-14022",
+      "name": "Соль FM",
+      "band": "FM",
+      "frequencyKhz": 102200
+    }
+  ]
+}

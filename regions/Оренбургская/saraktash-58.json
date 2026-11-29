@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "saraktash-58",
+    "name": "Саракташ"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B0%D1%88&obl=58"
+  },
+  "stations": [
+    {
+      "id": "saraktash-58-radio-rossii-15885",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 100500
+    },
+    {
+      "id": "saraktash-58-radio-dacha-12632",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 105600
+    },
+    {
+      "id": "saraktash-58-dorozhnoe-radio-11788",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 107500
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "salemal-83",
+    "name": "Салемал"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D0%B0%D0%BB%D0%B5%D0%BC%D0%B0%D0%BB&obl=83"
+  },
+  "stations": [
+    {
+      "id": "salemal-83-avtoradio-11988",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 103900
+    }
+  ]
+}

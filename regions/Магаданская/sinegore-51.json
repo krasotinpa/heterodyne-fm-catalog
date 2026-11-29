@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "sinegore-51",
+    "name": "Синегорье"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D0%B8%D0%BD%D0%B5%D0%B3%D0%BE%D1%80%D1%8C%D0%B5&obl=51"
+  },
+  "stations": [
+    {
+      "id": "sinegore-51-radio-kolyma-8644",
+      "name": "Радио Колыма",
+      "band": "FM",
+      "frequencyKhz": 100000
+    },
+    {
+      "id": "sinegore-51-radio-rossii-14951",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102100
+    }
+  ]
+}

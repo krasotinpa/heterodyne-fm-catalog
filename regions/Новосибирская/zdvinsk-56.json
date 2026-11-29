@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "zdvinsk-56",
+    "name": "Здвинск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%97%D0%B4%D0%B2%D0%B8%D0%BD%D1%81%D0%BA&obl=56"
+  },
+  "stations": [
+    {
+      "id": "zdvinsk-56-radio-54-16607",
+      "name": "Радио 54",
+      "band": "FM",
+      "frequencyKhz": 103000
+    },
+    {
+      "id": "zdvinsk-56-radio-rossii-14878",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 104600
+    }
+  ]
+}

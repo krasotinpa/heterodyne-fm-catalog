@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "tsivilsk-21",
+    "name": "Цивильск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A6%D0%B8%D0%B2%D0%B8%D0%BB%D1%8C%D1%81%D0%BA&obl=21"
+  },
+  "stations": [
+    {
+      "id": "tsivilsk-21-radio-rodnykh-dorog-12652",
+      "name": "Радио Родных дорог",
+      "band": "FM",
+      "frequencyKhz": 99000
+    },
+    {
+      "id": "tsivilsk-21-radio-rossii-13475",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 99900
+    },
+    {
+      "id": "tsivilsk-21-natsionalnoe-radio-chuvashii-chavash-en-2835",
+      "name": "Национальное радио Чувашии - Чăваш Ен",
+      "band": "FM",
+      "frequencyKhz": 105000
+    }
+  ]
+}
