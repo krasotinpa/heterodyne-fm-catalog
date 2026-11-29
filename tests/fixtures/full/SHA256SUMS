@@ -1,0 +1,12 @@
+1b63102dd323657dd8a32310b1b83014595217b283b0ad8ac13f9e8bd466ef14  control/catalog-full-2026-11-29.zip
+ad5c5138d4ab7a91657fafae63f51c15cc408e197442f1eed718afc2899a0e77  control/catalog-full.json
+3e7660c376dfabcd8bd0b73b73203029237723b864d01fbc10d39ff7d0b6a99a  invalid/bad-city-hash/catalog-full-2026-11-29.zip
+1a8688e7d47d92a42fc463f639d50a493d2f0a12de45f29f2a6fbab02509900a  invalid/bad-city-hash/catalog-full.json
+f54a07f7e04f14e69a1c58d6136630f99e857be8529d7b646104b0693f4476a2  invalid/duplicate-city/catalog-full-2026-11-29.zip
+3901a94917d8c0d9d762e40db99323dc29909ca44b43eb2f608b57625b1f0106  invalid/duplicate-city/catalog-full.json
+91a0fa12861398de951ee32a6af52c7ef27cef092de32c25f9d7e7d94360510b  invalid/missing-file/catalog-full-2026-11-29.zip
+dad861ac092b55eb18c1da497376c69cb326a3999ec100441fe87c6ff8ba96de  invalid/missing-file/catalog-full.json
+0d04594f7192ac7bcb5ba7e5e95f344205af148b411c28322eb6c6b31071bc32  invalid/unknown-area/catalog-full-2026-11-29.zip
+f4e3285bbf8463c6e38627ea6b2be9f33d1f2379582534c41f4e5c9f4dcbe222  invalid/unknown-area/catalog-full.json
+3b6bca692ad9d0d9c7e5547572a7cd4551088b14eb42d83f4215d455ed49c087  places/catalog-full-2026-11-29.zip
+7ed8103b5489c72da969b7fd4e1cd32e9c9bf0343d0ba76d55f05fe8667c5c79  places/catalog-full.json

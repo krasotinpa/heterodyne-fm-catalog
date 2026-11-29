@@ -17,3 +17,19 @@ jobs:
         run: python3 scripts/catalog.py validate --base "origin/${{ github.base_ref }}"
       - if: github.event_name == 'push'
         run: python3 scripts/catalog.py validate
+      - name: Build Android test snapshot
+        if: github.event_name == 'pull_request'
+        run: |
+          revision=$(git show -s --format=%cs HEAD)
+          python3 scripts/catalog.py build dist "$revision"
+          python3 scripts/catalog.py verify dist/catalog-full.json
+      - uses: actions/upload-artifact@v4
+        if: github.event_name == 'pull_request'
+        with:
+          name: android-catalog-snapshot
+          if-no-files-found: error
+          path: |
+            dist/catalog-full*.json
+            dist/catalog-full-*.zip
+            tests/fixtures/full/
+            sources/vcfm-areas.tsv

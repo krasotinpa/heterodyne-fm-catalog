@@ -114,13 +114,65 @@ def read_listing(fetch=fetch_page):
     return cities
 
 
-def city_file(area, area_name, city):
-    legacy = LEGACY_CITIES.get((area, city))
-    if legacy:
-        return Path(f"{legacy}.json")
-    if not re.fullmatch(r"[А-Яа-яЁё -]+", area_name) or not catalog.slug(city):
-        raise ValueError(f"Unexpected area or city name: {area_name!r}, {city!r}")
-    return Path(area_name, f"{catalog.slug(city)}-{area}.json")
+def city_file(area, city, area_ids, rid=None):
+    if area not in area_ids:
+        raise ValueError(f"Unregistered VCFM area {area!r}; add its permanent areaId")
+    if not catalog.slug(city):
+        raise ValueError(f"Unexpected city name: {city!r}")
+    rid = rid or LEGACY_CITIES.get((area, city)) or f"{catalog.slug(city)}-{area}"
+    return Path(area_ids[area], f"{rid}.json")
+
+
+def resolve_paths(cities, old_files, area_ids):
+    # VCFM's city key is its query string. If it changes, transmitter IDs in
+    # existing station IDs can identify the same locality at its new source key.
+    by_source = {}
+    by_tx = defaultdict(set)
+    for path, data in old_files.items():
+        if not is_vcfm(path, data):
+            continue
+        query = parse_qs(urlsplit(data["source"]["url"]).query)
+        if "obl" in query and "gorod" in query:
+            source_key = query["obl"][0], query["gorod"][0]
+            if source_key in by_source:
+                raise ValueError(f"Ambiguous city source {source_key}")
+            by_source[source_key] = path
+        for station in data["stations"]:
+            prefix = f"{path.stem}-{catalog.slug(station['name'])}-"
+            tx = station["id"].removeprefix(prefix)
+            if tx.isdigit() and tx != station["id"]:
+                by_tx[tx].add(path)
+
+    current = {(area, city) for area, _, city in cities}
+    orphaned = {path for key, path in by_source.items() if key not in current}
+    used_ids = set()
+    used_sources = set()
+    resolved = {}
+    for key, rows in cities.items():
+        area, _, city = key
+        previous = by_source.get((area, city))
+        if previous is None:
+            matches = {path for _, _, tx in rows for path in by_tx[tx]}
+            if len(matches) > 1 or matches - orphaned:
+                raise ValueError(f"Ambiguous city {key}: transmitter IDs refer to {matches}")
+            if matches:
+                previous, = matches
+            elif any(old_files[path]["region"]["name"] == city or path.parent.name == area_ids.get(area)
+                     for path in orphaned):
+                # No durable source key links the additions to the removals.
+                # A maintainer can update the source URL on the existing ID first.
+                raise ValueError(f"Cannot identify new city {key} while old cities disappear; "
+                                 "reconcile the changed source keys before importing")
+        dest = city_file(area, city, area_ids, previous.stem if previous else None)
+        if (dest in old_files and dest != previous) or dest.stem in used_ids:
+            raise ValueError(f"City ID collision at {dest}")
+        if previous is not None:
+            if previous in used_sources:
+                raise ValueError(f"Multiple source cities match {previous}")
+            used_sources.add(previous)
+        used_ids.add(dest.stem)
+        resolved[key] = dest, previous
+    return resolved
 
 
 def make_region(path, area, city, rows, old, revision):
@@ -154,27 +206,25 @@ def make_region(path, area, city, rows, old, revision):
 def refresh(cities, directory, revision):
     # Verify the entire candidate set before replacing any checked-in data.
     old_files = {p.relative_to(directory): json.loads(p.read_bytes()) for p in directory.rglob("*.json")}
-    written = set()
+    area_ids = {code: aid for code, (aid, _) in catalog.load_areas().items()}
+    paths = resolve_paths(cities, old_files, area_ids)
     changed = set()
     with TemporaryDirectory(dir=directory.parent) as tmp:
         stage = Path(tmp) / "regions"
         shutil.copytree(directory, stage)
-        for (area, area_name, city), rows in cities.items():
-            path = city_file(area, area_name, city)
-            if path in written:
-                raise ValueError(f"Two cities map to {path}")
-            written.add(path)
-            old = old_files.get(path, {})
-            if old and not is_vcfm(path, old):
-                raise ValueError(f"{path} already belongs to another source")
+        for key, rows in cities.items():
+            area, _, city = key
+            path, previous = paths[key]
+            old = old_files[previous] if previous is not None else {}
             data = make_region(path, area, city, rows, old, revision)
-            if data == old:
+            if data == old and previous == path:
                 continue
             target = stage / path
             target.parent.mkdir(parents=True, exist_ok=True)
             target.write_bytes((json.dumps(data, indent=2, ensure_ascii=False) + "\n").encode())
             changed.add(path)
-        removed = [path for path, data in old_files.items() if path not in written and is_vcfm(path, data)]
+        destinations = {dest for dest, _ in paths.values()}
+        removed = [path for path, data in old_files.items() if path not in destinations and is_vcfm(path, data)]
         for path in removed:
             (stage / path).unlink()
         catalog.build(Path(tmp) / "dist", revision, regions=stage)
