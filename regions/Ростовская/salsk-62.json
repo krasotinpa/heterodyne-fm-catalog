@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "salsk-62",
+    "name": "Сальск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D0%B0%D0%BB%D1%8C%D1%81%D0%BA&obl=62"
+  },
+  "stations": [
+    {
+      "id": "salsk-62-dorozhnoe-radio-3727",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 87500
+    },
+    {
+      "id": "salsk-62-ataman-fm-3728",
+      "name": "Атаман FM",
+      "band": "FM",
+      "frequencyKhz": 88000
+    },
+    {
+      "id": "salsk-62-elit-fm-12178",
+      "name": "Элит FM",
+      "band": "FM",
+      "frequencyKhz": 89700
+    },
+    {
+      "id": "salsk-62-evropa-3730",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 101500
+    },
+    {
+      "id": "salsk-62-fm-na-donu-3734",
+      "name": "ФМ-на Дону",
+      "band": "FM",
+      "frequencyKhz": 103300
+    },
+    {
+      "id": "salsk-62-russkoe-radio-3736",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 104200
+    },
+    {
+      "id": "salsk-62-avtoradio-3738",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 105500
+    },
+    {
+      "id": "salsk-62-radio-rossii-3739",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 105900
+    }
+  ]
+}

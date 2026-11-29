@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "asbest-67",
+    "name": "Асбест"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%90%D1%81%D0%B1%D0%B5%D1%81%D1%82&obl=67"
+  },
+  "stations": [
+    {
+      "id": "asbest-67-volna-fm-8832",
+      "name": "Волна FM",
+      "band": "FM",
+      "frequencyKhz": 87900
+    },
+    {
+      "id": "asbest-67-radio-si-11861",
+      "name": "Радио Си",
+      "band": "FM",
+      "frequencyKhz": 90000
+    },
+    {
+      "id": "asbest-67-radio-rossii-14729",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 91100
+    },
+    {
+      "id": "asbest-67-avtoradio-12639",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 92500
+    },
+    {
+      "id": "asbest-67-dzhem-fm-13220",
+      "name": "Джем FM",
+      "band": "FM",
+      "frequencyKhz": 92900
+    },
+    {
+      "id": "asbest-67-radio-pilot-13808",
+      "name": "Радио Пилот",
+      "band": "FM",
+      "frequencyKhz": 95000
+    },
+    {
+      "id": "asbest-67-kanal-voskresenie-15690",
+      "name": "Канал Воскресение",
+      "band": "FM",
+      "frequencyKhz": 97100
+    },
+    {
+      "id": "asbest-67-interra-fm-12456",
+      "name": "Интерра FM",
+      "band": "FM",
+      "frequencyKhz": 97500
+    },
+    {
+      "id": "asbest-67-dfm-5587",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 99700
+    },
+    {
+      "id": "asbest-67-marusya-fm-5588",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 101700
+    },
+    {
+      "id": "asbest-67-russkoe-radio-10263",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 106500
+    }
+  ]
+}

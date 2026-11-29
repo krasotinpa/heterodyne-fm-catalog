@@ -1,0 +1,170 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "smolensk-68",
+    "name": "Смоленск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D0%BC%D0%BE%D0%BB%D0%B5%D0%BD%D1%81%D0%BA&obl=68"
+  },
+  "stations": [
+    {
+      "id": "smolensk-68-novoe-radio-249",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 87700
+    },
+    {
+      "id": "smolensk-68-radio-vera-250",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 88400
+    },
+    {
+      "id": "smolensk-68-radio-dlya-dvoikh-251",
+      "name": "Радио Для двоих",
+      "band": "FM",
+      "frequencyKhz": 88900
+    },
+    {
+      "id": "smolensk-68-nrj-14202",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 89300
+    },
+    {
+      "id": "smolensk-68-radio-dacha-14203",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 89900
+    },
+    {
+      "id": "smolensk-68-radio-gordost-252",
+      "name": "Радио Гордость",
+      "band": "FM",
+      "frequencyKhz": 90500
+    },
+    {
+      "id": "smolensk-68-nashe-radio-14606",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 90900
+    },
+    {
+      "id": "smolensk-68-radio-shanson-14607",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 91300
+    },
+    {
+      "id": "smolensk-68-mayak-12979",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 93000
+    },
+    {
+      "id": "smolensk-68-comedy-radio-12981",
+      "name": "Comedy Radio",
+      "band": "FM",
+      "frequencyKhz": 94500
+    },
+    {
+      "id": "smolensk-68-radio-rossii-16334",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 95200
+    },
+    {
+      "id": "smolensk-68-radio-kp-12986",
+      "name": "Радио КП",
+      "band": "FM",
+      "frequencyKhz": 99000
+    },
+    {
+      "id": "smolensk-68-vesti-fm-253",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 101500
+    },
+    {
+      "id": "smolensk-68-evropa-254",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 102000
+    },
+    {
+      "id": "smolensk-68-radio-vesna-255",
+      "name": "Радио Весна",
+      "band": "FM",
+      "frequencyKhz": 102700
+    },
+    {
+      "id": "smolensk-68-radio-mir-256",
+      "name": "Радио Мир",
+      "band": "FM",
+      "frequencyKhz": 103100
+    },
+    {
+      "id": "smolensk-68-russkoe-radio-257",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 103500
+    },
+    {
+      "id": "smolensk-68-avtoradio-258",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 103900
+    },
+    {
+      "id": "smolensk-68-radio-orfey-259",
+      "name": "Радио Орфей",
+      "band": "FM",
+      "frequencyKhz": 104300
+    },
+    {
+      "id": "smolensk-68-retro-fm-260",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 104800
+    },
+    {
+      "id": "smolensk-68-radio-rossii-15451",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 105200
+    },
+    {
+      "id": "smolensk-68-dfm-261",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 105600
+    },
+    {
+      "id": "smolensk-68-radio-vanya-262",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 106000
+    },
+    {
+      "id": "smolensk-68-detskoe-radio-263",
+      "name": "Детское радио",
+      "band": "FM",
+      "frequencyKhz": 106500
+    },
+    {
+      "id": "smolensk-68-dorozhnoe-radio-264",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 107200
+    },
+    {
+      "id": "smolensk-68-yumor-fm-265",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 107700
+    }
+  ]
+}

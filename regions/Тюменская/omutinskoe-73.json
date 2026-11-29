@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "omutinskoe-73",
+    "name": "Омутинское"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9E%D0%BC%D1%83%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B5&obl=73"
+  },
+  "stations": [
+    {
+      "id": "omutinskoe-73-love-radio-16311",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 88700
+    },
+    {
+      "id": "omutinskoe-73-radio-rossii-6307",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 101300
+    },
+    {
+      "id": "omutinskoe-73-semyorka-6251",
+      "name": "Семёрка",
+      "band": "FM",
+      "frequencyKhz": 102000
+    },
+    {
+      "id": "omutinskoe-73-radio-vera-6308",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 102600
+    },
+    {
+      "id": "omutinskoe-73-avtoradio-6309",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 103700
+    }
+  ]
+}

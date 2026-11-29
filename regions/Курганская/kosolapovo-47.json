@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kosolapovo-47",
+    "name": "Косолапово"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%BE%D1%81%D0%BE%D0%BB%D0%B0%D0%BF%D0%BE%D0%B2%D0%BE&obl=47"
+  },
+  "stations": [
+    {
+      "id": "kosolapovo-47-radio-rossii-15144",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 107600
+    }
+  ]
+}

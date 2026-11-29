@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "murom-36",
+    "name": "Муром"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9C%D1%83%D1%80%D0%BE%D0%BC&obl=36"
+  },
+  "stations": [
+    {
+      "id": "murom-36-vesti-fm-15828",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 87500
+    },
+    {
+      "id": "murom-36-radio-rossii-13296",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 88700
+    },
+    {
+      "id": "murom-36-mayak-15830",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 90300
+    },
+    {
+      "id": "murom-36-dorozhnoe-radio-1944",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 91300
+    },
+    {
+      "id": "murom-36-nrj-12251",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 93000
+    },
+    {
+      "id": "murom-36-radio-rodnykh-dorog-8687",
+      "name": "Радио Родных дорог",
+      "band": "FM",
+      "frequencyKhz": 97800
+    },
+    {
+      "id": "murom-36-radio-vanya-10158",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 98800
+    },
+    {
+      "id": "murom-36-retro-fm-1150",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 100600
+    },
+    {
+      "id": "murom-36-yumor-fm-1151",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 101200
+    },
+    {
+      "id": "murom-36-novoe-radio-1152",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 101600
+    },
+    {
+      "id": "murom-36-avtoradio-1153",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 102600
+    },
+    {
+      "id": "murom-36-dfm-1154",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 103300
+    },
+    {
+      "id": "murom-36-marusya-fm-10055",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 104000
+    },
+    {
+      "id": "murom-36-radio-dacha-1155",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 104400
+    },
+    {
+      "id": "murom-36-khit-fm-1156",
+      "name": "Хит FM",
+      "band": "FM",
+      "frequencyKhz": 105200
+    },
+    {
+      "id": "murom-36-radio-7-1157",
+      "name": "Радио 7",
+      "band": "FM",
+      "frequencyKhz": 105700
+    },
+    {
+      "id": "murom-36-radio-shokolad-1158",
+      "name": "Радио Шоколад",
+      "band": "FM",
+      "frequencyKhz": 106200
+    },
+    {
+      "id": "murom-36-evropa-1159",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 106800
+    },
+    {
+      "id": "murom-36-russkoe-radio-1160",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 107300
+    },
+    {
+      "id": "murom-36-radio-rekord-1161",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 107700
+    }
+  ]
+}

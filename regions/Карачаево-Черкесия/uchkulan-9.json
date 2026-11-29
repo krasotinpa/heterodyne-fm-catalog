@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "uchkulan-9",
+    "name": "Учкулан"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A3%D1%87%D0%BA%D1%83%D0%BB%D0%B0%D0%BD&obl=9"
+  },
+  "stations": [
+    {
+      "id": "uchkulan-9-radio-rossii-15116",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102800
+    }
+  ]
+}

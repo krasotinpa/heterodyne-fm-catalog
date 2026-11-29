@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "lgovskoe-84",
+    "name": "Льговское"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9B%D1%8C%D0%B3%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B5&obl=84"
+  },
+  "stations": [
+    {
+      "id": "lgovskoe-84-radio-krym-13792",
+      "name": "Радио Крым",
+      "band": "FM",
+      "frequencyKhz": 103100
+    },
+    {
+      "id": "lgovskoe-84-radio-more-13772",
+      "name": "Радио Море",
+      "band": "FM",
+      "frequencyKhz": 104400
+    }
+  ]
+}

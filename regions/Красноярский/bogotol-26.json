@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "bogotol-26",
+    "name": "Боготол"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D0%BE%D0%B3%D0%BE%D1%82%D0%BE%D0%BB&obl=26"
+  },
+  "stations": [
+    {
+      "id": "bogotol-26-dorozhnoe-radio-12836",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 100400
+    },
+    {
+      "id": "bogotol-26-radio-rossii-10228",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103200
+    },
+    {
+      "id": "bogotol-26-novoe-radio-15453",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 103700
+    }
+  ]
+}

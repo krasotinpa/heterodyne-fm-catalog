@@ -11,13 +11,15 @@ The app takes only releases of this repository, never the `main` branch.
 | Region | A geographic area with its own Catalog, for example Moscow. |
 | Station | A radio station with a name and an FM frequency. |
 | Revision | A date. A Region file and a Catalog set each have one. The app accepts a set only if its Revision is newer than the current one. |
-| Catalog set | All Regions of one release. |
+| Catalog set | A group of Region files with its own index. The app installs one set at a time. |
 
 ## Layout
 
 ```text
-regions/<id>.json          one Region, schema 1
-scripts/catalog.py         validation and release build (Python 3, standard library only)
+regions/<id>.json          cities in the default online set (schema 1)
+regions/<area>/<id>.json   other city catalogs, grouped by the VCFM area name
+scripts/update_vcfm.py     refresh the city files from Victor City
+scripts/catalog.py         validate and build the release sets
 tests/                     unit tests and fixtures; the app copies the fixtures
 ```
 
@@ -25,14 +27,24 @@ tests/                     unit tests and fixtures; the app copies the fixtures
 
 ## Release assets
 
-Each release `vYYYY-MM-DD` contains these files. The names carry no folders.
+The default online set contains Moscow and Yaroslavl. Its release assets are `index.json`, one `<id>.json` per city and `catalog-<revision>.zip`. The app downloads the [latest index](https://github.com/krasotinpa/heterodyne-fm-catalog/releases/latest/download/index.json).
 
-1. `index.json`: `schema`, the set `revision`, and for each Region `id`, `name`, `file`, `sha256`, `revision`.
-2. One `<id>.json` file for each Region.
-3. `catalog-<revision>.zip`: all the files above, for import without a network.
+For other cities, choose an area ZIP from the [releases](https://github.com/krasotinpa/heterodyne-fm-catalog/releases). The release guide `areas.md` lists the area and the first and last city in each archive. Areas with over 100 cities have numbered ZIPs in city-name order. Each ZIP has its own `index.json` and a schema-1 file for each city, with the original city and station names.
 
-Permanent address of the latest `index.json`:
-`https://github.com/krasotinpa/heterodyne-fm-catalog/releases/latest/download/index.json`
+Import the ZIP that contains your city into Heterodyne FM. The app replaces the installed set and requires a strictly newer revision. Choose the area or part you want before installing another set from the same release.
+
+## Update from Victor City
+
+Run the following commands from the repository root with Python 3. The updater reads every page of the [radio directory](https://vcfm.ru/radio/radio.php), validates the candidate sets and updates the changed city files. It uses only the Python standard library.
+
+```sh
+python3 scripts/update_vcfm.py
+python3 scripts/catalog.py validate --base origin/main
+python3 -m unittest discover -s tests
+python3 scripts/catalog.py build dist "$(date +%F)"
+```
+
+Changed and new catalogs receive today's date. Use `--revision YYYY-MM-DD` to set the update date explicitly. An identical listing preserves the files and revisions. Submit the data changes in a pull request.
 
 ## Check your changes
 

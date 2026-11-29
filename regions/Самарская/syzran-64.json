@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "syzran-64",
+    "name": "Сызрань"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D1%8B%D0%B7%D1%80%D0%B0%D0%BD%D1%8C&obl=64"
+  },
+  "stations": [
+    {
+      "id": "syzran-64-love-radio-3254",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 92400
+    },
+    {
+      "id": "syzran-64-radio-450-11661",
+      "name": "Радио 450",
+      "band": "FM",
+      "frequencyKhz": 93300
+    },
+    {
+      "id": "syzran-64-radio-rodnykh-dorog-3257",
+      "name": "Радио Родных дорог",
+      "band": "FM",
+      "frequencyKhz": 94200
+    },
+    {
+      "id": "syzran-64-mayak-3258",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 94600
+    },
+    {
+      "id": "syzran-64-retro-fm-3259",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 95100
+    },
+    {
+      "id": "syzran-64-nashe-radio-3260",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 95700
+    },
+    {
+      "id": "syzran-64-radio-dacha-3261",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 96400
+    },
+    {
+      "id": "syzran-64-dorozhnoe-radio-3263",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 97500
+    },
+    {
+      "id": "syzran-64-evropa-3264",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 97900
+    },
+    {
+      "id": "syzran-64-radio-vera-3265",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 98300
+    },
+    {
+      "id": "syzran-64-russkoe-radio-3266",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 98700
+    },
+    {
+      "id": "syzran-64-radio-vanya-3268",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 99700
+    },
+    {
+      "id": "syzran-64-dfm-3271",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 101400
+    },
+    {
+      "id": "syzran-64-radio-mir-3272",
+      "name": "Радио Мир",
+      "band": "FM",
+      "frequencyKhz": 101800
+    },
+    {
+      "id": "syzran-64-radio-rossii-3273",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103400
+    },
+    {
+      "id": "syzran-64-avtoradio-3274",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 103800
+    },
+    {
+      "id": "syzran-64-vesti-fm-13014",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 104200
+    },
+    {
+      "id": "syzran-64-nrj-3275",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 104600
+    },
+    {
+      "id": "syzran-64-yumor-fm-3276",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 105900
+    }
+  ]
+}

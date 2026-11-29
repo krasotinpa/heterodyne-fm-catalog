@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kiselyovsk-44",
+    "name": "Киселёвск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%B8%D1%81%D0%B5%D0%BB%D1%91%D0%B2%D1%81%D0%BA&obl=44"
+  },
+  "stations": [
+    {
+      "id": "kiselyovsk-44-radio-dacha-7054",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 97300
+    },
+    {
+      "id": "kiselyovsk-44-radio-rossii-7055",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 100000
+    },
+    {
+      "id": "kiselyovsk-44-russkoe-radio-14208",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 102300
+    },
+    {
+      "id": "kiselyovsk-44-avtoradio-13912",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 104700
+    },
+    {
+      "id": "kiselyovsk-44-love-radio-13389",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 105900
+    },
+    {
+      "id": "kiselyovsk-44-nashe-radio-12190",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 107800
+    }
+  ]
+}

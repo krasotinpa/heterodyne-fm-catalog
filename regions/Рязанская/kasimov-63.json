@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kasimov-63",
+    "name": "Касимов"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%B0%D1%81%D0%B8%D0%BC%D0%BE%D0%B2&obl=63"
+  },
+  "stations": [
+    {
+      "id": "kasimov-63-russkoe-radio-13736",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 100500
+    },
+    {
+      "id": "kasimov-63-pi-fm-16097",
+      "name": "Пи FM",
+      "band": "FM",
+      "frequencyKhz": 101900
+    },
+    {
+      "id": "kasimov-63-tkr-fm-16136",
+      "name": "ТКР FM",
+      "band": "FM",
+      "frequencyKhz": 102400
+    },
+    {
+      "id": "kasimov-63-radio-rossii-1228",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103700
+    },
+    {
+      "id": "kasimov-63-like-fm-15654",
+      "name": "Like FM",
+      "band": "FM",
+      "frequencyKhz": 104900
+    },
+    {
+      "id": "kasimov-63-radio-russkiy-khit-1229",
+      "name": "Радио Русский хит",
+      "band": "FM",
+      "frequencyKhz": 105600
+    }
+  ]
+}

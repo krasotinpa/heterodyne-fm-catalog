@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "sireniki-82",
+    "name": "Сиреники"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D0%B8%D1%80%D0%B5%D0%BD%D0%B8%D0%BA%D0%B8&obl=82"
+  },
+  "stations": [
+    {
+      "id": "sireniki-82-radio-purga-12781",
+      "name": "Радио Пурга",
+      "band": "FM",
+      "frequencyKhz": 101600
+    },
+    {
+      "id": "sireniki-82-radio-rossii-14818",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102000
+    }
+  ]
+}

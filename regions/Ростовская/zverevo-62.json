@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "zverevo-62",
+    "name": "Зверево"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%97%D0%B2%D0%B5%D1%80%D0%B5%D0%B2%D0%BE&obl=62"
+  },
+  "stations": [
+    {
+      "id": "zverevo-62-ataman-fm-3777",
+      "name": "Атаман FM",
+      "band": "FM",
+      "frequencyKhz": 105900
+    }
+  ]
+}

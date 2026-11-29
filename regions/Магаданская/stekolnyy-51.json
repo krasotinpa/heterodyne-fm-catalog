@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "stekolnyy-51",
+    "name": "Стекольный"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D1%82%D0%B5%D0%BA%D0%BE%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9&obl=51"
+  },
+  "stations": [
+    {
+      "id": "stekolnyy-51-radio-rossii-14945",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103300
+    }
+  ]
+}

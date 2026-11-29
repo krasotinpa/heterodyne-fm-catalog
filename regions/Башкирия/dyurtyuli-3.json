@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "dyurtyuli-3",
+    "name": "Дюртюли"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%94%D1%8E%D1%80%D1%82%D1%8E%D0%BB%D0%B8&obl=3"
+  },
+  "stations": [
+    {
+      "id": "dyurtyuli-3-avtoradio-12497",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 88900
+    },
+    {
+      "id": "dyurtyuli-3-radio-rossii-14184",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 89400
+    },
+    {
+      "id": "dyurtyuli-3-dorozhnoe-radio-13622",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 102000
+    },
+    {
+      "id": "dyurtyuli-3-dyurtyuli-fm-12038",
+      "name": "Дюртюли FM",
+      "band": "FM",
+      "frequencyKhz": 104400
+    },
+    {
+      "id": "dyurtyuli-3-evropa-11967",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 105100
+    },
+    {
+      "id": "dyurtyuli-3-retro-fm-11128",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 105600
+    },
+    {
+      "id": "dyurtyuli-3-radio-yuldash-5221",
+      "name": "Радио Юлдаш",
+      "band": "FM",
+      "frequencyKhz": 106200
+    }
+  ]
+}

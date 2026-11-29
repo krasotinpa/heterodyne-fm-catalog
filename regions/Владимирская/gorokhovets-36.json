@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "gorokhovets-36",
+    "name": "Гороховец"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%93%D0%BE%D1%80%D0%BE%D1%85%D0%BE%D0%B2%D0%B5%D1%86&obl=36"
+  },
+  "stations": [
+    {
+      "id": "gorokhovets-36-novoe-radio-16093",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 99300
+    },
+    {
+      "id": "gorokhovets-36-radio-rossii-15894",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 100700
+    },
+    {
+      "id": "gorokhovets-36-radio-rodnykh-dorog-14250",
+      "name": "Радио Родных дорог",
+      "band": "FM",
+      "frequencyKhz": 104700
+    }
+  ]
+}

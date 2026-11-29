@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "pionerskiy-42",
+    "name": "Пионерский"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9F%D0%B8%D0%BE%D0%BD%D0%B5%D1%80%D1%81%D0%BA%D0%B8%D0%B9&obl=42"
+  },
+  "stations": [
+    {
+      "id": "pionerskiy-42-zhara-fm-16530",
+      "name": "Жара FM",
+      "band": "FM",
+      "frequencyKhz": 89200
+    },
+    {
+      "id": "pionerskiy-42-radio-monte-karlo-16581",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 90800
+    },
+    {
+      "id": "pionerskiy-42-radio-rekord-16580",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 92300
+    },
+    {
+      "id": "pionerskiy-42-radio-dacha-2423",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 94500
+    }
+  ]
+}

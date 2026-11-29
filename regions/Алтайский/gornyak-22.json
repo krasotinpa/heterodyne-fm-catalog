@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "gornyak-22",
+    "name": "Горняк"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%93%D0%BE%D1%80%D0%BD%D1%8F%D0%BA&obl=22"
+  },
+  "stations": [
+    {
+      "id": "gornyak-22-radio-rossii-13538",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103000
+    },
+    {
+      "id": "gornyak-22-militseyskaya-volna-13863",
+      "name": "Милицейская волна",
+      "band": "FM",
+      "frequencyKhz": 105300
+    }
+  ]
+}

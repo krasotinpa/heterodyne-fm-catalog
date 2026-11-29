@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "topchikha-22",
+    "name": "Топчиха"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A2%D0%BE%D0%BF%D1%87%D0%B8%D1%85%D0%B0&obl=22"
+  },
+  "stations": [
+    {
+      "id": "topchikha-22-radio-rossii-13558",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 105200
+    },
+    {
+      "id": "topchikha-22-militseyskaya-volna-14120",
+      "name": "Милицейская волна",
+      "band": "FM",
+      "frequencyKhz": 106100
+    }
+  ]
+}

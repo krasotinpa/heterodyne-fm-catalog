@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "novokhopyorsk-39",
+    "name": "Новохопёрск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9D%D0%BE%D0%B2%D0%BE%D1%85%D0%BE%D0%BF%D1%91%D1%80%D1%81%D0%BA&obl=39"
+  },
+  "stations": [
+    {
+      "id": "novokhopyorsk-39-nashe-radio-9654",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 91100
+    }
+  ]
+}

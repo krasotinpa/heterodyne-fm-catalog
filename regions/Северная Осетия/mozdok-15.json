@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "mozdok-15",
+    "name": "Моздок"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9C%D0%BE%D0%B7%D0%B4%D0%BE%D0%BA&obl=15"
+  },
+  "stations": [
+    {
+      "id": "mozdok-15-evropa-13930",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 101500
+    },
+    {
+      "id": "mozdok-15-avtoradio-13931",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 102900
+    },
+    {
+      "id": "mozdok-15-radio-rossii-15072",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103700
+    },
+    {
+      "id": "mozdok-15-russkoe-radio-4427",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 105100
+    },
+    {
+      "id": "mozdok-15-radio-alaniya-4428",
+      "name": "Радио Алания",
+      "band": "FM",
+      "frequencyKhz": 106500
+    },
+    {
+      "id": "mozdok-15-radio-zvezda-4429",
+      "name": "Радио Звезда",
+      "band": "FM",
+      "frequencyKhz": 106900
+    }
+  ]
+}

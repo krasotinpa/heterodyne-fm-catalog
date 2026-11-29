@@ -1,0 +1,140 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "krymsk-25",
+    "name": "Крымск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA&obl=25"
+  },
+  "stations": [
+    {
+      "id": "krymsk-25-radio-monte-karlo-11346",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 87700
+    },
+    {
+      "id": "krymsk-25-radio-elektron-13235",
+      "name": "Радио Электрон",
+      "band": "FM",
+      "frequencyKhz": 88200
+    },
+    {
+      "id": "krymsk-25-retro-fm-11486",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 88900
+    },
+    {
+      "id": "krymsk-25-dorozhnoe-radio-13847",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 89400
+    },
+    {
+      "id": "krymsk-25-radio-shanson-9633",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 90100
+    },
+    {
+      "id": "krymsk-25-dfm-14029",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 90700
+    },
+    {
+      "id": "krymsk-25-avtoradio-4173",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 91200
+    },
+    {
+      "id": "krymsk-25-evropa-4174",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 91700
+    },
+    {
+      "id": "krymsk-25-russkoe-radio-9671",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 92100
+    },
+    {
+      "id": "krymsk-25-radio-vanya-15587",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 94700
+    },
+    {
+      "id": "krymsk-25-comedy-radio-14087",
+      "name": "Comedy Radio",
+      "band": "FM",
+      "frequencyKhz": 95500
+    },
+    {
+      "id": "krymsk-25-yumor-fm-11200",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 96400
+    },
+    {
+      "id": "krymsk-25-novoe-radio-13256",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 97600
+    },
+    {
+      "id": "krymsk-25-radio-7-12969",
+      "name": "Радио 7",
+      "band": "FM",
+      "frequencyKhz": 98400
+    },
+    {
+      "id": "krymsk-25-radio-rekord-12010",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 98800
+    },
+    {
+      "id": "krymsk-25-khit-fm-12305",
+      "name": "Хит FM",
+      "band": "FM",
+      "frequencyKhz": 99600
+    },
+    {
+      "id": "krymsk-25-dorozhnoe-radio-4171",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 102900
+    },
+    {
+      "id": "krymsk-25-nrj-4179",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 103400
+    },
+    {
+      "id": "krymsk-25-radio-elektron-4172",
+      "name": "Радио Электрон",
+      "band": "FM",
+      "frequencyKhz": 105700
+    },
+    {
+      "id": "krymsk-25-dfm-11696",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 106100
+    },
+    {
+      "id": "krymsk-25-marusya-fm-11700",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 106900
+    }
+  ]
+}

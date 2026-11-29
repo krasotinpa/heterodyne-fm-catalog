@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "chunskiy-41",
+    "name": "Чунский"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A7%D1%83%D0%BD%D1%81%D0%BA%D0%B8%D0%B9&obl=41"
+  },
+  "stations": [
+    {
+      "id": "chunskiy-41-udachnoe-radio-12128",
+      "name": "Удачное радио",
+      "band": "FM",
+      "frequencyKhz": 102300
+    },
+    {
+      "id": "chunskiy-41-radio-rossii-14973",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102800
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "omsk-57",
+    "name": "Омск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9E%D0%BC%D1%81%D0%BA&obl=57"
+  },
+  "stations": [
+    {
+      "id": "omsk-57-radio-rossii-6062",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 87700
+    },
+    {
+      "id": "omsk-57-radio-vanya-6063",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 88100
+    },
+    {
+      "id": "omsk-57-mayak-6064",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 88600
+    },
+    {
+      "id": "omsk-57-nrj-6065",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 89100
+    },
+    {
+      "id": "omsk-57-radio-7-6066",
+      "name": "Радио 7",
+      "band": "FM",
+      "frequencyKhz": 89500
+    },
+    {
+      "id": "omsk-57-radio-gordost-6067",
+      "name": "Радио Гордость",
+      "band": "FM",
+      "frequencyKhz": 90100
+    },
+    {
+      "id": "omsk-57-radio-vera-6068",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 90500
+    },
+    {
+      "id": "omsk-57-radio-mir-6069",
+      "name": "Радио Мир",
+      "band": "FM",
+      "frequencyKhz": 90900
+    },
+    {
+      "id": "omsk-57-detskoe-radio-6070",
+      "name": "Детское радио",
+      "band": "FM",
+      "frequencyKhz": 91400
+    },
+    {
+      "id": "omsk-57-pi-fm-16470",
+      "name": "Пи FM",
+      "band": "FM",
+      "frequencyKhz": 91800
+    },
+    {
+      "id": "omsk-57-relaks-fm-16469",
+      "name": "Релакс FM",
+      "band": "FM",
+      "frequencyKhz": 92300
+    },
+    {
+      "id": "omsk-57-yumor-fm-16955",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 97700
+    },
+    {
+      "id": "omsk-57-radio-zvezda-16956",
+      "name": "Радио Звезда",
+      "band": "FM",
+      "frequencyKhz": 98100
+    },
+    {
+      "id": "omsk-57-radio-orfey-17202",
+      "name": "Радио Орфей",
+      "band": "FM",
+      "frequencyKhz": 99700
+    },
+    {
+      "id": "omsk-57-nashe-radio-6071",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 100600
+    },
+    {
+      "id": "omsk-57-radio-dacha-6072",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 101000
+    },
+    {
+      "id": "omsk-57-comedy-radio-6073",
+      "name": "Comedy Radio",
+      "band": "FM",
+      "frequencyKhz": 101500
+    },
+    {
+      "id": "omsk-57-evropa-6074",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 101900
+    },
+    {
+      "id": "omsk-57-russkoe-radio-6075",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 102500
+    },
+    {
+      "id": "omsk-57-dorozhnoe-radio-6076",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 103000
+    },
+    {
+      "id": "omsk-57-radio-3-6077",
+      "name": "Радио 3",
+      "band": "FM",
+      "frequencyKhz": 103500
+    },
+    {
+      "id": "omsk-57-radio-sibir-6078",
+      "name": "Радио Сибирь",
+      "band": "FM",
+      "frequencyKhz": 103900
+    },
+    {
+      "id": "omsk-57-radio-rekord-6079",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 104400
+    },
+    {
+      "id": "omsk-57-radio-maksimum-6080",
+      "name": "Радио Максимум",
+      "band": "FM",
+      "frequencyKhz": 105000
+    },
+    {
+      "id": "omsk-57-retro-fm-6081",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 105700
+    },
+    {
+      "id": "omsk-57-radio-monte-karlo-6082",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 106200
+    },
+    {
+      "id": "omsk-57-avtoradio-6083",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 106800
+    },
+    {
+      "id": "omsk-57-novoe-radio-6084",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 107300
+    },
+    {
+      "id": "omsk-57-vesti-fm-6085",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 107800
+    }
+  ]
+}

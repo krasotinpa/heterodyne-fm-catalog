@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "novomoskovsk-72",
+    "name": "Новомосковск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9D%D0%BE%D0%B2%D0%BE%D0%BC%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%81%D0%BA&obl=72"
+  },
+  "stations": [
+    {
+      "id": "novomoskovsk-72-khit-fm-1306",
+      "name": "Хит FM",
+      "band": "FM",
+      "frequencyKhz": 87700
+    },
+    {
+      "id": "novomoskovsk-72-radio-dacha-1307",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 88100
+    },
+    {
+      "id": "novomoskovsk-72-vesti-fm-16079",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 92700
+    },
+    {
+      "id": "novomoskovsk-72-mayak-16130",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 95100
+    },
+    {
+      "id": "novomoskovsk-72-radio-rossii-16091",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 99500
+    },
+    {
+      "id": "novomoskovsk-72-novoe-radio-1308",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 103000
+    },
+    {
+      "id": "novomoskovsk-72-marusya-fm-1310",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 106600
+    },
+    {
+      "id": "novomoskovsk-72-avtoradio-1311",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 107900
+    }
+  ]
+}

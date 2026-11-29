@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "alekseevo-lozovskoe-62",
+    "name": "Алексеево-Лозовское"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B5%D0%B5%D0%B2%D0%BE-%D0%9B%D0%BE%D0%B7%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B5&obl=62"
+  },
+  "stations": [
+    {
+      "id": "alekseevo-lozovskoe-62-fm-na-donu-3824",
+      "name": "ФМ-на Дону",
+      "band": "FM",
+      "frequencyKhz": 102700
+    }
+  ]
+}

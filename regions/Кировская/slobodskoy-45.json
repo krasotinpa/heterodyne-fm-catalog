@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "slobodskoy-45",
+    "name": "Слободской"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D0%BB%D0%BE%D0%B1%D0%BE%D0%B4%D1%81%D0%BA%D0%BE%D0%B9&obl=45"
+  },
+  "stations": [
+    {
+      "id": "slobodskoy-45-radio-rodnykh-dorog-17225",
+      "name": "Радио Родных дорог",
+      "band": "FM",
+      "frequencyKhz": 87500
+    },
+    {
+      "id": "slobodskoy-45-mechta-fm-2776",
+      "name": "Мечта FM",
+      "band": "FM",
+      "frequencyKhz": 102500
+    }
+  ]
+}

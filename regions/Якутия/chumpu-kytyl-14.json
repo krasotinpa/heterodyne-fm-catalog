@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "chumpu-kytyl-14",
+    "name": "Чумпу-Кытыл"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A7%D1%83%D0%BC%D0%BF%D1%83-%D0%9A%D1%8B%D1%82%D1%8B%D0%BB&obl=14"
+  },
+  "stations": [
+    {
+      "id": "chumpu-kytyl-14-radio-sakha-12743",
+      "name": "Радио Саха",
+      "band": "FM",
+      "frequencyKhz": 103500
+    }
+  ]
+}

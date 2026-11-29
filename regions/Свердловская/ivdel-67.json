@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "ivdel-67",
+    "name": "Ивдель"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%98%D0%B2%D0%B4%D0%B5%D0%BB%D1%8C&obl=67"
+  },
+  "stations": [
+    {
+      "id": "ivdel-67-radio-rossii-14734",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102300
+    },
+    {
+      "id": "ivdel-67-nord-fm-5685",
+      "name": "Норд FM",
+      "band": "FM",
+      "frequencyKhz": 102900
+    },
+    {
+      "id": "ivdel-67-kanal-voskresenie-15565",
+      "name": "Канал Воскресение",
+      "band": "FM",
+      "frequencyKhz": 103900
+    },
+    {
+      "id": "ivdel-67-volna-fm-16222",
+      "name": "Волна FM",
+      "band": "FM",
+      "frequencyKhz": 105900
+    }
+  ]
+}

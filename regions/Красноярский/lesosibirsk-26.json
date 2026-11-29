@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "lesosibirsk-26",
+    "name": "Лесосибирск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9B%D0%B5%D1%81%D0%BE%D1%81%D0%B8%D0%B1%D0%B8%D1%80%D1%81%D0%BA&obl=26"
+  },
+  "stations": [
+    {
+      "id": "lesosibirsk-26-radio-enerdzhi-16253",
+      "name": "Радио Энерджи",
+      "band": "FM",
+      "frequencyKhz": 100800
+    },
+    {
+      "id": "lesosibirsk-26-yumor-fm-10294",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 101700
+    },
+    {
+      "id": "lesosibirsk-26-avtoradio-7307",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 102300
+    },
+    {
+      "id": "lesosibirsk-26-radio-rossii-10226",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102800
+    },
+    {
+      "id": "lesosibirsk-26-russkoe-radio-7611",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 105000
+    },
+    {
+      "id": "lesosibirsk-26-evropa-7309",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 105400
+    },
+    {
+      "id": "lesosibirsk-26-radio-dacha-7311",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 106600
+    },
+    {
+      "id": "lesosibirsk-26-radio-shanson-14194",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 107000
+    }
+  ]
+}

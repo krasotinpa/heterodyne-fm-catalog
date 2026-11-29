@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "shelkovskaya-20",
+    "name": "Шелковская"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A8%D0%B5%D0%BB%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F&obl=20"
+  },
+  "stations": [
+    {
+      "id": "shelkovskaya-20-radio-rossii-4515",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103100
+    },
+    {
+      "id": "shelkovskaya-20-mayak-4522",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 104000
+    }
+  ]
+}

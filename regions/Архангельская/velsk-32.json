@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "velsk-32",
+    "name": "Вельск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%92%D0%B5%D0%BB%D1%8C%D1%81%D0%BA&obl=32"
+  },
+  "stations": [
+    {
+      "id": "velsk-32-uezdnoe-radio-2534",
+      "name": "Уездное радио",
+      "band": "FM",
+      "frequencyKhz": 102000
+    },
+    {
+      "id": "velsk-32-evropa-13492",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 102400
+    },
+    {
+      "id": "velsk-32-radio-29-10351",
+      "name": "Радио 29",
+      "band": "FM",
+      "frequencyKhz": 103500
+    },
+    {
+      "id": "velsk-32-radio-rossii-15320",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 104400
+    }
+  ]
+}

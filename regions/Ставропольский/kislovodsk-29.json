@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kislovodsk-29",
+    "name": "Кисловодск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%B8%D1%81%D0%BB%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D0%BA&obl=29"
+  },
+  "stations": [
+    {
+      "id": "kislovodsk-29-russkoe-radio-16908",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 88200
+    },
+    {
+      "id": "kislovodsk-29-radio-mir-11503",
+      "name": "Радио Мир",
+      "band": "FM",
+      "frequencyKhz": 91000
+    },
+    {
+      "id": "kislovodsk-29-evropa-16909",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 91900
+    },
+    {
+      "id": "kislovodsk-29-radio-vera-4782",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 95000
+    },
+    {
+      "id": "kislovodsk-29-novoe-radio-9458",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 95400
+    },
+    {
+      "id": "kislovodsk-29-dorozhnoe-radio-17289",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 96900
+    },
+    {
+      "id": "kislovodsk-29-radio-kavkaz-khit-12485",
+      "name": "Радио Кавказ Хит",
+      "band": "FM",
+      "frequencyKhz": 99400
+    },
+    {
+      "id": "kislovodsk-29-dfm-4783",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 100000
+    },
+    {
+      "id": "kislovodsk-29-radio-7-4784",
+      "name": "Радио 7",
+      "band": "FM",
+      "frequencyKhz": 100600
+    },
+    {
+      "id": "kislovodsk-29-avtoradio-4785",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 101600
+    },
+    {
+      "id": "kislovodsk-29-mayak-4786",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 102100
+    },
+    {
+      "id": "kislovodsk-29-radio-rossii-4789",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 104600
+    },
+    {
+      "id": "kislovodsk-29-nashe-radio-4790",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 105000
+    },
+    {
+      "id": "kislovodsk-29-vesti-fm-15872",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 107200
+    }
+  ]
+}

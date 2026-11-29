@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kolomno-70",
+    "name": "Коломно"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%BE%D0%BB%D0%BE%D0%BC%D0%BD%D0%BE&obl=70"
+  },
+  "stations": [
+    {
+      "id": "kolomno-70-radio-avtodor-14234",
+      "name": "Радио Автодор",
+      "band": "FM",
+      "frequencyKhz": 90900
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "solyonoe-ozero-84",
+    "name": "Солёное Озеро"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D0%BE%D0%BB%D1%91%D0%BD%D0%BE%D0%B5+%D0%9E%D0%B7%D0%B5%D1%80%D0%BE&obl=84"
+  },
+  "stations": [
+    {
+      "id": "solyonoe-ozero-84-radio-more-15597",
+      "name": "Радио Море",
+      "band": "FM",
+      "frequencyKhz": 90800
+    },
+    {
+      "id": "solyonoe-ozero-84-radio-sputnik-15596",
+      "name": "Радио Спутник",
+      "band": "FM",
+      "frequencyKhz": 100700
+    },
+    {
+      "id": "solyonoe-ozero-84-vatan-sedasy-15599",
+      "name": "Ватан седасы",
+      "band": "FM",
+      "frequencyKhz": 105900
+    },
+    {
+      "id": "solyonoe-ozero-84-radio-more-15598",
+      "name": "Радио Море",
+      "band": "FM",
+      "frequencyKhz": 107800
+    }
+  ]
+}

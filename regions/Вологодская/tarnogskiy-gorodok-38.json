@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "tarnogskiy-gorodok-38",
+    "name": "Тарногский Городок"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A2%D0%B0%D1%80%D0%BD%D0%BE%D0%B3%D1%81%D0%BA%D0%B8%D0%B9+%D0%93%D0%BE%D1%80%D0%BE%D0%B4%D0%BE%D0%BA&obl=38"
+  },
+  "stations": [
+    {
+      "id": "tarnogskiy-gorodok-38-radio-rossii-645",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 101500
+    }
+  ]
+}

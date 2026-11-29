@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "oblivskaya-62",
+    "name": "Обливская"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9E%D0%B1%D0%BB%D0%B8%D0%B2%D1%81%D0%BA%D0%B0%D1%8F&obl=62"
+  },
+  "stations": [
+    {
+      "id": "oblivskaya-62-fm-na-donu-3833",
+      "name": "ФМ-на Дону",
+      "band": "FM",
+      "frequencyKhz": 102800
+    }
+  ]
+}

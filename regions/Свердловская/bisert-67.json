@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "bisert-67",
+    "name": "Бисерть"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D0%B8%D1%81%D0%B5%D1%80%D1%82%D1%8C&obl=67"
+  },
+  "stations": [
+    {
+      "id": "bisert-67-volna-fm-16995",
+      "name": "Волна FM",
+      "band": "FM",
+      "frequencyKhz": 99100
+    },
+    {
+      "id": "bisert-67-radio-rossii-14731",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102300
+    },
+    {
+      "id": "bisert-67-kanal-voskresenie-15582",
+      "name": "Канал Воскресение",
+      "band": "FM",
+      "frequencyKhz": 107200
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "lesogorskoe-66",
+    "name": "Лесогорское"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9B%D0%B5%D1%81%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA%D0%BE%D0%B5&obl=66"
+  },
+  "stations": [
+    {
+      "id": "lesogorskoe-66-radio-rossii-14334",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102700
+    },
+    {
+      "id": "lesogorskoe-66-radio-astv-15925",
+      "name": "Радио АСТВ",
+      "band": "FM",
+      "frequencyKhz": 103900
+    }
+  ]
+}

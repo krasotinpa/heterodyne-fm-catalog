@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "udskoe-30",
+    "name": "Удское"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A3%D0%B4%D1%81%D0%BA%D0%BE%D0%B5&obl=30"
+  },
+  "stations": [
+    {
+      "id": "udskoe-30-radio-rossii-14303",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 101900
+    }
+  ]
+}

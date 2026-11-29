@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "livny-59",
+    "name": "Ливны"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9B%D0%B8%D0%B2%D0%BD%D1%8B&obl=59"
+  },
+  "stations": [
+    {
+      "id": "livny-59-evropa-412",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 88000
+    },
+    {
+      "id": "livny-59-marusya-fm-414",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 89000
+    },
+    {
+      "id": "livny-59-radio-rossii-11498",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 90200
+    },
+    {
+      "id": "livny-59-radio-vanya-15300",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 90800
+    },
+    {
+      "id": "livny-59-pervoe-setevoe-16685",
+      "name": "Первое Сетевое",
+      "band": "FM",
+      "frequencyKhz": 93200
+    },
+    {
+      "id": "livny-59-top-radio-16804",
+      "name": "Топ Радио",
+      "band": "FM",
+      "frequencyKhz": 97800
+    },
+    {
+      "id": "livny-59-avtoradio-416",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 100400
+    },
+    {
+      "id": "livny-59-ekspress-radio-417",
+      "name": "Экспресс Радио",
+      "band": "FM",
+      "frequencyKhz": 100800
+    },
+    {
+      "id": "livny-59-dorozhnoe-radio-15732",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 101300
+    },
+    {
+      "id": "livny-59-love-radio-418",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 102000
+    },
+    {
+      "id": "livny-59-novoe-radio-14174",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 102700
+    },
+    {
+      "id": "livny-59-radio-livny-420",
+      "name": "Радио Ливны",
+      "band": "FM",
+      "frequencyKhz": 105200
+    }
+  ]
+}

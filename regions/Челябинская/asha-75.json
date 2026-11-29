@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "asha-75",
+    "name": "Аша"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%90%D1%88%D0%B0&obl=75"
+  },
+  "stations": [
+    {
+      "id": "asha-75-radio-dacha-5833",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 99800
+    },
+    {
+      "id": "asha-75-radio-rossii-14708",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102800
+    },
+    {
+      "id": "asha-75-avtoradio-11635",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 103200
+    }
+  ]
+}

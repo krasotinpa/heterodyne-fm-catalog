@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "gaspra-84",
+    "name": "Гаспра"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%93%D0%B0%D1%81%D0%BF%D1%80%D0%B0&obl=84"
+  },
+  "stations": [
+    {
+      "id": "gaspra-84-radio-krym-16495",
+      "name": "Радио Крым",
+      "band": "FM",
+      "frequencyKhz": 98900
+    }
+  ]
+}

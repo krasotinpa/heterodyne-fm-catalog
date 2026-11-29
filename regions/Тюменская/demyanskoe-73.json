@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "demyanskoe-73",
+    "name": "Демьянское"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%94%D0%B5%D0%BC%D1%8C%D1%8F%D0%BD%D1%81%D0%BA%D0%BE%D0%B5&obl=73"
+  },
+  "stations": [
+    {
+      "id": "demyanskoe-73-radio-vera-10323",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 102600
+    },
+    {
+      "id": "demyanskoe-73-semyorka-6246",
+      "name": "Семёрка",
+      "band": "FM",
+      "frequencyKhz": 103000
+    }
+  ]
+}

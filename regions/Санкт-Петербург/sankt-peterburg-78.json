@@ -1,0 +1,266 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "sankt-peterburg-78",
+    "name": "Санкт-Петербург"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3&obl=78"
+  },
+  "stations": [
+    {
+      "id": "sankt-peterburg-78-dorozhnoe-radio-667",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 87500
+    },
+    {
+      "id": "sankt-peterburg-78-retro-fm-669",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 88000
+    },
+    {
+      "id": "sankt-peterburg-78-avtoradio-670",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 88400
+    },
+    {
+      "id": "sankt-peterburg-78-yumor-fm-671",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 88900
+    },
+    {
+      "id": "sankt-peterburg-78-vesti-fm-672",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 89300
+    },
+    {
+      "id": "sankt-peterburg-78-radio-zenit-673",
+      "name": "Радио Зенит",
+      "band": "FM",
+      "frequencyKhz": 89700
+    },
+    {
+      "id": "sankt-peterburg-78-radio-ermitazh-674",
+      "name": "Радио Эрмитаж",
+      "band": "FM",
+      "frequencyKhz": 90100
+    },
+    {
+      "id": "sankt-peterburg-78-radio-vanya-675",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 90600
+    },
+    {
+      "id": "sankt-peterburg-78-novoe-radio-676",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 91100
+    },
+    {
+      "id": "sankt-peterburg-78-radio-sputnik-677",
+      "name": "Радио Спутник",
+      "band": "FM",
+      "frequencyKhz": 91500
+    },
+    {
+      "id": "sankt-peterburg-78-radio-kp-816",
+      "name": "Радио КП",
+      "band": "FM",
+      "frequencyKhz": 92000
+    },
+    {
+      "id": "sankt-peterburg-78-khit-fm-11234",
+      "name": "Хит FM",
+      "band": "FM",
+      "frequencyKhz": 92400
+    },
+    {
+      "id": "sankt-peterburg-78-radio-vera-11157",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 92900
+    },
+    {
+      "id": "sankt-peterburg-78-radio-gordost-11514",
+      "name": "Радио Гордость",
+      "band": "FM",
+      "frequencyKhz": 93300
+    },
+    {
+      "id": "sankt-peterburg-78-radio-mir-13444",
+      "name": "Радио Мир",
+      "band": "FM",
+      "frequencyKhz": 93700
+    },
+    {
+      "id": "sankt-peterburg-78-radio-zvezda-11245",
+      "name": "Радио Звезда",
+      "band": "FM",
+      "frequencyKhz": 94100
+    },
+    {
+      "id": "sankt-peterburg-78-relaks-fm-807",
+      "name": "Релакс FM",
+      "band": "FM",
+      "frequencyKhz": 94500
+    },
+    {
+      "id": "sankt-peterburg-78-nrj-9956",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 95000
+    },
+    {
+      "id": "sankt-peterburg-78-studio-21-9953",
+      "name": "Studio 21",
+      "band": "FM",
+      "frequencyKhz": 95500
+    },
+    {
+      "id": "sankt-peterburg-78-comedy-radio-10641",
+      "name": "Comedy Radio",
+      "band": "FM",
+      "frequencyKhz": 95900
+    },
+    {
+      "id": "sankt-peterburg-78-radio-dzhaz-11263",
+      "name": "Радио Джаз",
+      "band": "FM",
+      "frequencyKhz": 96400
+    },
+    {
+      "id": "sankt-peterburg-78-radio-dacha-11108",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 97000
+    },
+    {
+      "id": "sankt-peterburg-78-radio-orfey-11273",
+      "name": "Радио Орфей",
+      "band": "FM",
+      "frequencyKhz": 97600
+    },
+    {
+      "id": "sankt-peterburg-78-like-fm-11554",
+      "name": "Like FM",
+      "band": "FM",
+      "frequencyKhz": 98100
+    },
+    {
+      "id": "sankt-peterburg-78-royal-radio-11387",
+      "name": "Royal Radio",
+      "band": "FM",
+      "frequencyKhz": 98600
+    },
+    {
+      "id": "sankt-peterburg-78-radio-rossii-11309",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 99000
+    },
+    {
+      "id": "sankt-peterburg-78-evropa-678",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 100500
+    },
+    {
+      "id": "sankt-peterburg-78-piter-fm-679",
+      "name": "Питер FM",
+      "band": "FM",
+      "frequencyKhz": 100900
+    },
+    {
+      "id": "sankt-peterburg-78-eldoradio-680",
+      "name": "Эльдорадио",
+      "band": "FM",
+      "frequencyKhz": 101400
+    },
+    {
+      "id": "sankt-peterburg-78-radio-rbk-681",
+      "name": "Радио РБК",
+      "band": "FM",
+      "frequencyKhz": 102000
+    },
+    {
+      "id": "sankt-peterburg-78-radio-metro-682",
+      "name": "Radio Metro",
+      "band": "FM",
+      "frequencyKhz": 102400
+    },
+    {
+      "id": "sankt-peterburg-78-radio-maksimum-683",
+      "name": "Радио Максимум",
+      "band": "FM",
+      "frequencyKhz": 102800
+    },
+    {
+      "id": "sankt-peterburg-78-dfm-684",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 103400
+    },
+    {
+      "id": "sankt-peterburg-78-detskoe-radio-685",
+      "name": "Детское радио",
+      "band": "FM",
+      "frequencyKhz": 103700
+    },
+    {
+      "id": "sankt-peterburg-78-nashe-radio-686",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 104000
+    },
+    {
+      "id": "sankt-peterburg-78-radio-shanson-687",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 104400
+    },
+    {
+      "id": "sankt-peterburg-78-love-radio-689",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 105300
+    },
+    {
+      "id": "sankt-peterburg-78-radio-monte-karlo-690",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 105900
+    },
+    {
+      "id": "sankt-peterburg-78-radio-rekord-691",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 106300
+    },
+    {
+      "id": "sankt-peterburg-78-mayak-693",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 107000
+    },
+    {
+      "id": "sankt-peterburg-78-biznes-fm-694",
+      "name": "Бизнес FM",
+      "band": "FM",
+      "frequencyKhz": 107400
+    },
+    {
+      "id": "sankt-peterburg-78-russkoe-radio-695",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 107800
+    }
+  ]
+}

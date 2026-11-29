@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "peregryobnoe-81",
+    "name": "Перегрёбное"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9F%D0%B5%D1%80%D0%B5%D0%B3%D1%80%D1%91%D0%B1%D0%BD%D0%BE%D0%B5&obl=81"
+  },
+  "stations": [
+    {
+      "id": "peregryobnoe-81-nord-fm-9096",
+      "name": "Норд FM",
+      "band": "FM",
+      "frequencyKhz": 102800
+    },
+    {
+      "id": "peregryobnoe-81-radio-yugra-9186",
+      "name": "Радио Югра",
+      "band": "FM",
+      "frequencyKhz": 103800
+    }
+  ]
+}

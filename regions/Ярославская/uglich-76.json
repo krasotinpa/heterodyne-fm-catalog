@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "uglich-76",
+    "name": "Углич"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A3%D0%B3%D0%BB%D0%B8%D1%87&obl=76"
+  },
+  "stations": [
+    {
+      "id": "uglich-76-russkoe-radio-6051",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 87600
+    },
+    {
+      "id": "uglich-76-yumor-fm-985",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 88000
+    },
+    {
+      "id": "uglich-76-dorozhnoe-radio-11164",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 88600
+    },
+    {
+      "id": "uglich-76-marusya-fm-11165",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 90500
+    },
+    {
+      "id": "uglich-76-retro-fm-6766",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 91500
+    },
+    {
+      "id": "uglich-76-radio-rossii-16092",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 91900
+    },
+    {
+      "id": "uglich-76-radio-iskatel-17191",
+      "name": "Радио Искатель",
+      "band": "FM",
+      "frequencyKhz": 94700
+    },
+    {
+      "id": "uglich-76-evropa-6767",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 99200
+    },
+    {
+      "id": "uglich-76-radio-shanson-8090",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 100400
+    },
+    {
+      "id": "uglich-76-avtoradio-987",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 101300
+    },
+    {
+      "id": "uglich-76-love-radio-989",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 105300
+    }
+  ]
+}

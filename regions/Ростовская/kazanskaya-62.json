@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kazanskaya-62",
+    "name": "Казанская"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%B0%D0%B7%D0%B0%D0%BD%D1%81%D0%BA%D0%B0%D1%8F&obl=62"
+  },
+  "stations": [
+    {
+      "id": "kazanskaya-62-fm-na-donu-3849",
+      "name": "ФМ-на Дону",
+      "band": "FM",
+      "frequencyKhz": 103500
+    }
+  ]
+}

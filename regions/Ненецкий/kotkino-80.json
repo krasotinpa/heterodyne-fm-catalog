@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kotkino-80",
+    "name": "Коткино"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%BE%D1%82%D0%BA%D0%B8%D0%BD%D0%BE&obl=80"
+  },
+  "stations": [
+    {
+      "id": "kotkino-80-sever-fm-2608",
+      "name": "Север FM",
+      "band": "FM",
+      "frequencyKhz": 102000
+    }
+  ]
+}

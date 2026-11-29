@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kimkyasuy-81",
+    "name": "Кимкъясуй"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%B8%D0%BC%D0%BA%D1%8A%D1%8F%D1%81%D1%83%D0%B9&obl=81"
+  },
+  "stations": [
+    {
+      "id": "kimkyasuy-81-radio-yugra-9217",
+      "name": "Радио Югра",
+      "band": "FM",
+      "frequencyKhz": 104200
+    }
+  ]
+}

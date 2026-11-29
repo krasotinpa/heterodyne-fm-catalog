@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "sorochinsk-58",
+    "name": "Сорочинск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D0%BE%D1%80%D0%BE%D1%87%D0%B8%D0%BD%D1%81%D0%BA&obl=58"
+  },
+  "stations": [
+    {
+      "id": "sorochinsk-58-dorozhnoe-radio-11781",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 102400
+    },
+    {
+      "id": "sorochinsk-58-yumor-fm-5345",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 102900
+    },
+    {
+      "id": "sorochinsk-58-radio-dacha-5348",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 103500
+    },
+    {
+      "id": "sorochinsk-58-radio-rossii-5382",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 104700
+    },
+    {
+      "id": "sorochinsk-58-nrj-12552",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 106100
+    },
+    {
+      "id": "sorochinsk-58-maksima-fm-6771",
+      "name": "Максима FM",
+      "band": "FM",
+      "frequencyKhz": 106600
+    }
+  ]
+}

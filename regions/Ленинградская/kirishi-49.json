@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kirishi-49",
+    "name": "Кириши"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%B8%D1%80%D0%B8%D1%88%D0%B8&obl=49"
+  },
+  "stations": [
+    {
+      "id": "kirishi-49-love-radio-12965",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 97200
+    },
+    {
+      "id": "kirishi-49-evropa-13581",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 97900
+    },
+    {
+      "id": "kirishi-49-retro-fm-14178",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 98500
+    },
+    {
+      "id": "kirishi-49-russkoe-radio-11111",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 100300
+    },
+    {
+      "id": "kirishi-49-avtoradio-11812",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 100700
+    },
+    {
+      "id": "kirishi-49-radio-vanya-803",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 101100
+    },
+    {
+      "id": "kirishi-49-dorozhnoe-radio-801",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 103000
+    },
+    {
+      "id": "kirishi-49-novoe-radio-2854",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 103600
+    },
+    {
+      "id": "kirishi-49-radio-rekord-11419",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 104900
+    },
+    {
+      "id": "kirishi-49-radio-kirishi-804",
+      "name": "Радио Кириши",
+      "band": "FM",
+      "frequencyKhz": 105500
+    },
+    {
+      "id": "kirishi-49-piter-fm-802",
+      "name": "Питер FM",
+      "band": "FM",
+      "frequencyKhz": 106100
+    },
+    {
+      "id": "kirishi-49-radio-rodnykh-dorog-806",
+      "name": "Радио Родных дорог",
+      "band": "FM",
+      "frequencyKhz": 107600
+    }
+  ]
+}

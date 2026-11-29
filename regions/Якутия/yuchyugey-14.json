@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "yuchyugey-14",
+    "name": "Ючюгей"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%AE%D1%87%D1%8E%D0%B3%D0%B5%D0%B9&obl=14"
+  },
+  "stations": [
+    {
+      "id": "yuchyugey-14-radio-sakha-10858",
+      "name": "Радио Саха",
+      "band": "FM",
+      "frequencyKhz": 102500
+    }
+  ]
+}

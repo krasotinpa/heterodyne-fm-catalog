@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "verkhniy-fiagdon-15",
+    "name": "Верхний Фиагдон"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%92%D0%B5%D1%80%D1%85%D0%BD%D0%B8%D0%B9+%D0%A4%D0%B8%D0%B0%D0%B3%D0%B4%D0%BE%D0%BD&obl=15"
+  },
+  "stations": [
+    {
+      "id": "verkhniy-fiagdon-15-radio-rossii-15070",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 100000
+    },
+    {
+      "id": "verkhniy-fiagdon-15-radio-alaniya-4433",
+      "name": "Радио Алания",
+      "band": "FM",
+      "frequencyKhz": 100400
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "pudozh-10",
+    "name": "Пудож"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9F%D1%83%D0%B4%D0%BE%D0%B6&obl=10"
+  },
+  "stations": [
+    {
+      "id": "pudozh-10-russkoe-radio-11864",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 102800
+    },
+    {
+      "id": "pudozh-10-novoe-radio-12936",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 103300
+    },
+    {
+      "id": "pudozh-10-marusya-fm-13487",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 105400
+    }
+  ]
+}

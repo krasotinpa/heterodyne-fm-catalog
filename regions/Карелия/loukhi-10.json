@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "loukhi-10",
+    "name": "Лоухи"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9B%D0%BE%D1%83%D1%85%D0%B8&obl=10"
+  },
+  "stations": [
+    {
+      "id": "loukhi-10-radio-rossii-462",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103000
+    }
+  ]
+}

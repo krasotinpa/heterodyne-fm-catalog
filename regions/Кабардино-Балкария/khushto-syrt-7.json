@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "khushto-syrt-7",
+    "name": "Хушто-Сырт"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A5%D1%83%D1%88%D1%82%D0%BE-%D0%A1%D1%8B%D1%80%D1%82&obl=7"
+  },
+  "stations": [
+    {
+      "id": "khushto-syrt-7-radio-rossii-15081",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 106500
+    }
+  ]
+}

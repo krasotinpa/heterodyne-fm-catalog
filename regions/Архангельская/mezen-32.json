@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "mezen-32",
+    "name": "Мезень"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9C%D0%B5%D0%B7%D0%B5%D0%BD%D1%8C&obl=32"
+  },
+  "stations": [
+    {
+      "id": "mezen-32-radio-rossii-15216",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102700
+    }
+  ]
+}

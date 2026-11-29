@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kalach-39",
+    "name": "Калач"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%B0%D0%BB%D0%B0%D1%87&obl=39"
+  },
+  "stations": [
+    {
+      "id": "kalach-39-radio-novyy-mir-12255",
+      "name": "Радио Новый мир",
+      "band": "FM",
+      "frequencyKhz": 103600
+    },
+    {
+      "id": "kalach-39-nashe-radio-8678",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 104300
+    },
+    {
+      "id": "kalach-39-radio-rossii-2383",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 104700
+    },
+    {
+      "id": "kalach-39-evropa-2385",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 105400
+    },
+    {
+      "id": "kalach-39-dorozhnoe-radio-2380",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 105900
+    },
+    {
+      "id": "kalach-39-kanal-melodiya-voronezh-2379",
+      "name": "Канал Мелодия - Воронеж",
+      "band": "FM",
+      "frequencyKhz": 107200
+    }
+  ]
+}

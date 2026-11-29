@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "luchegorsk-28",
+    "name": "Лучегорск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9B%D1%83%D1%87%D0%B5%D0%B3%D0%BE%D1%80%D1%81%D0%BA&obl=28"
+  },
+  "stations": [
+    {
+      "id": "luchegorsk-28-25-region-16898",
+      "name": "25 регион",
+      "band": "FM",
+      "frequencyKhz": 87700
+    },
+    {
+      "id": "luchegorsk-28-primorskaya-volna-16641",
+      "name": "Приморская волна",
+      "band": "FM",
+      "frequencyKhz": 89000
+    },
+    {
+      "id": "luchegorsk-28-vladivostok-fm-8448",
+      "name": "Владивосток FM",
+      "band": "FM",
+      "frequencyKhz": 102400
+    },
+    {
+      "id": "luchegorsk-28-marusya-fm-14544",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 105500
+    },
+    {
+      "id": "luchegorsk-28-avtoradio-8447",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 107300
+    }
+  ]
+}

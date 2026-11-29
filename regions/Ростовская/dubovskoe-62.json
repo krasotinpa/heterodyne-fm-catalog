@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "dubovskoe-62",
+    "name": "Дубовское"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%94%D1%83%D0%B1%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B5&obl=62"
+  },
+  "stations": [
+    {
+      "id": "dubovskoe-62-fm-na-donu-3749",
+      "name": "ФМ-на Дону",
+      "band": "FM",
+      "frequencyKhz": 90500
+    }
+  ]
+}

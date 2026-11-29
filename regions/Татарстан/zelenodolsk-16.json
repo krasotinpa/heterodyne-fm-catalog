@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "zelenodolsk-16",
+    "name": "Зеленодольск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%97%D0%B5%D0%BB%D0%B5%D0%BD%D0%BE%D0%B4%D0%BE%D0%BB%D1%8C%D1%81%D0%BA&obl=16"
+  },
+  "stations": [
+    {
+      "id": "zelenodolsk-16-radio-dacha-12460",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 94700
+    },
+    {
+      "id": "zelenodolsk-16-radio-vanya-13616",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 103700
+    }
+  ]
+}

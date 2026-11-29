@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "sentyabrskiy-81",
+    "name": "Сентябрьский"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8C%D1%81%D0%BA%D0%B8%D0%B9&obl=81"
+  },
+  "stations": [
+    {
+      "id": "sentyabrskiy-81-radio-yugra-9147",
+      "name": "Радио Югра",
+      "band": "FM",
+      "frequencyKhz": 100300
+    }
+  ]
+}

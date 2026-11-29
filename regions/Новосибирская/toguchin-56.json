@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "toguchin-56",
+    "name": "Тогучин"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A2%D0%BE%D0%B3%D1%83%D1%87%D0%B8%D0%BD&obl=56"
+  },
+  "stations": [
+    {
+      "id": "toguchin-56-radio-54-13431",
+      "name": "Радио 54",
+      "band": "FM",
+      "frequencyKhz": 101200
+    },
+    {
+      "id": "toguchin-56-russkoe-radio-13466",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 101900
+    },
+    {
+      "id": "toguchin-56-radio-rossii-15517",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 107100
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "vyazemskiy-30",
+    "name": "Вяземский"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%92%D1%8F%D0%B7%D0%B5%D0%BC%D1%81%D0%BA%D0%B8%D0%B9&obl=30"
+  },
+  "stations": [
+    {
+      "id": "vyazemskiy-30-vostok-rossii-17233",
+      "name": "Восток России",
+      "band": "FM",
+      "frequencyKhz": 88900
+    },
+    {
+      "id": "vyazemskiy-30-radio-rossii-14099",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 107600
+    }
+  ]
+}

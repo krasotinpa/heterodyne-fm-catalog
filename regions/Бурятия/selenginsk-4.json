@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "selenginsk-4",
+    "name": "Селенгинск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D0%B5%D0%BB%D0%B5%D0%BD%D0%B3%D0%B8%D0%BD%D1%81%D0%BA&obl=4"
+  },
+  "stations": [
+    {
+      "id": "selenginsk-4-avtoradio-16163",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 105300
+    }
+  ]
+}

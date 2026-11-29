@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "emanzhelinsk-75",
+    "name": "Еманжелинск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%95%D0%BC%D0%B0%D0%BD%D0%B6%D0%B5%D0%BB%D0%B8%D0%BD%D1%81%D0%BA&obl=75"
+  },
+  "stations": [
+    {
+      "id": "emanzhelinsk-75-avtoradio-16323",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 89000
+    },
+    {
+      "id": "emanzhelinsk-75-dfm-5957",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 97300
+    }
+  ]
+}

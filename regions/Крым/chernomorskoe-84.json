@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "chernomorskoe-84",
+    "name": "Черноморское"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A7%D0%B5%D1%80%D0%BD%D0%BE%D0%BC%D0%BE%D1%80%D1%81%D0%BA%D0%BE%D0%B5&obl=84"
+  },
+  "stations": [
+    {
+      "id": "chernomorskoe-84-vatan-sedasy-14413",
+      "name": "Ватан седасы",
+      "band": "FM",
+      "frequencyKhz": 96100
+    },
+    {
+      "id": "chernomorskoe-84-radio-more-14127",
+      "name": "Радио Море",
+      "band": "FM",
+      "frequencyKhz": 99200
+    },
+    {
+      "id": "chernomorskoe-84-radio-shkiper-15847",
+      "name": "Радио Шкипер",
+      "band": "FM",
+      "frequencyKhz": 100000
+    },
+    {
+      "id": "chernomorskoe-84-mayak-14414",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 101300
+    },
+    {
+      "id": "chernomorskoe-84-avtoradio-16352",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 103200
+    },
+    {
+      "id": "chernomorskoe-84-radio-krym-13797",
+      "name": "Радио Крым",
+      "band": "FM",
+      "frequencyKhz": 106500
+    }
+  ]
+}

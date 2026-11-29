@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "askino-3",
+    "name": "Аскино"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%90%D1%81%D0%BA%D0%B8%D0%BD%D0%BE&obl=3"
+  },
+  "stations": [
+    {
+      "id": "askino-3-sputnik-fm-5194",
+      "name": "Спутник FM",
+      "band": "FM",
+      "frequencyKhz": 100200
+    },
+    {
+      "id": "askino-3-radio-yuldash-5193",
+      "name": "Радио Юлдаш",
+      "band": "FM",
+      "frequencyKhz": 101400
+    }
+  ]
+}

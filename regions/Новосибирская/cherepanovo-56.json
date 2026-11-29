@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "cherepanovo-56",
+    "name": "Черепаново"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A7%D0%B5%D1%80%D0%B5%D0%BF%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE&obl=56"
+  },
+  "stations": [
+    {
+      "id": "cherepanovo-56-radio-rossii-15518",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 101200
+    },
+    {
+      "id": "cherepanovo-56-radio-54-8748",
+      "name": "Радио 54",
+      "band": "FM",
+      "frequencyKhz": 104800
+    }
+  ]
+}

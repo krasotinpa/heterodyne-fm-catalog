@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "srednekolymsk-14",
+    "name": "Среднеколымск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D1%80%D0%B5%D0%B4%D0%BD%D0%B5%D0%BA%D0%BE%D0%BB%D1%8B%D0%BC%D1%81%D0%BA&obl=14"
+  },
+  "stations": [
+    {
+      "id": "srednekolymsk-14-radio-sakha-10863",
+      "name": "Радио Саха",
+      "band": "FM",
+      "frequencyKhz": 102500
+    },
+    {
+      "id": "srednekolymsk-14-radio-kolymy-14010",
+      "name": "Радио Колымы",
+      "band": "FM",
+      "frequencyKhz": 103400
+    },
+    {
+      "id": "srednekolymsk-14-radio-rossii-14753",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103900
+    }
+  ]
+}

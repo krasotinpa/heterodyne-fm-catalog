@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "ostrovnoe-82",
+    "name": "Островное"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9E%D1%81%D1%82%D1%80%D0%BE%D0%B2%D0%BD%D0%BE%D0%B5&obl=82"
+  },
+  "stations": [
+    {
+      "id": "ostrovnoe-82-radio-rossii-14815",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 100100
+    },
+    {
+      "id": "ostrovnoe-82-radio-purga-12778",
+      "name": "Радио Пурга",
+      "band": "FM",
+      "frequencyKhz": 101600
+    }
+  ]
+}

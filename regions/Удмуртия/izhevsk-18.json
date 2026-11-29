@@ -1,0 +1,200 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "izhevsk-18",
+    "name": "Ижевск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%98%D0%B6%D0%B5%D0%B2%D1%81%D0%BA&obl=18"
+  },
+  "stations": [
+    {
+      "id": "izhevsk-18-radio-iskatel-16187",
+      "name": "Радио Искатель",
+      "band": "FM",
+      "frequencyKhz": 87500
+    },
+    {
+      "id": "izhevsk-18-like-fm-16188",
+      "name": "Like FM",
+      "band": "FM",
+      "frequencyKhz": 88000
+    },
+    {
+      "id": "izhevsk-18-detskoe-radio-2940",
+      "name": "Детское радио",
+      "band": "FM",
+      "frequencyKhz": 91400
+    },
+    {
+      "id": "izhevsk-18-radio-mir-11162",
+      "name": "Радио Мир",
+      "band": "FM",
+      "frequencyKhz": 92000
+    },
+    {
+      "id": "izhevsk-18-radio-gordost-13670",
+      "name": "Радио Гордость",
+      "band": "FM",
+      "frequencyKhz": 92800
+    },
+    {
+      "id": "izhevsk-18-radio-maksimum-14103",
+      "name": "Радио Максимум",
+      "band": "FM",
+      "frequencyKhz": 93500
+    },
+    {
+      "id": "izhevsk-18-radio-vanya-14104",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 93900
+    },
+    {
+      "id": "izhevsk-18-mayak-13495",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 94400
+    },
+    {
+      "id": "izhevsk-18-kalina-krasnaya-12564",
+      "name": "Калина красная",
+      "band": "FM",
+      "frequencyKhz": 95400
+    },
+    {
+      "id": "izhevsk-18-comedy-radio-11172",
+      "name": "Comedy Radio",
+      "band": "FM",
+      "frequencyKhz": 95800
+    },
+    {
+      "id": "izhevsk-18-nrj-2941",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 96200
+    },
+    {
+      "id": "izhevsk-18-radio-rossii-13474",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 96600
+    },
+    {
+      "id": "izhevsk-18-radio-vera-13610",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 97000
+    },
+    {
+      "id": "izhevsk-18-radio-monte-karlo-13611",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 97400
+    },
+    {
+      "id": "izhevsk-18-marusya-fm-8790",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 97800
+    },
+    {
+      "id": "izhevsk-18-radio-zvezda-12751",
+      "name": "Радио Звезда",
+      "band": "FM",
+      "frequencyKhz": 98500
+    },
+    {
+      "id": "izhevsk-18-moya-udmurtiya-2943",
+      "name": "Моя Удмуртия",
+      "band": "FM",
+      "frequencyKhz": 100100
+    },
+    {
+      "id": "izhevsk-18-russkoe-radio-2944",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 100500
+    },
+    {
+      "id": "izhevsk-18-novoe-radio-2945",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 100900
+    },
+    {
+      "id": "izhevsk-18-yumor-fm-2946",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 101300
+    },
+    {
+      "id": "izhevsk-18-retro-fm-2947",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 101800
+    },
+    {
+      "id": "izhevsk-18-radio-dacha-2948",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 102400
+    },
+    {
+      "id": "izhevsk-18-evropa-2949",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 103000
+    },
+    {
+      "id": "izhevsk-18-nashe-radio-2950",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 103800
+    },
+    {
+      "id": "izhevsk-18-radio-adam-2951",
+      "name": "Радио Адам",
+      "band": "FM",
+      "frequencyKhz": 104500
+    },
+    {
+      "id": "izhevsk-18-vesti-fm-2952",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 104900
+    },
+    {
+      "id": "izhevsk-18-dorozhnoe-radio-2953",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 105300
+    },
+    {
+      "id": "izhevsk-18-khit-fm-2954",
+      "name": "Хит FM",
+      "band": "FM",
+      "frequencyKhz": 105700
+    },
+    {
+      "id": "izhevsk-18-avtoradio-2955",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 106100
+    },
+    {
+      "id": "izhevsk-18-dfm-2956",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 107000
+    },
+    {
+      "id": "izhevsk-18-radio-kp-4744",
+      "name": "Радио КП",
+      "band": "FM",
+      "frequencyKhz": 107600
+    }
+  ]
+}

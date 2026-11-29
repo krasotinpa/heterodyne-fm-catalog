@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "khorintsy-14",
+    "name": "Хоринцы"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A5%D0%BE%D1%80%D0%B8%D0%BD%D1%86%D1%8B&obl=14"
+  },
+  "stations": [
+    {
+      "id": "khorintsy-14-radio-sakha-10994",
+      "name": "Радио Саха",
+      "band": "FM",
+      "frequencyKhz": 100200
+    }
+  ]
+}

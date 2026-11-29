@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "topolinoe-14",
+    "name": "Тополиное"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A2%D0%BE%D0%BF%D0%BE%D0%BB%D0%B8%D0%BD%D0%BE%D0%B5&obl=14"
+  },
+  "stations": [
+    {
+      "id": "topolinoe-14-radio-sakha-10978",
+      "name": "Радио Саха",
+      "band": "FM",
+      "frequencyKhz": 100100
+    }
+  ]
+}

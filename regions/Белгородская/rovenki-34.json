@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "rovenki-34",
+    "name": "Ровеньки"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A0%D0%BE%D0%B2%D0%B5%D0%BD%D1%8C%D0%BA%D0%B8&obl=34"
+  },
+  "stations": [
+    {
+      "id": "rovenki-34-avtoradio-15734",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 104500
+    },
+    {
+      "id": "rovenki-34-radio-rossii-2282",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 107200
+    }
+  ]
+}

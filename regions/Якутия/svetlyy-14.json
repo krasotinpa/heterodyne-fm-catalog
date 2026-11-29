@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "svetlyy-14",
+    "name": "Светлый"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D0%B2%D0%B5%D1%82%D0%BB%D1%8B%D0%B9&obl=14"
+  },
+  "stations": [
+    {
+      "id": "svetlyy-14-radio-sakha-10783",
+      "name": "Радио Саха",
+      "band": "FM",
+      "frequencyKhz": 103700
+    }
+  ]
+}

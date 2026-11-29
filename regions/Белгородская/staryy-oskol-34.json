@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "staryy-oskol-34",
+    "name": "Старый Оскол"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D1%82%D0%B0%D1%80%D1%8B%D0%B9+%D0%9E%D1%81%D0%BA%D0%BE%D0%BB&obl=34"
+  },
+  "stations": [
+    {
+      "id": "staryy-oskol-34-dorozhnoe-radio-2200",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 87700
+    },
+    {
+      "id": "staryy-oskol-34-nrj-9870",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 89100
+    },
+    {
+      "id": "staryy-oskol-34-love-radio-14192",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 89500
+    },
+    {
+      "id": "staryy-oskol-34-radio-dacha-2201",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 90600
+    },
+    {
+      "id": "staryy-oskol-34-marusya-fm-2203",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 100400
+    },
+    {
+      "id": "staryy-oskol-34-radio-parnas-2204",
+      "name": "Радио Парнас",
+      "band": "FM",
+      "frequencyKhz": 101800
+    },
+    {
+      "id": "staryy-oskol-34-evropa-2206",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 103100
+    },
+    {
+      "id": "staryy-oskol-34-radio-vera-2207",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 104000
+    },
+    {
+      "id": "staryy-oskol-34-avtoradio-2208",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 104500
+    },
+    {
+      "id": "staryy-oskol-34-mayak-2209",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 105000
+    },
+    {
+      "id": "staryy-oskol-34-russkoe-radio-2210",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 105500
+    },
+    {
+      "id": "staryy-oskol-34-vesti-fm-14693",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 106500
+    },
+    {
+      "id": "staryy-oskol-34-radio-rossii-2211",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 107000
+    },
+    {
+      "id": "staryy-oskol-34-mir-belogorya-2212",
+      "name": "Мир Белогорья",
+      "band": "FM",
+      "frequencyKhz": 107400
+    },
+    {
+      "id": "staryy-oskol-34-radio-vanya-2213",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 107900
+    }
+  ]
+}

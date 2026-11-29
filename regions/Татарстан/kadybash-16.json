@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kadybash-16",
+    "name": "Кадыбаш"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%B0%D0%B4%D1%8B%D0%B1%D0%B0%D1%88&obl=16"
+  },
+  "stations": [
+    {
+      "id": "kadybash-16-radio-bolgar-3176",
+      "name": "Радио Болгар",
+      "band": "FM",
+      "frequencyKhz": 105200
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "rubtsovsk-22",
+    "name": "Рубцовск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A0%D1%83%D0%B1%D1%86%D0%BE%D0%B2%D1%81%D0%BA&obl=22"
+  },
+  "stations": [
+    {
+      "id": "rubtsovsk-22-evropa-11334",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 87500
+    },
+    {
+      "id": "rubtsovsk-22-altay-fm-11643",
+      "name": "Алтай FM",
+      "band": "FM",
+      "frequencyKhz": 87900
+    },
+    {
+      "id": "rubtsovsk-22-radio-mir-11633",
+      "name": "Радио Мир",
+      "band": "FM",
+      "frequencyKhz": 101300
+    },
+    {
+      "id": "rubtsovsk-22-radio-shanson-6876",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 101800
+    },
+    {
+      "id": "rubtsovsk-22-dfm-6877",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 102300
+    },
+    {
+      "id": "rubtsovsk-22-mayak-11852",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 102700
+    },
+    {
+      "id": "rubtsovsk-22-russkoe-radio-6878",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 103200
+    },
+    {
+      "id": "rubtsovsk-22-retro-fm-6879",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 103600
+    },
+    {
+      "id": "rubtsovsk-22-avtoradio-6880",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 104100
+    },
+    {
+      "id": "rubtsovsk-22-radio-rekord-6881",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 104700
+    },
+    {
+      "id": "rubtsovsk-22-radio-iskatel-11855",
+      "name": "Радио Искатель",
+      "band": "FM",
+      "frequencyKhz": 105100
+    },
+    {
+      "id": "rubtsovsk-22-radio-rossii-6883",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 106000
+    },
+    {
+      "id": "rubtsovsk-22-militseyskaya-volna-7608",
+      "name": "Милицейская волна",
+      "band": "FM",
+      "frequencyKhz": 107100
+    },
+    {
+      "id": "rubtsovsk-22-khit-fm-6886",
+      "name": "Хит FM",
+      "band": "FM",
+      "frequencyKhz": 107500
+    },
+    {
+      "id": "rubtsovsk-22-vesti-fm-14692",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 107900
+    }
+  ]
+}

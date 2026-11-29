@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "zony-20",
+    "name": "Зоны"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%97%D0%BE%D0%BD%D1%8B&obl=20"
+  },
+  "stations": [
+    {
+      "id": "zony-20-radio-rossii-4497",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 100000
+    },
+    {
+      "id": "zony-20-mayak-4533",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 104300
+    }
+  ]
+}

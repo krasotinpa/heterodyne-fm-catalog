@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "abatskoe-73",
+    "name": "Абатское"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%90%D0%B1%D0%B0%D1%82%D1%81%D0%BA%D0%BE%D0%B5&obl=73"
+  },
+  "stations": [
+    {
+      "id": "abatskoe-73-avtoradio-6265",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 102200
+    },
+    {
+      "id": "abatskoe-73-semyorka-6237",
+      "name": "Семёрка",
+      "band": "FM",
+      "frequencyKhz": 103000
+    },
+    {
+      "id": "abatskoe-73-radio-vera-6270",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 103800
+    },
+    {
+      "id": "abatskoe-73-love-radio-16302",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 105100
+    },
+    {
+      "id": "abatskoe-73-radio-rossii-15524",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 107600
+    }
+  ]
+}

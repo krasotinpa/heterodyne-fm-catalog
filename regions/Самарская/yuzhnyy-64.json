@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "yuzhnyy-64",
+    "name": "Южный"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%AE%D0%B6%D0%BD%D1%8B%D0%B9&obl=64"
+  },
+  "stations": [
+    {
+      "id": "yuzhnyy-64-radio-yuldash-11935",
+      "name": "Радио Юлдаш",
+      "band": "FM",
+      "frequencyKhz": 103100
+    }
+  ]
+}

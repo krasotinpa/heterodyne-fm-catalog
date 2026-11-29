@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "sysy-meyite-14",
+    "name": "Сысы-Мейите"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D1%8B%D1%81%D1%8B-%D0%9C%D0%B5%D0%B9%D0%B8%D1%82%D0%B5&obl=14"
+  },
+  "stations": [
+    {
+      "id": "sysy-meyite-14-radio-sakha-13339",
+      "name": "Радио Саха",
+      "band": "FM",
+      "frequencyKhz": 103000
+    }
+  ]
+}

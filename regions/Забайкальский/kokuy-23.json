@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kokuy-23",
+    "name": "Кокуй"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%BE%D0%BA%D1%83%D0%B9&obl=23"
+  },
+  "stations": [
+    {
+      "id": "kokuy-23-radio-rossii-15512",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 104700
+    }
+  ]
+}

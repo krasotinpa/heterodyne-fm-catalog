@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "novospasskoe-74",
+    "name": "Новоспасское"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9D%D0%BE%D0%B2%D0%BE%D1%81%D0%BF%D0%B0%D1%81%D1%81%D0%BA%D0%BE%D0%B5&obl=74"
+  },
+  "stations": [
+    {
+      "id": "novospasskoe-74-dorozhnoe-radio-2886",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 100200
+    },
+    {
+      "id": "novospasskoe-74-radio-artgrupp-14133",
+      "name": "Радио АртГрупп",
+      "band": "FM",
+      "frequencyKhz": 102200
+    },
+    {
+      "id": "novospasskoe-74-militseyskaya-volna-2897",
+      "name": "Милицейская волна",
+      "band": "FM",
+      "frequencyKhz": 104900
+    },
+    {
+      "id": "novospasskoe-74-radio-rossii-15747",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 107600
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "arti-67",
+    "name": "Арти"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%90%D1%80%D1%82%D0%B8&obl=67"
+  },
+  "stations": [
+    {
+      "id": "arti-67-radio-rossii-14721",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102600
+    },
+    {
+      "id": "arti-67-arti-fm-12970",
+      "name": "Арти FM",
+      "band": "FM",
+      "frequencyKhz": 103500
+    },
+    {
+      "id": "arti-67-radio-zvuk-12822",
+      "name": "Радио Звук",
+      "band": "FM",
+      "frequencyKhz": 103900
+    },
+    {
+      "id": "arti-67-kanal-voskresenie-15569",
+      "name": "Канал Воскресение",
+      "band": "FM",
+      "frequencyKhz": 104700
+    }
+  ]
+}

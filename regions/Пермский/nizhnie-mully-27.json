@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "nizhnie-mully-27",
+    "name": "Нижние Муллы"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9D%D0%B8%D0%B6%D0%BD%D0%B8%D0%B5+%D0%9C%D1%83%D0%BB%D0%BB%D1%8B&obl=27"
+  },
+  "stations": [
+    {
+      "id": "nizhnie-mully-27-radio-prikame-14171",
+      "name": "Радио Прикамье",
+      "band": "FM",
+      "frequencyKhz": 94300
+    }
+  ]
+}

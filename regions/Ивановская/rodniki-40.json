@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "rodniki-40",
+    "name": "Родники"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A0%D0%BE%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8&obl=40"
+  },
+  "stations": [
+    {
+      "id": "rodniki-40-radio-zvezda-8046",
+      "name": "Радио Звезда",
+      "band": "FM",
+      "frequencyKhz": 89900
+    },
+    {
+      "id": "rodniki-40-radio-rekord-1025",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 102000
+    },
+    {
+      "id": "rodniki-40-radio-vanya-1026",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 102500
+    },
+    {
+      "id": "rodniki-40-radio-rossii-1032",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 106300
+    }
+  ]
+}

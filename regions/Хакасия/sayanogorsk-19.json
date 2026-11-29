@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "sayanogorsk-19",
+    "name": "Саяногорск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D0%B0%D1%8F%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA&obl=19"
+  },
+  "stations": [
+    {
+      "id": "sayanogorsk-19-yumor-fm-8035",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 101100
+    },
+    {
+      "id": "sayanogorsk-19-russkoe-radio-12454",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 101500
+    },
+    {
+      "id": "sayanogorsk-19-radio-kp-11815",
+      "name": "Радио КП",
+      "band": "FM",
+      "frequencyKhz": 102300
+    },
+    {
+      "id": "sayanogorsk-19-dfm-89",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 103100
+    },
+    {
+      "id": "sayanogorsk-19-radio-iskatel-15276",
+      "name": "Радио Искатель",
+      "band": "FM",
+      "frequencyKhz": 104000
+    },
+    {
+      "id": "sayanogorsk-19-evropa-93",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 104400
+    },
+    {
+      "id": "sayanogorsk-19-dorozhnoe-radio-13333",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 105500
+    },
+    {
+      "id": "sayanogorsk-19-radio-sibir-97",
+      "name": "Радио Сибирь",
+      "band": "FM",
+      "frequencyKhz": 106500
+    },
+    {
+      "id": "sayanogorsk-19-novoe-radio-99",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 107700
+    }
+  ]
+}

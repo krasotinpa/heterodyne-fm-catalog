@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "novovoronezh-39",
+    "name": "Нововоронеж"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9D%D0%BE%D0%B2%D0%BE%D0%B2%D0%BE%D1%80%D0%BE%D0%BD%D0%B5%D0%B6&obl=39"
+  },
+  "stations": [
+    {
+      "id": "novovoronezh-39-kanal-melodiya-voronezh-9593",
+      "name": "Канал Мелодия - Воронеж",
+      "band": "FM",
+      "frequencyKhz": 87500
+    },
+    {
+      "id": "novovoronezh-39-radio-portal-8076",
+      "name": "Радио Портал",
+      "band": "FM",
+      "frequencyKhz": 103100
+    }
+  ]
+}

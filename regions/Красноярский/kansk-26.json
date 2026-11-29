@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kansk-26",
+    "name": "Канск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%B0%D0%BD%D1%81%D0%BA&obl=26"
+  },
+  "stations": [
+    {
+      "id": "kansk-26-radio-iskatel-16252",
+      "name": "Радио Искатель",
+      "band": "FM",
+      "frequencyKhz": 88700
+    },
+    {
+      "id": "kansk-26-avtoradio-7257",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 91000
+    },
+    {
+      "id": "kansk-26-radio-dacha-7258",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 100900
+    },
+    {
+      "id": "kansk-26-radio-shanson-7259",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 101600
+    },
+    {
+      "id": "kansk-26-nrj-7260",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 102200
+    },
+    {
+      "id": "kansk-26-radio-rossii-10160",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102700
+    },
+    {
+      "id": "kansk-26-evropa-7261",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 103100
+    },
+    {
+      "id": "kansk-26-dorozhnoe-radio-7262",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 103700
+    },
+    {
+      "id": "kansk-26-radio-mir-7264",
+      "name": "Радио Мир",
+      "band": "FM",
+      "frequencyKhz": 104800
+    },
+    {
+      "id": "kansk-26-retro-fm-7266",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 105700
+    },
+    {
+      "id": "kansk-26-nrj-14227",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 106100
+    },
+    {
+      "id": "kansk-26-russkoe-radio-7267",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 106500
+    },
+    {
+      "id": "kansk-26-yumor-fm-7269",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 107300
+    },
+    {
+      "id": "kansk-26-love-radio-7270",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 107900
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kez-18",
+    "name": "Кез"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%B5%D0%B7&obl=18"
+  },
+  "stations": [
+    {
+      "id": "kez-18-evropa-16988",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 100600
+    },
+    {
+      "id": "kez-18-moya-udmurtiya-3019",
+      "name": "Моя Удмуртия",
+      "band": "FM",
+      "frequencyKhz": 104800
+    },
+    {
+      "id": "kez-18-russkoe-radio-12200",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 107500
+    }
+  ]
+}

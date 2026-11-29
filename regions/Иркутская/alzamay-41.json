@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "alzamay-41",
+    "name": "Алзамай"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%90%D0%BB%D0%B7%D0%B0%D0%BC%D0%B0%D0%B9&obl=41"
+  },
+  "stations": [
+    {
+      "id": "alzamay-41-radio-rossii-15169",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102000
+    },
+    {
+      "id": "alzamay-41-radio-shanson-7543",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 103000
+    }
+  ]
+}

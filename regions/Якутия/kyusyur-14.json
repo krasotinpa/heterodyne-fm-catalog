@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kyusyur-14",
+    "name": "Кюсюр"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D1%8E%D1%81%D1%8E%D1%80&obl=14"
+  },
+  "stations": [
+    {
+      "id": "kyusyur-14-radio-sakha-10949",
+      "name": "Радио Саха",
+      "band": "FM",
+      "frequencyKhz": 100000
+    }
+  ]
+}

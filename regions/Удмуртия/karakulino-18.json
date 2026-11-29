@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "karakulino-18",
+    "name": "Каракулино"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%B0%D1%80%D0%B0%D0%BA%D1%83%D0%BB%D0%B8%D0%BD%D0%BE&obl=18"
+  },
+  "stations": [
+    {
+      "id": "karakulino-18-russkoe-radio-11976",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 96000
+    },
+    {
+      "id": "karakulino-18-radio-rossii-3002",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 98400
+    },
+    {
+      "id": "karakulino-18-moya-udmurtiya-3003",
+      "name": "Моя Удмуртия",
+      "band": "FM",
+      "frequencyKhz": 99000
+    }
+  ]
+}

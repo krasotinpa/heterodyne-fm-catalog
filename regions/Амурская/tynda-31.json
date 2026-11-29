@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "tynda-31",
+    "name": "Тында"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A2%D1%8B%D0%BD%D0%B4%D0%B0&obl=31"
+  },
+  "stations": [
+    {
+      "id": "tynda-31-radio-shanson-11963",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 102200
+    },
+    {
+      "id": "tynda-31-radio-vanya-8155",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 103200
+    },
+    {
+      "id": "tynda-31-evropa-11964",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 103600
+    },
+    {
+      "id": "tynda-31-radio-vanya-12257",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 104000
+    },
+    {
+      "id": "tynda-31-dorozhnoe-radio-13580",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 105400
+    },
+    {
+      "id": "tynda-31-radio-rossii-15019",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 106200
+    }
+  ]
+}

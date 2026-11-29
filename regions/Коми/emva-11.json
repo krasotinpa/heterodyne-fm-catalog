@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "emva-11",
+    "name": "Емва"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%95%D0%BC%D0%B2%D0%B0&obl=11"
+  },
+  "stations": [
+    {
+      "id": "emva-11-radio-rossii-14765",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102800
+    },
+    {
+      "id": "emva-11-radio-rekord-12348",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 103300
+    },
+    {
+      "id": "emva-11-radio-dacha-11927",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 104700
+    }
+  ]
+}

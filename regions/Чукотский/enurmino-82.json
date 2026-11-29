@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "enurmino-82",
+    "name": "Энурмино"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%AD%D0%BD%D1%83%D1%80%D0%BC%D0%B8%D0%BD%D0%BE&obl=82"
+  },
+  "stations": [
+    {
+      "id": "enurmino-82-radio-purga-12788",
+      "name": "Радио Пурга",
+      "band": "FM",
+      "frequencyKhz": 101600
+    },
+    {
+      "id": "enurmino-82-radio-rossii-14826",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103400
+    }
+  ]
+}

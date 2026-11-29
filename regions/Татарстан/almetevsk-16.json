@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "almetevsk-16",
+    "name": "Альметьевск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%90%D0%BB%D1%8C%D0%BC%D0%B5%D1%82%D1%8C%D0%B5%D0%B2%D1%81%D0%BA&obl=16"
+  },
+  "stations": [
+    {
+      "id": "almetevsk-16-radio-iskatel-3077",
+      "name": "Радио Искатель",
+      "band": "FM",
+      "frequencyKhz": 90500
+    },
+    {
+      "id": "almetevsk-16-evropa-3078",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 91400
+    },
+    {
+      "id": "almetevsk-16-radio-monte-karlo-3080",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 92500
+    },
+    {
+      "id": "almetevsk-16-radio-bolgar-3196",
+      "name": "Радио Болгар",
+      "band": "FM",
+      "frequencyKhz": 92900
+    },
+    {
+      "id": "almetevsk-16-retro-fm-3083",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 95000
+    },
+    {
+      "id": "almetevsk-16-novoe-radio-3084",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 95500
+    },
+    {
+      "id": "almetevsk-16-avtoradio-3085",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 96100
+    },
+    {
+      "id": "almetevsk-16-radio-shanson-3086",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 96700
+    },
+    {
+      "id": "almetevsk-16-radio-kp-3087",
+      "name": "Радио КП",
+      "band": "FM",
+      "frequencyKhz": 97200
+    },
+    {
+      "id": "almetevsk-16-tatarskoe-radio-3088",
+      "name": "Татарское радио",
+      "band": "FM",
+      "frequencyKhz": 97700
+    },
+    {
+      "id": "almetevsk-16-dorozhnoe-radio-3089",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 98100
+    },
+    {
+      "id": "almetevsk-16-radio-dacha-3090",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 98500
+    },
+    {
+      "id": "almetevsk-16-love-radio-3091",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 99200
+    },
+    {
+      "id": "almetevsk-16-radio-vera-10275",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 99600
+    },
+    {
+      "id": "almetevsk-16-yumor-fm-3092",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 100200
+    },
+    {
+      "id": "almetevsk-16-mayak-15832",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 100600
+    },
+    {
+      "id": "almetevsk-16-russkoe-radio-3093",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 101400
+    },
+    {
+      "id": "almetevsk-16-dfm-3094",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 102500
+    },
+    {
+      "id": "almetevsk-16-vesti-fm-3095",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 103400
+    },
+    {
+      "id": "almetevsk-16-radio-rossii-3096",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103900
+    },
+    {
+      "id": "almetevsk-16-bim-radio-3097",
+      "name": "БИМ-Радио",
+      "band": "FM",
+      "frequencyKhz": 104600
+    },
+    {
+      "id": "almetevsk-16-khit-fm-3098",
+      "name": "Хит FM",
+      "band": "FM",
+      "frequencyKhz": 105200
+    },
+    {
+      "id": "almetevsk-16-radio-rekord-3099",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 105600
+    },
+    {
+      "id": "almetevsk-16-radio-rodnykh-dorog-3100",
+      "name": "Радио Родных дорог",
+      "band": "FM",
+      "frequencyKhz": 106100
+    },
+    {
+      "id": "almetevsk-16-nrj-3101",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 107400
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "zyulzya-23",
+    "name": "Зюльзя"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%97%D1%8E%D0%BB%D1%8C%D0%B7%D1%8F&obl=23"
+  },
+  "stations": [
+    {
+      "id": "zyulzya-23-radio-rossii-15211",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 101500
+    }
+  ]
+}

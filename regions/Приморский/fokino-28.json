@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "fokino-28",
+    "name": "Фокино"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A4%D0%BE%D0%BA%D0%B8%D0%BD%D0%BE&obl=28"
+  },
+  "stations": [
+    {
+      "id": "fokino-28-primorskaya-volna-16636",
+      "name": "Приморская волна",
+      "band": "FM",
+      "frequencyKhz": 99300
+    }
+  ]
+}

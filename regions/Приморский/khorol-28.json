@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "khorol-28",
+    "name": "Хороль"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A5%D0%BE%D1%80%D0%BE%D0%BB%D1%8C&obl=28"
+  },
+  "stations": [
+    {
+      "id": "khorol-28-25-region-16904",
+      "name": "25 регион",
+      "band": "FM",
+      "frequencyKhz": 91300
+    }
+  ]
+}

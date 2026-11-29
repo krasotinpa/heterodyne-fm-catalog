@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "elan-37",
+    "name": "Елань"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%95%D0%BB%D0%B0%D0%BD%D1%8C&obl=37"
+  },
+  "stations": [
+    {
+      "id": "elan-37-novaya-volna-17056",
+      "name": "Новая волна",
+      "band": "FM",
+      "frequencyKhz": 100500
+    },
+    {
+      "id": "elan-37-avtoradio-16016",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 101800
+    },
+    {
+      "id": "elan-37-radio-rossii-14079",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102700
+    },
+    {
+      "id": "elan-37-belyy-lebed-3551",
+      "name": "Белый лебедь",
+      "band": "FM",
+      "frequencyKhz": 104200
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "bulungu-7",
+    "name": "Булунгу"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D1%83%D0%BB%D1%83%D0%BD%D0%B3%D1%83&obl=7"
+  },
+  "stations": [
+    {
+      "id": "bulungu-7-radio-rossii-15148",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 104000
+    }
+  ]
+}

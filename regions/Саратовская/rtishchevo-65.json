@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "rtishchevo-65",
+    "name": "Ртищево"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A0%D1%82%D0%B8%D1%89%D0%B5%D0%B2%D0%BE&obl=65"
+  },
+  "stations": [
+    {
+      "id": "rtishchevo-65-russkoe-radio-3448",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 100900
+    },
+    {
+      "id": "rtishchevo-65-radio-rossii-3447",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 101500
+    },
+    {
+      "id": "rtishchevo-65-evropa-8798",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 101900
+    },
+    {
+      "id": "rtishchevo-65-radio-shanson-12222",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 103500
+    }
+  ]
+}

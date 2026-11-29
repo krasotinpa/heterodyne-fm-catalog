@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "amgun-30",
+    "name": "Амгунь"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%90%D0%BC%D0%B3%D1%83%D0%BD%D1%8C&obl=30"
+  },
+  "stations": [
+    {
+      "id": "amgun-30-radio-rossii-14312",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 100100
+    },
+    {
+      "id": "amgun-30-vostok-rossii-17250",
+      "name": "Восток России",
+      "band": "FM",
+      "frequencyKhz": 103700
+    }
+  ]
+}

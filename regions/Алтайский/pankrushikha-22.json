@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "pankrushikha-22",
+    "name": "Панкрушиха"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9F%D0%B0%D0%BD%D0%BA%D1%80%D1%83%D1%88%D0%B8%D1%85%D0%B0&obl=22"
+  },
+  "stations": [
+    {
+      "id": "pankrushikha-22-militseyskaya-volna-14109",
+      "name": "Милицейская волна",
+      "band": "FM",
+      "frequencyKhz": 101900
+    },
+    {
+      "id": "pankrushikha-22-radio-rossii-13541",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103200
+    }
+  ]
+}

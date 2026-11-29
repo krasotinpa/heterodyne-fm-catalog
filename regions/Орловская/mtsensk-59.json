@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "mtsensk-59",
+    "name": "Мценск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9C%D1%86%D0%B5%D0%BD%D1%81%D0%BA&obl=59"
+  },
+  "stations": [
+    {
+      "id": "mtsensk-59-evropa-9450",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 98900
+    },
+    {
+      "id": "mtsensk-59-marusya-fm-13928",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 100700
+    },
+    {
+      "id": "mtsensk-59-radio-vanya-15301",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 102000
+    },
+    {
+      "id": "mtsensk-59-dorozhnoe-radio-9449",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 102800
+    },
+    {
+      "id": "mtsensk-59-novoe-radio-14088",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 104100
+    }
+  ]
+}

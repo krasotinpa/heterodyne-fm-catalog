@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "surgut-81",
+    "name": "Сургут"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D1%83%D1%80%D0%B3%D1%83%D1%82&obl=81"
+  },
+  "stations": [
+    {
+      "id": "surgut-81-love-radio-13373",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 87500
+    },
+    {
+      "id": "surgut-81-khit-fm-8884",
+      "name": "Хит FM",
+      "band": "FM",
+      "frequencyKhz": 88200
+    },
+    {
+      "id": "surgut-81-novoe-radio-8885",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 88600
+    },
+    {
+      "id": "surgut-81-radio-vanya-8886",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 89000
+    },
+    {
+      "id": "surgut-81-radio-russkiy-khit-12016",
+      "name": "Радио Русский хит",
+      "band": "FM",
+      "frequencyKhz": 89500
+    },
+    {
+      "id": "surgut-81-radio-rossii-13305",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 89900
+    },
+    {
+      "id": "surgut-81-dorozhnoe-radio-8887",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 90300
+    },
+    {
+      "id": "surgut-81-nashe-radio-11456",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 90700
+    },
+    {
+      "id": "surgut-81-radio-monte-karlo-9509",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 91100
+    },
+    {
+      "id": "surgut-81-radio-dacha-12554",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 91600
+    },
+    {
+      "id": "surgut-81-radio-vera-17016",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 92100
+    },
+    {
+      "id": "surgut-81-kalina-krasnaya-17017",
+      "name": "Калина красная",
+      "band": "FM",
+      "frequencyKhz": 99300
+    },
+    {
+      "id": "surgut-81-detskoe-radio-16514",
+      "name": "Детское радио",
+      "band": "FM",
+      "frequencyKhz": 99700
+    },
+    {
+      "id": "surgut-81-vesti-fm-8888",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 100700
+    },
+    {
+      "id": "surgut-81-russkoe-radio-8889",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 101300
+    },
+    {
+      "id": "surgut-81-radio-7-8890",
+      "name": "Радио 7",
+      "band": "FM",
+      "frequencyKhz": 101900
+    },
+    {
+      "id": "surgut-81-retro-fm-8891",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 102500
+    },
+    {
+      "id": "surgut-81-avtoradio-8892",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 103300
+    },
+    {
+      "id": "surgut-81-radio-shanson-8894",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 104200
+    },
+    {
+      "id": "surgut-81-dfm-8895",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 104600
+    },
+    {
+      "id": "surgut-81-radio-yugra-8896",
+      "name": "Радио Югра",
+      "band": "FM",
+      "frequencyKhz": 105000
+    },
+    {
+      "id": "surgut-81-evropa-8897",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 105900
+    },
+    {
+      "id": "surgut-81-radio-rekord-8898",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 106400
+    },
+    {
+      "id": "surgut-81-mayak-12196",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 107000
+    },
+    {
+      "id": "surgut-81-nrj-8900",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 107900
+    }
+  ]
+}

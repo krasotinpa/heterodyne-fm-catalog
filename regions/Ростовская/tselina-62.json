@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "tselina-62",
+    "name": "Целина"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A6%D0%B5%D0%BB%D0%B8%D0%BD%D0%B0&obl=62"
+  },
+  "stations": [
+    {
+      "id": "tselina-62-fm-na-donu-3875",
+      "name": "ФМ-на Дону",
+      "band": "FM",
+      "frequencyKhz": 101700
+    }
+  ]
+}

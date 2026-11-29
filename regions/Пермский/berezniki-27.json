@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "berezniki-27",
+    "name": "Березники"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D0%B5%D1%80%D0%B5%D0%B7%D0%BD%D0%B8%D0%BA%D0%B8&obl=27"
+  },
+  "stations": [
+    {
+      "id": "berezniki-27-sol-fm-17128",
+      "name": "Соль FM",
+      "band": "FM",
+      "frequencyKhz": 92100
+    },
+    {
+      "id": "berezniki-27-nrj-11713",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 93900
+    },
+    {
+      "id": "berezniki-27-beloe-radio-4911",
+      "name": "Белое радио",
+      "band": "FM",
+      "frequencyKhz": 96600
+    },
+    {
+      "id": "berezniki-27-pioner-fm-4912",
+      "name": "Пионер FM",
+      "band": "FM",
+      "frequencyKhz": 98700
+    },
+    {
+      "id": "berezniki-27-avtoradio-4913",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 100100
+    },
+    {
+      "id": "berezniki-27-radio-zvezda-4914",
+      "name": "Радио Звезда",
+      "band": "FM",
+      "frequencyKhz": 101000
+    },
+    {
+      "id": "berezniki-27-radio-maksimum-4915",
+      "name": "Радио Максимум",
+      "band": "FM",
+      "frequencyKhz": 101400
+    },
+    {
+      "id": "berezniki-27-mayak-4916",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 101900
+    },
+    {
+      "id": "berezniki-27-evropa-4917",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 102800
+    },
+    {
+      "id": "berezniki-27-dfm-4918",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 103300
+    },
+    {
+      "id": "berezniki-27-radio-shanson-4919",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 103800
+    },
+    {
+      "id": "berezniki-27-radio-rossii-4920",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 104200
+    },
+    {
+      "id": "berezniki-27-love-radio-4921",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 104600
+    },
+    {
+      "id": "berezniki-27-russkoe-radio-4922",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 105100
+    },
+    {
+      "id": "berezniki-27-dorozhnoe-radio-4923",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 105700
+    },
+    {
+      "id": "berezniki-27-radio-dacha-4924",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 106600
+    },
+    {
+      "id": "berezniki-27-vesti-fm-8075",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 107000
+    },
+    {
+      "id": "berezniki-27-yumor-fm-4925",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 107400
+    },
+    {
+      "id": "berezniki-27-retro-fm-4926",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 107800
+    }
+  ]
+}

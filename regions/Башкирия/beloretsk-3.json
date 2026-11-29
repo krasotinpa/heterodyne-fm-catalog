@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "beloretsk-3",
+    "name": "Белорецк"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D0%B5%D0%BB%D0%BE%D1%80%D0%B5%D1%86%D0%BA&obl=3"
+  },
+  "stations": [
+    {
+      "id": "beloretsk-3-novoe-radio-16325",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 92700
+    },
+    {
+      "id": "beloretsk-3-evropa-17275",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 96800
+    },
+    {
+      "id": "beloretsk-3-retro-fm-14599",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 99000
+    },
+    {
+      "id": "beloretsk-3-marusya-fm-14525",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 100300
+    },
+    {
+      "id": "beloretsk-3-radio-rodnykh-dorog-5070",
+      "name": "Радио Родных дорог",
+      "band": "FM",
+      "frequencyKhz": 101100
+    },
+    {
+      "id": "beloretsk-3-russkoe-radio-5071",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 101500
+    },
+    {
+      "id": "beloretsk-3-avtoradio-5072",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 102000
+    },
+    {
+      "id": "beloretsk-3-radio-rossii-5073",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102400
+    },
+    {
+      "id": "beloretsk-3-radio-ashkadar-5074",
+      "name": "Радио Ашкадар",
+      "band": "FM",
+      "frequencyKhz": 103300
+    },
+    {
+      "id": "beloretsk-3-remix-fm-5076",
+      "name": "Remix FM",
+      "band": "FM",
+      "frequencyKhz": 104400
+    },
+    {
+      "id": "beloretsk-3-radio-yuldash-5077",
+      "name": "Радио Юлдаш",
+      "band": "FM",
+      "frequencyKhz": 104900
+    },
+    {
+      "id": "beloretsk-3-dorozhnoe-radio-14528",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 106300
+    },
+    {
+      "id": "beloretsk-3-sputnik-fm-5078",
+      "name": "Спутник FM",
+      "band": "FM",
+      "frequencyKhz": 107200
+    },
+    {
+      "id": "beloretsk-3-nrj-14598",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 107900
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "saratov-65",
+    "name": "Саратов"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D0%B0%D1%80%D0%B0%D1%82%D0%BE%D0%B2&obl=65"
+  },
+  "stations": [
+    {
+      "id": "saratov-65-radio-monte-karlo-9856",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 87500
+    },
+    {
+      "id": "saratov-65-nrj-3344",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 87900
+    },
+    {
+      "id": "saratov-65-detskoe-radio-3345",
+      "name": "Детское радио",
+      "band": "FM",
+      "frequencyKhz": 88300
+    },
+    {
+      "id": "saratov-65-biznes-fm-3346",
+      "name": "Бизнес FM",
+      "band": "FM",
+      "frequencyKhz": 88700
+    },
+    {
+      "id": "saratov-65-taksi-fm-6773",
+      "name": "Такси FM",
+      "band": "FM",
+      "frequencyKhz": 89200
+    },
+    {
+      "id": "saratov-65-radio-vanya-7324",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 89800
+    },
+    {
+      "id": "saratov-65-comedy-radio-3347",
+      "name": "Comedy Radio",
+      "band": "FM",
+      "frequencyKhz": 90200
+    },
+    {
+      "id": "saratov-65-radio-kp-3348",
+      "name": "Радио КП",
+      "band": "FM",
+      "frequencyKhz": 90600
+    },
+    {
+      "id": "saratov-65-radio-dacha-3349",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 91000
+    },
+    {
+      "id": "saratov-65-nashe-radio-3350",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 91500
+    },
+    {
+      "id": "saratov-65-khit-fm-16444",
+      "name": "Хит FM",
+      "band": "FM",
+      "frequencyKhz": 92300
+    },
+    {
+      "id": "saratov-65-mayak-15879",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 97600
+    },
+    {
+      "id": "saratov-65-radio-rossii-15898",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 99000
+    },
+    {
+      "id": "saratov-65-relaks-fm-16445",
+      "name": "Релакс FM",
+      "band": "FM",
+      "frequencyKhz": 99800
+    },
+    {
+      "id": "saratov-65-vesti-fm-15869",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 100200
+    },
+    {
+      "id": "saratov-65-yumor-fm-3351",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 100600
+    },
+    {
+      "id": "saratov-65-radio-vera-3352",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 101100
+    },
+    {
+      "id": "saratov-65-marusya-fm-3353",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 101500
+    },
+    {
+      "id": "saratov-65-avtoradio-3354",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 102100
+    },
+    {
+      "id": "saratov-65-radio-7-3355",
+      "name": "Радио 7",
+      "band": "FM",
+      "frequencyKhz": 102600
+    },
+    {
+      "id": "saratov-65-radio-shanson-3356",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 103000
+    },
+    {
+      "id": "saratov-65-evropa-3357",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 103500
+    },
+    {
+      "id": "saratov-65-novoe-radio-3358",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 103900
+    },
+    {
+      "id": "saratov-65-retro-fm-3359",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 104300
+    },
+    {
+      "id": "saratov-65-like-fm-3360",
+      "name": "Like FM",
+      "band": "FM",
+      "frequencyKhz": 104800
+    },
+    {
+      "id": "saratov-65-russkoe-radio-3361",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 105300
+    },
+    {
+      "id": "saratov-65-radio-sputnik-3362",
+      "name": "Радио Спутник",
+      "band": "FM",
+      "frequencyKhz": 105800
+    },
+    {
+      "id": "saratov-65-dorozhnoe-radio-3363",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 106300
+    },
+    {
+      "id": "saratov-65-love-radio-3364",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 106800
+    },
+    {
+      "id": "saratov-65-radio-gordost-3365",
+      "name": "Радио Гордость",
+      "band": "FM",
+      "frequencyKhz": 107200
+    }
+  ]
+}

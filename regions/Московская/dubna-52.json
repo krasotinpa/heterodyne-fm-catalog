@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "dubna-52",
+    "name": "Дубна"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%94%D1%83%D0%B1%D0%BD%D0%B0&obl=52"
+  },
+  "stations": [
+    {
+      "id": "dubna-52-radio-shanson-13945",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 88500
+    },
+    {
+      "id": "dubna-52-khit-fm-16111",
+      "name": "Хит FM",
+      "band": "FM",
+      "frequencyKhz": 90000
+    },
+    {
+      "id": "dubna-52-radio-dacha-14077",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 90500
+    },
+    {
+      "id": "dubna-52-retro-fm-11091",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 93000
+    },
+    {
+      "id": "dubna-52-marusya-fm-16007",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 93900
+    },
+    {
+      "id": "dubna-52-evropa-1629",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 95000
+    },
+    {
+      "id": "dubna-52-radio-7-13976",
+      "name": "Радио 7",
+      "band": "FM",
+      "frequencyKhz": 95400
+    },
+    {
+      "id": "dubna-52-vesti-fm-9498",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 95800
+    },
+    {
+      "id": "dubna-52-russkoe-radio-1630",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 98600
+    },
+    {
+      "id": "dubna-52-yumor-fm-4327",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 99000
+    },
+    {
+      "id": "dubna-52-dfm-13916",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 101000
+    },
+    {
+      "id": "dubna-52-nrj-1627",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 102400
+    },
+    {
+      "id": "dubna-52-dorozhnoe-radio-15299",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 103500
+    },
+    {
+      "id": "dubna-52-radio-monte-karlo-13740",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 105400
+    },
+    {
+      "id": "dubna-52-nashe-radio-14185",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 106000
+    },
+    {
+      "id": "dubna-52-radio-vanya-16076",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 106400
+    }
+  ]
+}

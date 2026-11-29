@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "yalkhoy-mokhk-20",
+    "name": "Ялхой-Мохк"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%AF%D0%BB%D1%85%D0%BE%D0%B9-%D0%9C%D0%BE%D1%85%D0%BA&obl=20"
+  },
+  "stations": [
+    {
+      "id": "yalkhoy-mokhk-20-mayak-9478",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 103200
+    },
+    {
+      "id": "yalkhoy-mokhk-20-radio-rossii-9481",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 106800
+    }
+  ]
+}

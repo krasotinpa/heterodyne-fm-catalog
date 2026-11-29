@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "sibay-3",
+    "name": "Сибай"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D0%B8%D0%B1%D0%B0%D0%B9&obl=3"
+  },
+  "stations": [
+    {
+      "id": "sibay-3-russkoe-radio-12987",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 96000
+    },
+    {
+      "id": "sibay-3-marusya-fm-17020",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 97000
+    },
+    {
+      "id": "sibay-3-nrj-12902",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 98000
+    },
+    {
+      "id": "sibay-3-novoe-radio-12088",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 99800
+    },
+    {
+      "id": "sibay-3-radio-rekord-12824",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 100700
+    },
+    {
+      "id": "sibay-3-radio-ashkadar-5162",
+      "name": "Радио Ашкадар",
+      "band": "FM",
+      "frequencyKhz": 103800
+    },
+    {
+      "id": "sibay-3-dorozhnoe-radio-5159",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 104500
+    },
+    {
+      "id": "sibay-3-radio-yuldash-12471",
+      "name": "Радио Юлдаш",
+      "band": "FM",
+      "frequencyKhz": 104900
+    },
+    {
+      "id": "sibay-3-piter-fm-13200",
+      "name": "Питер FM",
+      "band": "FM",
+      "frequencyKhz": 106800
+    }
+  ]
+}

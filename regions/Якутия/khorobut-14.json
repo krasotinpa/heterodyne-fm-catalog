@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "khorobut-14",
+    "name": "Хоробут"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A5%D0%BE%D1%80%D0%BE%D0%B1%D1%83%D1%82&obl=14"
+  },
+  "stations": [
+    {
+      "id": "khorobut-14-radio-sakha-12712",
+      "name": "Радио Саха",
+      "band": "FM",
+      "frequencyKhz": 101300
+    }
+  ]
+}

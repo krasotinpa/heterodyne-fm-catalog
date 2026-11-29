@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "edey-14",
+    "name": "Едей"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%95%D0%B4%D0%B5%D0%B9&obl=14"
+  },
+  "stations": [
+    {
+      "id": "edey-14-radio-sakha-10927",
+      "name": "Радио Саха",
+      "band": "FM",
+      "frequencyKhz": 102300
+    }
+  ]
+}

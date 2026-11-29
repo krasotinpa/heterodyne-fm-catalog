@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "buinsk-16",
+    "name": "Буинск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D1%83%D0%B8%D0%BD%D1%81%D0%BA&obl=16"
+  },
+  "stations": [
+    {
+      "id": "buinsk-16-dorozhnoe-radio-16045",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 99500
+    },
+    {
+      "id": "buinsk-16-radio-bolgar-6328",
+      "name": "Радио Болгар",
+      "band": "FM",
+      "frequencyKhz": 100300
+    },
+    {
+      "id": "buinsk-16-radio-kunel-13320",
+      "name": "Радио Кунел",
+      "band": "FM",
+      "frequencyKhz": 102300
+    },
+    {
+      "id": "buinsk-16-radio-rossii-5480",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103800
+    },
+    {
+      "id": "buinsk-16-mariya-fm-13134",
+      "name": "Мария FM",
+      "band": "FM",
+      "frequencyKhz": 106400
+    },
+    {
+      "id": "buinsk-16-radio-dacha-12136",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 107700
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "vagay-73",
+    "name": "Вагай"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%92%D0%B0%D0%B3%D0%B0%D0%B9&obl=73"
+  },
+  "stations": [
+    {
+      "id": "vagay-73-love-radio-16305",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 97500
+    },
+    {
+      "id": "vagay-73-semyorka-6243",
+      "name": "Семёрка",
+      "band": "FM",
+      "frequencyKhz": 103000
+    },
+    {
+      "id": "vagay-73-radio-kunel-8057",
+      "name": "Радио Кунел",
+      "band": "FM",
+      "frequencyKhz": 107500
+    }
+  ]
+}

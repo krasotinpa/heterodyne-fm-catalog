@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "klin-52",
+    "name": "Клин"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%BB%D0%B8%D0%BD&obl=52"
+  },
+  "stations": [
+    {
+      "id": "klin-52-nrj-15839",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 89700
+    },
+    {
+      "id": "klin-52-dorozhnoe-radio-13343",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 90600
+    },
+    {
+      "id": "klin-52-retro-fm-16326",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 91800
+    },
+    {
+      "id": "klin-52-radio-1-16596",
+      "name": "Радио 1",
+      "band": "FM",
+      "frequencyKhz": 96700
+    },
+    {
+      "id": "klin-52-russkoe-radio-15293",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 102300
+    },
+    {
+      "id": "klin-52-radio-rodnykh-dorog-14264",
+      "name": "Радио Родных дорог",
+      "band": "FM",
+      "frequencyKhz": 102900
+    },
+    {
+      "id": "klin-52-radio-dacha-14648",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 104000
+    },
+    {
+      "id": "klin-52-radio-rossii-16127",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 104400
+    },
+    {
+      "id": "klin-52-evropa-14653",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 107100
+    },
+    {
+      "id": "klin-52-avtoradio-14594",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 107900
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kem-10",
+    "name": "Кемь"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%B5%D0%BC%D1%8C&obl=10"
+  },
+  "stations": [
+    {
+      "id": "kem-10-love-radio-13424",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 101400
+    }
+  ]
+}

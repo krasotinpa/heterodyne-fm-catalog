@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "semyonov-54",
+    "name": "Семёнов"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D0%B5%D0%BC%D1%91%D0%BD%D0%BE%D0%B2&obl=54"
+  },
+  "stations": [
+    {
+      "id": "semyonov-54-russkoe-radio-16292",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 89500
+    },
+    {
+      "id": "semyonov-54-radio-rodnykh-dorog-14272",
+      "name": "Радио Родных дорог",
+      "band": "FM",
+      "frequencyKhz": 106700
+    }
+  ]
+}

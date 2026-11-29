@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "lipin-bor-38",
+    "name": "Липин Бор"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9B%D0%B8%D0%BF%D0%B8%D0%BD+%D0%91%D0%BE%D1%80&obl=38"
+  },
+  "stations": [
+    {
+      "id": "lipin-bor-38-dorozhnoe-radio-11065",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 101000
+    },
+    {
+      "id": "lipin-bor-38-evropa-11073",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 103500
+    },
+    {
+      "id": "lipin-bor-38-radio-transmit-628",
+      "name": "Радио Трансмит",
+      "band": "FM",
+      "frequencyKhz": 105500
+    },
+    {
+      "id": "lipin-bor-38-radio-rossii-15005",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 107700
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kosh-agach-2",
+    "name": "Кош-Агач"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%BE%D1%88-%D0%90%D0%B3%D0%B0%D1%87&obl=2"
+  },
+  "stations": [
+    {
+      "id": "kosh-agach-2-radio-rossii-13516",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103500
+    }
+  ]
+}

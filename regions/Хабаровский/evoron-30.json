@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "evoron-30",
+    "name": "Эворон"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%AD%D0%B2%D0%BE%D1%80%D0%BE%D0%BD&obl=30"
+  },
+  "stations": [
+    {
+      "id": "evoron-30-vostok-rossii-17255",
+      "name": "Восток России",
+      "band": "FM",
+      "frequencyKhz": 88900
+    }
+  ]
+}

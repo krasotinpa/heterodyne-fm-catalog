@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kholmsk-66",
+    "name": "Холмск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A5%D0%BE%D0%BB%D0%BC%D1%81%D0%BA&obl=66"
+  },
+  "stations": [
+    {
+      "id": "kholmsk-66-radio-rossii-8539",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 104800
+    },
+    {
+      "id": "kholmsk-66-radio-astv-11816",
+      "name": "Радио АСТВ",
+      "band": "FM",
+      "frequencyKhz": 105300
+    },
+    {
+      "id": "kholmsk-66-evropa-8541",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 107000
+    }
+  ]
+}

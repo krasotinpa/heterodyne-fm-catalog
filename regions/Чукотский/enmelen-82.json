@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "enmelen-82",
+    "name": "Энмелен"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%AD%D0%BD%D0%BC%D0%B5%D0%BB%D0%B5%D0%BD&obl=82"
+  },
+  "stations": [
+    {
+      "id": "enmelen-82-radio-purga-12787",
+      "name": "Радио Пурга",
+      "band": "FM",
+      "frequencyKhz": 101600
+    },
+    {
+      "id": "enmelen-82-radio-rossii-10572",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102800
+    }
+  ]
+}

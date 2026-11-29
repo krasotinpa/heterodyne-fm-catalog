@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kuzaykino-16",
+    "name": "Кузайкино"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D1%83%D0%B7%D0%B0%D0%B9%D0%BA%D0%B8%D0%BD%D0%BE&obl=16"
+  },
+  "stations": [
+    {
+      "id": "kuzaykino-16-radio-bolgar-17183",
+      "name": "Радио Болгар",
+      "band": "FM",
+      "frequencyKhz": 91800
+    }
+  ]
+}

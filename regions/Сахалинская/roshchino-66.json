@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "roshchino-66",
+    "name": "Рощино"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A0%D0%BE%D1%89%D0%B8%D0%BD%D0%BE&obl=66"
+  },
+  "stations": [
+    {
+      "id": "roshchino-66-radio-astv-15911",
+      "name": "Радио АСТВ",
+      "band": "FM",
+      "frequencyKhz": 101800
+    }
+  ]
+}

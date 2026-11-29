@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "ersenoy-20",
+    "name": "Эрсеной"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%AD%D1%80%D1%81%D0%B5%D0%BD%D0%BE%D0%B9&obl=20"
+  },
+  "stations": [
+    {
+      "id": "ersenoy-20-radio-rossii-9462",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 99600
+    },
+    {
+      "id": "ersenoy-20-mayak-8811",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 101300
+    }
+  ]
+}

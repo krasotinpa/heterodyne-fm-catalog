@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "ust-ordynskiy-41",
+    "name": "Усть-Ордынский"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A3%D1%81%D1%82%D1%8C-%D0%9E%D1%80%D0%B4%D1%8B%D0%BD%D1%81%D0%BA%D0%B8%D0%B9&obl=41"
+  },
+  "stations": [
+    {
+      "id": "ust-ordynskiy-41-radio-rossii-7631",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 101100
+    },
+    {
+      "id": "ust-ordynskiy-41-udachnoe-radio-14515",
+      "name": "Удачное радио",
+      "band": "FM",
+      "frequencyKhz": 102800
+    }
+  ]
+}

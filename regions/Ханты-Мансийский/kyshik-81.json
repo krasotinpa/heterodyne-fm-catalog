@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kyshik-81",
+    "name": "Кышик"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D1%8B%D1%88%D0%B8%D0%BA&obl=81"
+  },
+  "stations": [
+    {
+      "id": "kyshik-81-radio-yugra-9226",
+      "name": "Радио Югра",
+      "band": "FM",
+      "frequencyKhz": 102600
+    }
+  ]
+}

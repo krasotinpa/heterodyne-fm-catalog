@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "chernogorsk-19",
+    "name": "Черногорск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A7%D0%B5%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA&obl=19"
+  },
+  "stations": [
+    {
+      "id": "chernogorsk-19-radio-rekord-4458",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 87800
+    },
+    {
+      "id": "chernogorsk-19-radio-rekord-18",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 102900
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "nori-83",
+    "name": "Нори"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9D%D0%BE%D1%80%D0%B8&obl=83"
+  },
+  "stations": [
+    {
+      "id": "nori-83-radio-nadyma-9367",
+      "name": "Радио Надыма",
+      "band": "FM",
+      "frequencyKhz": 103500
+    }
+  ]
+}

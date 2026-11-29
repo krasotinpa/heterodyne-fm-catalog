@@ -1,0 +1,170 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "tver-70",
+    "name": "Тверь"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A2%D0%B2%D0%B5%D1%80%D1%8C&obl=70"
+  },
+  "stations": [
+    {
+      "id": "tver-70-pilot-radio-17208",
+      "name": "Пилот Радио",
+      "band": "FM",
+      "frequencyKhz": 88600
+    },
+    {
+      "id": "tver-70-radio-vera-15679",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 89400
+    },
+    {
+      "id": "tver-70-radio-dzhaz-15680",
+      "name": "Радио Джаз",
+      "band": "FM",
+      "frequencyKhz": 89800
+    },
+    {
+      "id": "tver-70-detskoe-radio-16515",
+      "name": "Детское радио",
+      "band": "FM",
+      "frequencyKhz": 90400
+    },
+    {
+      "id": "tver-70-vesti-fm-12609",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 92700
+    },
+    {
+      "id": "tver-70-mayak-12610",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 93100
+    },
+    {
+      "id": "tver-70-radio-rossii-12611",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 93500
+    },
+    {
+      "id": "tver-70-radio-monte-karlo-12024",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 95500
+    },
+    {
+      "id": "tver-70-khit-fm-11538",
+      "name": "Хит FM",
+      "band": "FM",
+      "frequencyKhz": 96100
+    },
+    {
+      "id": "tver-70-novoe-radio-9736",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 96500
+    },
+    {
+      "id": "tver-70-nashe-radio-10599",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 97500
+    },
+    {
+      "id": "tver-70-radio-zvezda-835",
+      "name": "Радио Звезда",
+      "band": "FM",
+      "frequencyKhz": 98500
+    },
+    {
+      "id": "tver-70-radio-kp-836",
+      "name": "Радио КП",
+      "band": "FM",
+      "frequencyKhz": 99300
+    },
+    {
+      "id": "tver-70-nrj-837",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 99800
+    },
+    {
+      "id": "tver-70-russkoe-radio-838",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 100600
+    },
+    {
+      "id": "tver-70-avtoradio-839",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 101400
+    },
+    {
+      "id": "tver-70-radio-rekord-840",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 101800
+    },
+    {
+      "id": "tver-70-retro-fm-841",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 102200
+    },
+    {
+      "id": "tver-70-serebryanyy-dozhd-843",
+      "name": "Серебряный дождь",
+      "band": "FM",
+      "frequencyKhz": 103800
+    },
+    {
+      "id": "tver-70-radio-gordost-844",
+      "name": "Радио Гордость",
+      "band": "FM",
+      "frequencyKhz": 104300
+    },
+    {
+      "id": "tver-70-radio-shanson-845",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 104800
+    },
+    {
+      "id": "tver-70-love-radio-846",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 105500
+    },
+    {
+      "id": "tver-70-evropa-847",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 105900
+    },
+    {
+      "id": "tver-70-radio-7-848",
+      "name": "Радио 7",
+      "band": "FM",
+      "frequencyKhz": 106300
+    },
+    {
+      "id": "tver-70-dorozhnoe-radio-849",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 106700
+    },
+    {
+      "id": "tver-70-radio-dacha-850",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 107200
+    }
+  ]
+}

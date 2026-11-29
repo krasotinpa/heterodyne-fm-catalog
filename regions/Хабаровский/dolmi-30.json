@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "dolmi-30",
+    "name": "Долми"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%94%D0%BE%D0%BB%D0%BC%D0%B8&obl=30"
+  },
+  "stations": [
+    {
+      "id": "dolmi-30-radio-rossii-14305",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 105300
+    }
+  ]
+}

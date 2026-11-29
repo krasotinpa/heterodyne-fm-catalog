@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kozmodemyansk-12",
+    "name": "Козьмодемьянск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%BE%D0%B7%D1%8C%D0%BC%D0%BE%D0%B4%D0%B5%D0%BC%D1%8C%D1%8F%D0%BD%D1%81%D0%BA&obl=12"
+  },
+  "stations": [
+    {
+      "id": "kozmodemyansk-12-novoe-radio-16661",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 93100
+    },
+    {
+      "id": "kozmodemyansk-12-dorozhnoe-radio-17139",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 93700
+    },
+    {
+      "id": "kozmodemyansk-12-radio-rodnykh-dorog-14275",
+      "name": "Радио Родных дорог",
+      "band": "FM",
+      "frequencyKhz": 94800
+    },
+    {
+      "id": "kozmodemyansk-12-radio-rossii-14668",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 104700
+    }
+  ]
+}

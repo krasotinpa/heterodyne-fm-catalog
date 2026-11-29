@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kamenka-60",
+    "name": "Каменка"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BA%D0%B0&obl=60"
+  },
+  "stations": [
+    {
+      "id": "kamenka-60-evropa-1843",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 100800
+    },
+    {
+      "id": "kamenka-60-russkoe-radio-13949",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 101200
+    },
+    {
+      "id": "kamenka-60-tatarskoe-radio-9496",
+      "name": "Татарское радио",
+      "band": "FM",
+      "frequencyKhz": 101600
+    },
+    {
+      "id": "kamenka-60-love-radio-12591",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 102600
+    },
+    {
+      "id": "kamenka-60-radio-dacha-16690",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 107200
+    }
+  ]
+}

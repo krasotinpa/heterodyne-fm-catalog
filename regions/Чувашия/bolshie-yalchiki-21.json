@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "bolshie-yalchiki-21",
+    "name": "Большие Яльчики"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%B8%D0%B5+%D0%AF%D0%BB%D1%8C%D1%87%D0%B8%D0%BA%D0%B8&obl=21"
+  },
+  "stations": [
+    {
+      "id": "bolshie-yalchiki-21-tavan-radio-15904",
+      "name": "Тăван радио",
+      "band": "FM",
+      "frequencyKhz": 98700
+    },
+    {
+      "id": "bolshie-yalchiki-21-natsionalnoe-radio-chuvashii-chavash-en-15844",
+      "name": "Национальное радио Чувашии - Чăваш Ен",
+      "band": "FM",
+      "frequencyKhz": 100800
+    }
+  ]
+}

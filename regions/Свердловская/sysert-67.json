@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "sysert-67",
+    "name": "Сысерть"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D1%8B%D1%81%D0%B5%D1%80%D1%82%D1%8C&obl=67"
+  },
+  "stations": [
+    {
+      "id": "sysert-67-kanal-voskresenie-15575",
+      "name": "Канал Воскресение",
+      "band": "FM",
+      "frequencyKhz": 93200
+    },
+    {
+      "id": "sysert-67-radio-rossii-14745",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 96900
+    },
+    {
+      "id": "sysert-67-radio-seybl-12932",
+      "name": "Радио Сейбл",
+      "band": "FM",
+      "frequencyKhz": 101600
+    }
+  ]
+}

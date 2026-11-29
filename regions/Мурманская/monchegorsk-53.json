@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "monchegorsk-53",
+    "name": "Мончегорск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9C%D0%BE%D0%BD%D1%87%D0%B5%D0%B3%D0%BE%D1%80%D1%81%D0%BA&obl=53"
+  },
+  "stations": [
+    {
+      "id": "monchegorsk-53-radio-shanson-16938",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 99500
+    },
+    {
+      "id": "monchegorsk-53-radio-rekord-13432",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 100500
+    },
+    {
+      "id": "monchegorsk-53-dorozhnoe-radio-518",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 101200
+    },
+    {
+      "id": "monchegorsk-53-bolshoe-radio-519",
+      "name": "Большое радио",
+      "band": "FM",
+      "frequencyKhz": 102300
+    },
+    {
+      "id": "monchegorsk-53-evropa-521",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 102900
+    },
+    {
+      "id": "monchegorsk-53-russkoe-radio-8669",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 103800
+    },
+    {
+      "id": "monchegorsk-53-love-radio-522",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 104800
+    },
+    {
+      "id": "monchegorsk-53-radio-monte-karlo-537",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 105200
+    },
+    {
+      "id": "monchegorsk-53-retro-fm-523",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 106100
+    },
+    {
+      "id": "monchegorsk-53-radio-rossii-14852",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 107500
+    },
+    {
+      "id": "monchegorsk-53-avtoradio-525",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 107900
+    }
+  ]
+}

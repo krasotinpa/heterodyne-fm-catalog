@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "poyarkovo-31",
+    "name": "Поярково"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9F%D0%BE%D1%8F%D1%80%D0%BA%D0%BE%D0%B2%D0%BE&obl=31"
+  },
+  "stations": [
+    {
+      "id": "poyarkovo-31-radio-rossii-15076",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 88400
+    }
+  ]
+}

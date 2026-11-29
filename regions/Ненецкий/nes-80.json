@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "nes-80",
+    "name": "Несь"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9D%D0%B5%D1%81%D1%8C&obl=80"
+  },
+  "stations": [
+    {
+      "id": "nes-80-sever-fm-2609",
+      "name": "Север FM",
+      "band": "FM",
+      "frequencyKhz": 102000
+    }
+  ]
+}

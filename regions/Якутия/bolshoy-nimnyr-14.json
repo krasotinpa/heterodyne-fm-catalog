@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "bolshoy-nimnyr-14",
+    "name": "Большой Нимныр"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%BE%D0%B9+%D0%9D%D0%B8%D0%BC%D0%BD%D1%8B%D1%80&obl=14"
+  },
+  "stations": [
+    {
+      "id": "bolshoy-nimnyr-14-radio-sakha-10804",
+      "name": "Радио Саха",
+      "band": "FM",
+      "frequencyKhz": 102700
+    }
+  ]
+}

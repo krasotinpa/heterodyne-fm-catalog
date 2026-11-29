@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "pokrovka-28",
+    "name": "Покровка"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9F%D0%BE%D0%BA%D1%80%D0%BE%D0%B2%D0%BA%D0%B0&obl=28"
+  },
+  "stations": [
+    {
+      "id": "pokrovka-28-25-region-16901",
+      "name": "25 регион",
+      "band": "FM",
+      "frequencyKhz": 87900
+    }
+  ]
+}

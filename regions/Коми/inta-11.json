@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "inta-11",
+    "name": "Инта"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%98%D0%BD%D1%82%D0%B0&obl=11"
+  },
+  "stations": [
+    {
+      "id": "inta-11-evropa-2670",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 102200
+    },
+    {
+      "id": "inta-11-radio-rossii-14761",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103100
+    }
+  ]
+}

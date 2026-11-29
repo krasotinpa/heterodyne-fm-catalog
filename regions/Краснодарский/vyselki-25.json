@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "vyselki-25",
+    "name": "Выселки"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%92%D1%8B%D1%81%D0%B5%D0%BB%D0%BA%D0%B8&obl=25"
+  },
+  "stations": [
+    {
+      "id": "vyselki-25-dfm-12118",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 89000
+    },
+    {
+      "id": "vyselki-25-evropa-14176",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 99000
+    },
+    {
+      "id": "vyselki-25-retro-fm-15065",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 99500
+    },
+    {
+      "id": "vyselki-25-russkoe-radio-14175",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 100100
+    }
+  ]
+}

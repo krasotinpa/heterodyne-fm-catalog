@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "chekhlomey-81",
+    "name": "Чехломей"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A7%D0%B5%D1%85%D0%BB%D0%BE%D0%BC%D0%B5%D0%B9&obl=81"
+  },
+  "stations": [
+    {
+      "id": "chekhlomey-81-radio-yugra-9135",
+      "name": "Радио Югра",
+      "band": "FM",
+      "frequencyKhz": 101000
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "gelendzhik-25",
+    "name": "Геленджик"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%93%D0%B5%D0%BB%D0%B5%D0%BD%D0%B4%D0%B6%D0%B8%D0%BA&obl=25"
+  },
+  "stations": [
+    {
+      "id": "gelendzhik-25-radio-7-11928",
+      "name": "Радио 7",
+      "band": "FM",
+      "frequencyKhz": 87600
+    },
+    {
+      "id": "gelendzhik-25-radio-dacha-11729",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 88000
+    },
+    {
+      "id": "gelendzhik-25-radio-monte-karlo-11730",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 88400
+    },
+    {
+      "id": "gelendzhik-25-dfm-11829",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 89100
+    },
+    {
+      "id": "gelendzhik-25-radio-rekord-4079",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 89500
+    },
+    {
+      "id": "gelendzhik-25-like-fm-12006",
+      "name": "Like FM",
+      "band": "FM",
+      "frequencyKhz": 89900
+    },
+    {
+      "id": "gelendzhik-25-rok-n-roll-fm-11831",
+      "name": "Рок-н-Ролл FM",
+      "band": "FM",
+      "frequencyKhz": 91500
+    },
+    {
+      "id": "gelendzhik-25-khit-fm-9678",
+      "name": "Хит FM",
+      "band": "FM",
+      "frequencyKhz": 92500
+    },
+    {
+      "id": "gelendzhik-25-radio-vera-16454",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 93100
+    },
+    {
+      "id": "gelendzhik-25-chistaya-volna-16452",
+      "name": "Чистая волна",
+      "band": "FM",
+      "frequencyKhz": 93900
+    },
+    {
+      "id": "gelendzhik-25-yumor-fm-16331",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 94300
+    },
+    {
+      "id": "gelendzhik-25-gelendzhik-fm-16548",
+      "name": "Геленджик FM",
+      "band": "FM",
+      "frequencyKhz": 95700
+    },
+    {
+      "id": "gelendzhik-25-radio-shokolad-16133",
+      "name": "Радио Шоколад",
+      "band": "FM",
+      "frequencyKhz": 97200
+    },
+    {
+      "id": "gelendzhik-25-relaks-fm-16152",
+      "name": "Релакс FM",
+      "band": "FM",
+      "frequencyKhz": 97800
+    },
+    {
+      "id": "gelendzhik-25-kazak-fm-16289",
+      "name": "Казак FM",
+      "band": "FM",
+      "frequencyKhz": 98200
+    },
+    {
+      "id": "gelendzhik-25-novoe-radio-16077",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 98600
+    },
+    {
+      "id": "gelendzhik-25-radio-maksimum-17112",
+      "name": "Радио Максимум",
+      "band": "FM",
+      "frequencyKhz": 99200
+    },
+    {
+      "id": "gelendzhik-25-radio-rossii-12310",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 99800
+    },
+    {
+      "id": "gelendzhik-25-nrj-11398",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 100500
+    },
+    {
+      "id": "gelendzhik-25-pervoe-radio-14526",
+      "name": "Первое радио",
+      "band": "FM",
+      "frequencyKhz": 101200
+    },
+    {
+      "id": "gelendzhik-25-dorozhnoe-radio-4081",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 102900
+    },
+    {
+      "id": "gelendzhik-25-radio-kavkaz-khit-4082",
+      "name": "Радио Кавказ Хит",
+      "band": "FM",
+      "frequencyKhz": 103500
+    },
+    {
+      "id": "gelendzhik-25-evropa-4084",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 104300
+    },
+    {
+      "id": "gelendzhik-25-avtoradio-4085",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 105300
+    },
+    {
+      "id": "gelendzhik-25-retro-fm-4086",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 105700
+    },
+    {
+      "id": "gelendzhik-25-radio-107-4088",
+      "name": "Радио 107",
+      "band": "FM",
+      "frequencyKhz": 106600
+    },
+    {
+      "id": "gelendzhik-25-russkoe-radio-4089",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 107000
+    }
+  ]
+}

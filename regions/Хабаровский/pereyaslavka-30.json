@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "pereyaslavka-30",
+    "name": "Переяславка"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9F%D0%B5%D1%80%D0%B5%D1%8F%D1%81%D0%BB%D0%B0%D0%B2%D0%BA%D0%B0&obl=30"
+  },
+  "stations": [
+    {
+      "id": "pereyaslavka-30-radio-rossii-14521",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 107300
+    }
+  ]
+}

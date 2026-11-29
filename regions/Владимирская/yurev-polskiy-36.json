@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "yurev-polskiy-36",
+    "name": "Юрьев-Польский"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%AE%D1%80%D1%8C%D0%B5%D0%B2-%D0%9F%D0%BE%D0%BB%D1%8C%D1%81%D0%BA%D0%B8%D0%B9&obl=36"
+  },
+  "stations": [
+    {
+      "id": "yurev-polskiy-36-dorozhnoe-radio-12811",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 88200
+    },
+    {
+      "id": "yurev-polskiy-36-avtoradio-10005",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 102100
+    },
+    {
+      "id": "yurev-polskiy-36-yumor-fm-10007",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 104600
+    },
+    {
+      "id": "yurev-polskiy-36-russkoe-radio-12670",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 105100
+    },
+    {
+      "id": "yurev-polskiy-36-dfm-12814",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 107500
+    }
+  ]
+}

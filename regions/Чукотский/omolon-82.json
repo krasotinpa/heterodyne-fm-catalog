@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "omolon-82",
+    "name": "Омолон"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9E%D0%BC%D0%BE%D0%BB%D0%BE%D0%BD&obl=82"
+  },
+  "stations": [
+    {
+      "id": "omolon-82-radio-rossii-14830",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 100100
+    },
+    {
+      "id": "omolon-82-radio-purga-12777",
+      "name": "Радио Пурга",
+      "band": "FM",
+      "frequencyKhz": 101600
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "groznyy-20",
+    "name": "Грозный"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%93%D1%80%D0%BE%D0%B7%D0%BD%D1%8B%D0%B9&obl=20"
+  },
+  "stations": [
+    {
+      "id": "groznyy-20-radio-dacha-17018",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 87700
+    },
+    {
+      "id": "groznyy-20-russkoe-radio-9621",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 89300
+    },
+    {
+      "id": "groznyy-20-mayak-9871",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 90100
+    },
+    {
+      "id": "groznyy-20-put-islama-4468",
+      "name": "Путь ислама",
+      "band": "FM",
+      "frequencyKhz": 91000
+    },
+    {
+      "id": "groznyy-20-avtoradio-4469",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 91700
+    },
+    {
+      "id": "groznyy-20-radio-monte-karlo-17019",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 95900
+    },
+    {
+      "id": "groznyy-20-detskoe-radio-9898",
+      "name": "Детское радио",
+      "band": "FM",
+      "frequencyKhz": 99000
+    },
+    {
+      "id": "groznyy-20-vesti-fm-9800",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 99400
+    },
+    {
+      "id": "groznyy-20-radio-rossii-4472",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103600
+    },
+    {
+      "id": "groznyy-20-radio-groznyy-4473",
+      "name": "Радио Грозный",
+      "band": "FM",
+      "frequencyKhz": 105400
+    },
+    {
+      "id": "groznyy-20-militseyskaya-volna-4474",
+      "name": "Милицейская волна",
+      "band": "FM",
+      "frequencyKhz": 107700
+    }
+  ]
+}

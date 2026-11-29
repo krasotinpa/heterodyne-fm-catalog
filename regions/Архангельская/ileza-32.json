@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "ileza-32",
+    "name": "Илеза"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%98%D0%BB%D0%B5%D0%B7%D0%B0&obl=32"
+  },
+  "stations": [
+    {
+      "id": "ileza-32-radio-rossii-15227",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102900
+    }
+  ]
+}

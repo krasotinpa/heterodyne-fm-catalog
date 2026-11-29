@@ -1,0 +1,212 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "krasnoyarsk-26",
+    "name": "Красноярск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D1%8F%D1%80%D1%81%D0%BA&obl=26"
+  },
+  "stations": [
+    {
+      "id": "krasnoyarsk-26-comedy-radio-7236",
+      "name": "Comedy Radio",
+      "band": "FM",
+      "frequencyKhz": 92700
+    },
+    {
+      "id": "krasnoyarsk-26-pi-fm-16064",
+      "name": "Пи FM",
+      "band": "FM",
+      "frequencyKhz": 93100
+    },
+    {
+      "id": "krasnoyarsk-26-novoe-radio-11618",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 93500
+    },
+    {
+      "id": "krasnoyarsk-26-vesti-fm-12217",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 94000
+    },
+    {
+      "id": "krasnoyarsk-26-radio-rossii-12160",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 94500
+    },
+    {
+      "id": "krasnoyarsk-26-like-fm-12948",
+      "name": "Like FM",
+      "band": "FM",
+      "frequencyKhz": 95000
+    },
+    {
+      "id": "krasnoyarsk-26-radio-vera-14188",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 95400
+    },
+    {
+      "id": "krasnoyarsk-26-radio-sibir-14189",
+      "name": "Радио Сибирь",
+      "band": "FM",
+      "frequencyKhz": 95800
+    },
+    {
+      "id": "krasnoyarsk-26-krasnoyarsk-fm-7237",
+      "name": "Красноярск FM",
+      "band": "FM",
+      "frequencyKhz": 96200
+    },
+    {
+      "id": "krasnoyarsk-26-radio-zvezda-7238",
+      "name": "Радио Звезда",
+      "band": "FM",
+      "frequencyKhz": 96600
+    },
+    {
+      "id": "krasnoyarsk-26-detskoe-radio-7239",
+      "name": "Детское радио",
+      "band": "FM",
+      "frequencyKhz": 97000
+    },
+    {
+      "id": "krasnoyarsk-26-radio-mir-11825",
+      "name": "Радио Мир",
+      "band": "FM",
+      "frequencyKhz": 97400
+    },
+    {
+      "id": "krasnoyarsk-26-radio-7-12949",
+      "name": "Радио 7",
+      "band": "FM",
+      "frequencyKhz": 97800
+    },
+    {
+      "id": "krasnoyarsk-26-yumor-fm-16065",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 98200
+    },
+    {
+      "id": "krasnoyarsk-26-retro-fm-7240",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 98700
+    },
+    {
+      "id": "krasnoyarsk-26-radio-99-1-fm-7241",
+      "name": "Радио 99.1 FM",
+      "band": "FM",
+      "frequencyKhz": 99100
+    },
+    {
+      "id": "krasnoyarsk-26-radio-gordost-13665",
+      "name": "Радио Гордость",
+      "band": "FM",
+      "frequencyKhz": 99500
+    },
+    {
+      "id": "krasnoyarsk-26-radio-sputnik-16707",
+      "name": "Радио Спутник",
+      "band": "FM",
+      "frequencyKhz": 99900
+    },
+    {
+      "id": "krasnoyarsk-26-radio-rekord-7242",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 100300
+    },
+    {
+      "id": "krasnoyarsk-26-dorozhnoe-radio-7243",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 100800
+    },
+    {
+      "id": "krasnoyarsk-26-love-radio-7244",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 101300
+    },
+    {
+      "id": "krasnoyarsk-26-radio-shanson-7245",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 101700
+    },
+    {
+      "id": "krasnoyarsk-26-serebryanyy-dozhd-7246",
+      "name": "Серебряный дождь",
+      "band": "FM",
+      "frequencyKhz": 102200
+    },
+    {
+      "id": "krasnoyarsk-26-krasnoyarsk-glavnyy-7247",
+      "name": "Красноярск главный",
+      "band": "FM",
+      "frequencyKhz": 102800
+    },
+    {
+      "id": "krasnoyarsk-26-nrj-7248",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 103300
+    },
+    {
+      "id": "krasnoyarsk-26-evropa-7249",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 103800
+    },
+    {
+      "id": "krasnoyarsk-26-biznes-fm-7250",
+      "name": "Бизнес FM",
+      "band": "FM",
+      "frequencyKhz": 104200
+    },
+    {
+      "id": "krasnoyarsk-26-radio-dacha-7251",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 104600
+    },
+    {
+      "id": "krasnoyarsk-26-avtoradio-7252",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 105200
+    },
+    {
+      "id": "krasnoyarsk-26-russkoe-radio-7253",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 105800
+    },
+    {
+      "id": "krasnoyarsk-26-mayak-7254",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 106600
+    },
+    {
+      "id": "krasnoyarsk-26-radio-kp-7255",
+      "name": "Радио КП",
+      "band": "FM",
+      "frequencyKhz": 107100
+    },
+    {
+      "id": "krasnoyarsk-26-radio-orfey-17119",
+      "name": "Радио Орфей",
+      "band": "FM",
+      "frequencyKhz": 107500
+    }
+  ]
+}

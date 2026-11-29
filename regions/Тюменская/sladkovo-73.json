@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "sladkovo-73",
+    "name": "Сладково"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D0%BB%D0%B0%D0%B4%D0%BA%D0%BE%D0%B2%D0%BE&obl=73"
+  },
+  "stations": [
+    {
+      "id": "sladkovo-73-love-radio-16312",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 99000
+    },
+    {
+      "id": "sladkovo-73-radio-rossii-15355",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 100300
+    },
+    {
+      "id": "sladkovo-73-semyorka-6252",
+      "name": "Семёрка",
+      "band": "FM",
+      "frequencyKhz": 102000
+    },
+    {
+      "id": "sladkovo-73-radio-vera-6311",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 103200
+    }
+  ]
+}

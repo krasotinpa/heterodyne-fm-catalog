@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "unid-26",
+    "name": "Населённый пункт не указан"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=unid&obl=26"
+  },
+  "stations": [
+    {
+      "id": "unid-26-radio-rossii-11105",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 104000
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "sukhoy-log-67",
+    "name": "Сухой Лог"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D1%83%D1%85%D0%BE%D0%B9+%D0%9B%D0%BE%D0%B3&obl=67"
+  },
+  "stations": [
+    {
+      "id": "sukhoy-log-67-slog-fm-16665",
+      "name": "Слог FM",
+      "band": "FM",
+      "frequencyKhz": 93500
+    },
+    {
+      "id": "sukhoy-log-67-real-fm-12345",
+      "name": "Реал ФМ",
+      "band": "FM",
+      "frequencyKhz": 95700
+    },
+    {
+      "id": "sukhoy-log-67-kanal-voskresenie-15574",
+      "name": "Канал Воскресение",
+      "band": "FM",
+      "frequencyKhz": 96100
+    },
+    {
+      "id": "sukhoy-log-67-avtoradio-8723",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 98200
+    },
+    {
+      "id": "sukhoy-log-67-radio-rossii-5551",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 98700
+    },
+    {
+      "id": "sukhoy-log-67-radio-rekord-15529",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 99500
+    },
+    {
+      "id": "sukhoy-log-67-volna-fm-8298",
+      "name": "Волна FM",
+      "band": "FM",
+      "frequencyKhz": 100100
+    },
+    {
+      "id": "sukhoy-log-67-evropa-5783",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 101000
+    }
+  ]
+}

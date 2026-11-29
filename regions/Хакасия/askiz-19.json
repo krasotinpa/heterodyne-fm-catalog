@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "askiz-19",
+    "name": "Аскиз"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%90%D1%81%D0%BA%D0%B8%D0%B7&obl=19"
+  },
+  "stations": [
+    {
+      "id": "askiz-19-radio-rossii-15813",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 100300
+    },
+    {
+      "id": "askiz-19-radio-askiza-108",
+      "name": "Радио Аскиза",
+      "band": "FM",
+      "frequencyKhz": 103200
+    },
+    {
+      "id": "askiz-19-serdtse-khakasii-15846",
+      "name": "Сердце Хакасии",
+      "band": "FM",
+      "frequencyKhz": 106000
+    }
+  ]
+}

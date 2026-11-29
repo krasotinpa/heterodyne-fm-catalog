@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "lyanino-56",
+    "name": "Лянино"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9B%D1%8F%D0%BD%D0%B8%D0%BD%D0%BE&obl=56"
+  },
+  "stations": [
+    {
+      "id": "lyanino-56-radio-rossii-14896",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102200
+    }
+  ]
+}

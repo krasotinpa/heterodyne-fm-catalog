@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "surovikino-37",
+    "name": "Суровикино"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D1%83%D1%80%D0%BE%D0%B2%D0%B8%D0%BA%D0%B8%D0%BD%D0%BE&obl=37"
+  },
+  "stations": [
+    {
+      "id": "surovikino-37-novaya-volna-11551",
+      "name": "Новая волна",
+      "band": "FM",
+      "frequencyKhz": 97800
+    },
+    {
+      "id": "surovikino-37-avtoradio-15972",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 100700
+    },
+    {
+      "id": "surovikino-37-belyy-lebed-6788",
+      "name": "Белый лебедь",
+      "band": "FM",
+      "frequencyKhz": 104900
+    },
+    {
+      "id": "surovikino-37-radio-rossii-13991",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 105400
+    }
+  ]
+}

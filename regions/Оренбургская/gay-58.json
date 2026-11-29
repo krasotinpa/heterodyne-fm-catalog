@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "gay-58",
+    "name": "Гай"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%93%D0%B0%D0%B9&obl=58"
+  },
+  "stations": [
+    {
+      "id": "gay-58-dorozhnoe-radio-13596",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 94400
+    },
+    {
+      "id": "gay-58-radio-russkiy-khit-13071",
+      "name": "Радио Русский хит",
+      "band": "FM",
+      "frequencyKhz": 99900
+    },
+    {
+      "id": "gay-58-radio-vanya-13084",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 105500
+    }
+  ]
+}

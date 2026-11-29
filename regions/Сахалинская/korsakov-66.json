@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "korsakov-66",
+    "name": "Корсаков"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%BE%D1%80%D1%81%D0%B0%D0%BA%D0%BE%D0%B2&obl=66"
+  },
+  "stations": [
+    {
+      "id": "korsakov-66-dorozhnoe-radio-8476",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 91200
+    },
+    {
+      "id": "korsakov-66-radio-astv-8477",
+      "name": "Радио АСТВ",
+      "band": "FM",
+      "frequencyKhz": 102000
+    },
+    {
+      "id": "korsakov-66-evropa-8471",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 104100
+    },
+    {
+      "id": "korsakov-66-radio-rossii-8472",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 107600
+    }
+  ]
+}

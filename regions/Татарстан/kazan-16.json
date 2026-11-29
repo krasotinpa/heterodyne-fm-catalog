@@ -1,0 +1,224 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kazan-16",
+    "name": "Казань"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%B0%D0%B7%D0%B0%D0%BD%D1%8C&obl=16"
+  },
+  "stations": [
+    {
+      "id": "kazan-16-serebryanyy-dozhd-3029",
+      "name": "Серебряный дождь",
+      "band": "FM",
+      "frequencyKhz": 88300
+    },
+    {
+      "id": "kazan-16-dorozhnoe-radio-3030",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 88900
+    },
+    {
+      "id": "kazan-16-detskoe-radio-3031",
+      "name": "Детское радио",
+      "band": "FM",
+      "frequencyKhz": 89300
+    },
+    {
+      "id": "kazan-16-radio-shanson-3032",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 89700
+    },
+    {
+      "id": "kazan-16-radio-dacha-3033",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 90200
+    },
+    {
+      "id": "kazan-16-russkoe-radio-3034",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 90700
+    },
+    {
+      "id": "kazan-16-yumor-fm-3035",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 91100
+    },
+    {
+      "id": "kazan-16-radio-bolgar-3036",
+      "name": "Радио Болгар",
+      "band": "FM",
+      "frequencyKhz": 91500
+    },
+    {
+      "id": "kazan-16-studio-21-11615",
+      "name": "Studio 21",
+      "band": "FM",
+      "frequencyKhz": 91900
+    },
+    {
+      "id": "kazan-16-nrj-3037",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 92300
+    },
+    {
+      "id": "kazan-16-radio-tartip-9855",
+      "name": "Радио Тартип",
+      "band": "FM",
+      "frequencyKhz": 93100
+    },
+    {
+      "id": "kazan-16-biznes-fm-11372",
+      "name": "Бизнес FM",
+      "band": "FM",
+      "frequencyKhz": 93500
+    },
+    {
+      "id": "kazan-16-mayak-12897",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 93900
+    },
+    {
+      "id": "kazan-16-vesti-fm-12898",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 94300
+    },
+    {
+      "id": "kazan-16-radio-vera-11045",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 95500
+    },
+    {
+      "id": "kazan-16-nashe-radio-12642",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 96800
+    },
+    {
+      "id": "kazan-16-radio-gordost-13669",
+      "name": "Радио Гордость",
+      "band": "FM",
+      "frequencyKhz": 97200
+    },
+    {
+      "id": "kazan-16-radio-kp-12643",
+      "name": "Радио КП",
+      "band": "FM",
+      "frequencyKhz": 98000
+    },
+    {
+      "id": "kazan-16-radio-kitap-14055",
+      "name": "Радио Китап",
+      "band": "FM",
+      "frequencyKhz": 98600
+    },
+    {
+      "id": "kazan-16-radio-rossii-12899",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 99200
+    },
+    {
+      "id": "kazan-16-tatarskoe-radio-3039",
+      "name": "Татарское радио",
+      "band": "FM",
+      "frequencyKhz": 100500
+    },
+    {
+      "id": "kazan-16-radio-mir-3040",
+      "name": "Радио Мир",
+      "band": "FM",
+      "frequencyKhz": 100900
+    },
+    {
+      "id": "kazan-16-novoe-radio-3041",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 101300
+    },
+    {
+      "id": "kazan-16-radio-rekord-3042",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 101900
+    },
+    {
+      "id": "kazan-16-retro-fm-3043",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 102400
+    },
+    {
+      "id": "kazan-16-bim-radio-3044",
+      "name": "БИМ-Радио",
+      "band": "FM",
+      "frequencyKhz": 102800
+    },
+    {
+      "id": "kazan-16-avtoradio-3045",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 103300
+    },
+    {
+      "id": "kazan-16-comedy-radio-3047",
+      "name": "Comedy Radio",
+      "band": "FM",
+      "frequencyKhz": 104000
+    },
+    {
+      "id": "kazan-16-dfm-3048",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 104700
+    },
+    {
+      "id": "kazan-16-relaks-fm-3049",
+      "name": "Релакс FM",
+      "band": "FM",
+      "frequencyKhz": 105300
+    },
+    {
+      "id": "kazan-16-radio-sputnik-3050",
+      "name": "Радио Спутник",
+      "band": "FM",
+      "frequencyKhz": 105800
+    },
+    {
+      "id": "kazan-16-radio-monte-karlo-3051",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 106300
+    },
+    {
+      "id": "kazan-16-evropa-3052",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 106800
+    },
+    {
+      "id": "kazan-16-like-fm-3053",
+      "name": "Like FM",
+      "band": "FM",
+      "frequencyKhz": 107300
+    },
+    {
+      "id": "kazan-16-love-radio-3054",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 107800
+    }
+  ]
+}

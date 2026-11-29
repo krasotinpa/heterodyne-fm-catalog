@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "sedelnikovo-57",
+    "name": "Седельниково"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D0%B5%D0%B4%D0%B5%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D0%BE&obl=57"
+  },
+  "stations": [
+    {
+      "id": "sedelnikovo-57-radio-monte-karlo-6105",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 106200
+    }
+  ]
+}

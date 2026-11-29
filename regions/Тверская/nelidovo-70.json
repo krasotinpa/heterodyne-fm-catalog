@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "nelidovo-70",
+    "name": "Нелидово"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9D%D0%B5%D0%BB%D0%B8%D0%B4%D0%BE%D0%B2%D0%BE&obl=70"
+  },
+  "stations": [
+    {
+      "id": "nelidovo-70-russkoe-radio-900",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 100100
+    },
+    {
+      "id": "nelidovo-70-dfm-9905",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 100800
+    },
+    {
+      "id": "nelidovo-70-radio-vanya-13089",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 101700
+    },
+    {
+      "id": "nelidovo-70-radio-rossii-14215",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102500
+    },
+    {
+      "id": "nelidovo-70-nrj-13757",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 105500
+    }
+  ]
+}

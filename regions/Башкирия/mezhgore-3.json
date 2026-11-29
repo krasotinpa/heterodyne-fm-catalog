@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "mezhgore-3",
+    "name": "Межгорье"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9C%D0%B5%D0%B6%D0%B3%D0%BE%D1%80%D1%8C%D0%B5&obl=3"
+  },
+  "stations": [
+    {
+      "id": "mezhgore-3-radio-yuldash-11561",
+      "name": "Радио Юлдаш",
+      "band": "FM",
+      "frequencyKhz": 100200
+    },
+    {
+      "id": "mezhgore-3-sputnik-fm-11563",
+      "name": "Спутник FM",
+      "band": "FM",
+      "frequencyKhz": 100600
+    },
+    {
+      "id": "mezhgore-3-radio-yuldash-11586",
+      "name": "Радио Юлдаш",
+      "band": "FM",
+      "frequencyKhz": 105300
+    },
+    {
+      "id": "mezhgore-3-sputnik-fm-11587",
+      "name": "Спутник FM",
+      "band": "FM",
+      "frequencyKhz": 106100
+    }
+  ]
+}

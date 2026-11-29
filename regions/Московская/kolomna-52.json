@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kolomna-52",
+    "name": "Коломна"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%BE%D0%BB%D0%BE%D0%BC%D0%BD%D0%B0&obl=52"
+  },
+  "stations": [
+    {
+      "id": "kolomna-52-love-radio-6743",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 88100
+    },
+    {
+      "id": "kolomna-52-radio-rossii-16384",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 90100
+    },
+    {
+      "id": "kolomna-52-radio-7-1557",
+      "name": "Радио 7",
+      "band": "FM",
+      "frequencyKhz": 90600
+    },
+    {
+      "id": "kolomna-52-radio-dacha-11435",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 92600
+    },
+    {
+      "id": "kolomna-52-dorozhnoe-radio-11601",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 93000
+    },
+    {
+      "id": "kolomna-52-dfm-10045",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 93400
+    },
+    {
+      "id": "kolomna-52-radio-vanya-11608",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 93800
+    },
+    {
+      "id": "kolomna-52-vesti-fm-12165",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 94200
+    },
+    {
+      "id": "kolomna-52-novoe-radio-6742",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 95400
+    },
+    {
+      "id": "kolomna-52-comedy-radio-9849",
+      "name": "Comedy Radio",
+      "band": "FM",
+      "frequencyKhz": 97000
+    },
+    {
+      "id": "kolomna-52-russkoe-radio-1558",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 97400
+    },
+    {
+      "id": "kolomna-52-nrj-5456",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 97800
+    },
+    {
+      "id": "kolomna-52-marusya-fm-10027",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 98200
+    },
+    {
+      "id": "kolomna-52-retro-fm-1560",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 99000
+    },
+    {
+      "id": "kolomna-52-evropa-1562",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 99400
+    },
+    {
+      "id": "kolomna-52-relaks-fm-16579",
+      "name": "Релакс FM",
+      "band": "FM",
+      "frequencyKhz": 100400
+    },
+    {
+      "id": "kolomna-52-rock-fm-13433",
+      "name": "Rock FM",
+      "band": "FM",
+      "frequencyKhz": 101700
+    },
+    {
+      "id": "kolomna-52-radio-blago-1563",
+      "name": "Радио Благо",
+      "band": "FM",
+      "frequencyKhz": 102300
+    },
+    {
+      "id": "kolomna-52-yumor-fm-11067",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 104800
+    },
+    {
+      "id": "kolomna-52-avtoradio-1565",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 106000
+    }
+  ]
+}

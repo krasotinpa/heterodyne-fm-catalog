@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "aleysk-22",
+    "name": "Алейск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%90%D0%BB%D0%B5%D0%B9%D1%81%D0%BA&obl=22"
+  },
+  "stations": [
+    {
+      "id": "aleysk-22-militseyskaya-volna-17082",
+      "name": "Милицейская волна",
+      "band": "FM",
+      "frequencyKhz": 100300
+    },
+    {
+      "id": "aleysk-22-dorozhnoe-radio-13010",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 104000
+    },
+    {
+      "id": "aleysk-22-radio-rossii-13556",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 104600
+    }
+  ]
+}

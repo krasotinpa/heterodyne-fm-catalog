@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "elyasin-14",
+    "name": "Элясин"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%AD%D0%BB%D1%8F%D1%81%D0%B8%D0%BD&obl=14"
+  },
+  "stations": [
+    {
+      "id": "elyasin-14-radio-sakha-10855",
+      "name": "Радио Саха",
+      "band": "FM",
+      "frequencyKhz": 102900
+    }
+  ]
+}

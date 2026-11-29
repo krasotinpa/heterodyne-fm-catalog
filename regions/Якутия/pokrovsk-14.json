@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "pokrovsk-14",
+    "name": "Покровск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9F%D0%BE%D0%BA%D1%80%D0%BE%D0%B2%D1%81%D0%BA&obl=14"
+  },
+  "stations": [
+    {
+      "id": "pokrovsk-14-radio-sakha-10728",
+      "name": "Радио Саха",
+      "band": "FM",
+      "frequencyKhz": 102300
+    },
+    {
+      "id": "pokrovsk-14-radio-rossii-15369",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 104300
+    }
+  ]
+}

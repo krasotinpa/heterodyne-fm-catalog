@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "eniseysk-26",
+    "name": "Енисейск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%95%D0%BD%D0%B8%D1%81%D0%B5%D0%B9%D1%81%D0%BA&obl=26"
+  },
+  "stations": [
+    {
+      "id": "eniseysk-26-dorozhnoe-radio-7305",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 101900
+    },
+    {
+      "id": "eniseysk-26-radio-mir-7306",
+      "name": "Радио Мир",
+      "band": "FM",
+      "frequencyKhz": 103800
+    },
+    {
+      "id": "eniseysk-26-radio-rossii-12839",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 104700
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "cherkessk-9",
+    "name": "Черкесск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A7%D0%B5%D1%80%D0%BA%D0%B5%D1%81%D1%81%D0%BA&obl=9"
+  },
+  "stations": [
+    {
+      "id": "cherkessk-9-avtoradio-13908",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 90800
+    },
+    {
+      "id": "cherkessk-9-radio-rossii-13589",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 91200
+    },
+    {
+      "id": "cherkessk-9-vesti-fm-15743",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 97400
+    },
+    {
+      "id": "cherkessk-9-radio-7-3963",
+      "name": "Радио 7",
+      "band": "FM",
+      "frequencyKhz": 98900
+    },
+    {
+      "id": "cherkessk-9-mayak-3964",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 99600
+    },
+    {
+      "id": "cherkessk-9-russkoe-radio-3965",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 102800
+    },
+    {
+      "id": "cherkessk-9-retro-fm-3966",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 104100
+    },
+    {
+      "id": "cherkessk-9-radio-dacha-3967",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 105300
+    },
+    {
+      "id": "cherkessk-9-evropa-3968",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 106400
+    }
+  ]
+}

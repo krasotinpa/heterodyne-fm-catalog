@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "balezino-18",
+    "name": "Балезино"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D0%B0%D0%BB%D0%B5%D0%B7%D0%B8%D0%BD%D0%BE&obl=18"
+  },
+  "stations": [
+    {
+      "id": "balezino-18-evropa-16984",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 95900
+    },
+    {
+      "id": "balezino-18-radio-rossii-13105",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 96300
+    },
+    {
+      "id": "balezino-18-russkoe-radio-12207",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 102500
+    },
+    {
+      "id": "balezino-18-radio-dacha-2981",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 103300
+    },
+    {
+      "id": "balezino-18-moya-udmurtiya-2982",
+      "name": "Моя Удмуртия",
+      "band": "FM",
+      "frequencyKhz": 104200
+    },
+    {
+      "id": "balezino-18-nashe-radio-2991",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 107300
+    }
+  ]
+}

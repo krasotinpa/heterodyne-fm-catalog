@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "lesnoy-67",
+    "name": "Лесной"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9B%D0%B5%D1%81%D0%BD%D0%BE%D0%B9&obl=67"
+  },
+  "stations": [
+    {
+      "id": "lesnoy-67-kanal-voskresenie-15585",
+      "name": "Канал Воскресение",
+      "band": "FM",
+      "frequencyKhz": 87600
+    },
+    {
+      "id": "lesnoy-67-volna-fm-15648",
+      "name": "Волна FM",
+      "band": "FM",
+      "frequencyKhz": 88800
+    },
+    {
+      "id": "lesnoy-67-radio-si-12162",
+      "name": "Радио Си",
+      "band": "FM",
+      "frequencyKhz": 91200
+    },
+    {
+      "id": "lesnoy-67-interra-fm-7625",
+      "name": "Интерра FM",
+      "band": "FM",
+      "frequencyKhz": 91600
+    },
+    {
+      "id": "lesnoy-67-blagodat-fm-16860",
+      "name": "Благодать FM",
+      "band": "FM",
+      "frequencyKhz": 92700
+    },
+    {
+      "id": "lesnoy-67-russkoe-radio-5622",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 101300
+    },
+    {
+      "id": "lesnoy-67-avtoradio-5619",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 103800
+    },
+    {
+      "id": "lesnoy-67-evropa-11050",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 104900
+    },
+    {
+      "id": "lesnoy-67-nord-fm-5623",
+      "name": "Норд FM",
+      "band": "FM",
+      "frequencyKhz": 105300
+    },
+    {
+      "id": "lesnoy-67-radio-pilot-5621",
+      "name": "Радио Пилот",
+      "band": "FM",
+      "frequencyKhz": 106200
+    },
+    {
+      "id": "lesnoy-67-radio-rossii-14739",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 106700
+    }
+  ]
+}

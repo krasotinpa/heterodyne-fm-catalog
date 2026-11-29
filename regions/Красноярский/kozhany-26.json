@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kozhany-26",
+    "name": "Кожаны"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%BE%D0%B6%D0%B0%D0%BD%D1%8B&obl=26"
+  },
+  "stations": [
+    {
+      "id": "kozhany-26-radio-rossii-14912",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103700
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "troitsk-75",
+    "name": "Троицк"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A2%D1%80%D0%BE%D0%B8%D1%86%D0%BA&obl=75"
+  },
+  "stations": [
+    {
+      "id": "troitsk-75-avtoradio-12317",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 87800
+    },
+    {
+      "id": "troitsk-75-radio-kontinental-5953",
+      "name": "Радио Континенталь",
+      "band": "FM",
+      "frequencyKhz": 88300
+    },
+    {
+      "id": "troitsk-75-retro-fm-11731",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 88700
+    },
+    {
+      "id": "troitsk-75-dfm-11866",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 89100
+    },
+    {
+      "id": "troitsk-75-evropa-12607",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 89500
+    },
+    {
+      "id": "troitsk-75-militseyskaya-volna-16149",
+      "name": "Милицейская волна",
+      "band": "FM",
+      "frequencyKhz": 104800
+    },
+    {
+      "id": "troitsk-75-radio-dacha-10631",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 106000
+    },
+    {
+      "id": "troitsk-75-radio-rossii-14707",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 107900
+    }
+  ]
+}

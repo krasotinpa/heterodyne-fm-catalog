@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "luga-49",
+    "name": "Луга"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9B%D1%83%D0%B3%D0%B0&obl=49"
+  },
+  "stations": [
+    {
+      "id": "luga-49-radio-rodnykh-dorog-14256",
+      "name": "Радио Родных дорог",
+      "band": "FM",
+      "frequencyKhz": 96600
+    },
+    {
+      "id": "luga-49-avtoradio-15717",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 97800
+    },
+    {
+      "id": "luga-49-evropa-744",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 98500
+    },
+    {
+      "id": "luga-49-radio-vanya-750",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 102900
+    },
+    {
+      "id": "luga-49-radio-rossii-751",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103500
+    },
+    {
+      "id": "luga-49-piter-fm-752",
+      "name": "Питер FM",
+      "band": "FM",
+      "frequencyKhz": 104700
+    },
+    {
+      "id": "luga-49-radio-miks-754",
+      "name": "Радио Микс",
+      "band": "FM",
+      "frequencyKhz": 106000
+    },
+    {
+      "id": "luga-49-dorozhnoe-radio-755",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 106500
+    },
+    {
+      "id": "luga-49-radio-rekord-756",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 107300
+    }
+  ]
+}

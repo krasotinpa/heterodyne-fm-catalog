@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "pochep-35",
+    "name": "Почеп"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9F%D0%BE%D1%87%D0%B5%D0%BF&obl=35"
+  },
+  "stations": [
+    {
+      "id": "pochep-35-avtoradio-16068",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 100100
+    },
+    {
+      "id": "pochep-35-radio-dacha-16051",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 100500
+    },
+    {
+      "id": "pochep-35-radio-rossii-373",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 101300
+    },
+    {
+      "id": "pochep-35-dorozhnoe-radio-374",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 105500
+    }
+  ]
+}

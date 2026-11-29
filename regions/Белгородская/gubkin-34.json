@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "gubkin-34",
+    "name": "Губкин"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%93%D1%83%D0%B1%D0%BA%D0%B8%D0%BD&obl=34"
+  },
+  "stations": [
+    {
+      "id": "gubkin-34-radio-dacha-2183",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 88200
+    },
+    {
+      "id": "gubkin-34-radio-kp-2184",
+      "name": "Радио КП",
+      "band": "FM",
+      "frequencyKhz": 88600
+    },
+    {
+      "id": "gubkin-34-comedy-radio-2185",
+      "name": "Comedy Radio",
+      "band": "FM",
+      "frequencyKhz": 89900
+    },
+    {
+      "id": "gubkin-34-rfm-2186",
+      "name": "RFM",
+      "band": "FM",
+      "frequencyKhz": 91300
+    },
+    {
+      "id": "gubkin-34-z-fm-16359",
+      "name": "Z-FM",
+      "band": "FM",
+      "frequencyKhz": 91700
+    },
+    {
+      "id": "gubkin-34-marusya-fm-13597",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 94800
+    },
+    {
+      "id": "gubkin-34-radio-rus-2190",
+      "name": "Радио Русь",
+      "band": "FM",
+      "frequencyKhz": 98300
+    },
+    {
+      "id": "gubkin-34-radio-iskatel-2191",
+      "name": "Радио Искатель",
+      "band": "FM",
+      "frequencyKhz": 99400
+    },
+    {
+      "id": "gubkin-34-perets-fm-9813",
+      "name": "Перец FM",
+      "band": "FM",
+      "frequencyKhz": 101300
+    },
+    {
+      "id": "gubkin-34-mir-belogorya-16236",
+      "name": "Мир Белогорья",
+      "band": "FM",
+      "frequencyKhz": 103500
+    },
+    {
+      "id": "gubkin-34-radio-festival-2193",
+      "name": "Радио Фестиваль",
+      "band": "FM",
+      "frequencyKhz": 106000
+    }
+  ]
+}

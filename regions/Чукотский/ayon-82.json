@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "ayon-82",
+    "name": "Айон"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%90%D0%B9%D0%BE%D0%BD&obl=82"
+  },
+  "stations": [
+    {
+      "id": "ayon-82-radio-purga-12761",
+      "name": "Радио Пурга",
+      "band": "FM",
+      "frequencyKhz": 101600
+    },
+    {
+      "id": "ayon-82-radio-rossii-10578",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 104700
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "nizhnee-uste-32",
+    "name": "Нижнее Устье"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9D%D0%B8%D0%B6%D0%BD%D0%B5%D0%B5+%D0%A3%D1%81%D1%82%D1%8C%D0%B5&obl=32"
+  },
+  "stations": [
+    {
+      "id": "nizhnee-uste-32-radio-rossii-15220",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103400
+    }
+  ]
+}

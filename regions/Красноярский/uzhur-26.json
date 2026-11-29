@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "uzhur-26",
+    "name": "Ужур"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A3%D0%B6%D1%83%D1%80&obl=26"
+  },
+  "stations": [
+    {
+      "id": "uzhur-26-dorozhnoe-radio-7318",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 102200
+    },
+    {
+      "id": "uzhur-26-novoe-radio-12271",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 102700
+    },
+    {
+      "id": "uzhur-26-radio-piramida-14046",
+      "name": "Радио Пирамида",
+      "band": "FM",
+      "frequencyKhz": 103200
+    },
+    {
+      "id": "uzhur-26-radio-rossii-14918",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 105600
+    }
+  ]
+}

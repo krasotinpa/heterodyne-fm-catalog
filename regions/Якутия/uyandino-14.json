@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "uyandino-14",
+    "name": "Уяндино"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A3%D1%8F%D0%BD%D0%B4%D0%B8%D0%BD%D0%BE&obl=14"
+  },
+  "stations": [
+    {
+      "id": "uyandino-14-radio-sakha-10986",
+      "name": "Радио Саха",
+      "band": "FM",
+      "frequencyKhz": 100500
+    }
+  ]
+}

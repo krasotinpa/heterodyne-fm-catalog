@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "ulus-kert-20",
+    "name": "Улус-Керт"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A3%D0%BB%D1%83%D1%81-%D0%9A%D0%B5%D1%80%D1%82&obl=20"
+  },
+  "stations": [
+    {
+      "id": "ulus-kert-20-radio-rossii-4495",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 100000
+    },
+    {
+      "id": "ulus-kert-20-mayak-4530",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 104300
+    }
+  ]
+}

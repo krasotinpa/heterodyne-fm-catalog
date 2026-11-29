@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "firovo-70",
+    "name": "Фирово"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A4%D0%B8%D1%80%D0%BE%D0%B2%D0%BE&obl=70"
+  },
+  "stations": [
+    {
+      "id": "firovo-70-radio-mir-908",
+      "name": "Радио Мир",
+      "band": "FM",
+      "frequencyKhz": 101100
+    }
+  ]
+}

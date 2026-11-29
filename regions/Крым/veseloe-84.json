@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "veseloe-84",
+    "name": "Веселое"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%92%D0%B5%D1%81%D0%B5%D0%BB%D0%BE%D0%B5&obl=84"
+  },
+  "stations": [
+    {
+      "id": "veseloe-84-radio-krym-13877",
+      "name": "Радио Крым",
+      "band": "FM",
+      "frequencyKhz": 88300
+    },
+    {
+      "id": "veseloe-84-radio-more-13778",
+      "name": "Радио Море",
+      "band": "FM",
+      "frequencyKhz": 88700
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "melenki-36",
+    "name": "Меленки"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9C%D0%B5%D0%BB%D0%B5%D0%BD%D0%BA%D0%B8&obl=36"
+  },
+  "stations": [
+    {
+      "id": "melenki-36-radio-rossii-15372",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 92700
+    },
+    {
+      "id": "melenki-36-novoe-radio-16094",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 100300
+    }
+  ]
+}

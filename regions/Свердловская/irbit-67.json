@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "irbit-67",
+    "name": "Ирбит"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%98%D1%80%D0%B1%D0%B8%D1%82&obl=67"
+  },
+  "stations": [
+    {
+      "id": "irbit-67-kanal-voskresenie-15570",
+      "name": "Канал Воскресение",
+      "band": "FM",
+      "frequencyKhz": 96700
+    },
+    {
+      "id": "irbit-67-marusya-fm-16997",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 100000
+    },
+    {
+      "id": "irbit-67-retro-fm-8583",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 101700
+    },
+    {
+      "id": "irbit-67-avtoradio-8829",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 102700
+    },
+    {
+      "id": "irbit-67-radio-dacha-11913",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 103300
+    },
+    {
+      "id": "irbit-67-evropa-13582",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 103900
+    },
+    {
+      "id": "irbit-67-pi-fm-13634",
+      "name": "Пи FM",
+      "band": "FM",
+      "frequencyKhz": 104800
+    },
+    {
+      "id": "irbit-67-volna-fm-15650",
+      "name": "Волна FM",
+      "band": "FM",
+      "frequencyKhz": 105200
+    },
+    {
+      "id": "irbit-67-radio-rossii-5594",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 105900
+    },
+    {
+      "id": "irbit-67-radio-skit-5598",
+      "name": "Радио Скит",
+      "band": "FM",
+      "frequencyKhz": 107500
+    }
+  ]
+}

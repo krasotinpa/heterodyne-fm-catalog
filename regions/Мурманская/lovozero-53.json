@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "lovozero-53",
+    "name": "Ловозеро"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9B%D0%BE%D0%B2%D0%BE%D0%B7%D0%B5%D1%80%D0%BE&obl=53"
+  },
+  "stations": [
+    {
+      "id": "lovozero-53-radio-rossii-508",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102100
+    },
+    {
+      "id": "lovozero-53-retro-fm-12344",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 104000
+    }
+  ]
+}

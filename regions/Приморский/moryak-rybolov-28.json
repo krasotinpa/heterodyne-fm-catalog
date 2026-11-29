@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "moryak-rybolov-28",
+    "name": "Моряк-Рыболов"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9C%D0%BE%D1%80%D1%8F%D0%BA-%D0%A0%D1%8B%D0%B1%D0%BE%D0%BB%D0%BE%D0%B2&obl=28"
+  },
+  "stations": [
+    {
+      "id": "moryak-rybolov-28-radio-rossii-14841",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102500
+    }
+  ]
+}

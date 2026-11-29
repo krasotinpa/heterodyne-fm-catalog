@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "chekhov-52",
+    "name": "Чехов"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A7%D0%B5%D1%85%D0%BE%D0%B2&obl=52"
+  },
+  "stations": [
+    {
+      "id": "chekhov-52-love-radio-9991",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 92200
+    },
+    {
+      "id": "chekhov-52-radio-kometa-11130",
+      "name": "Радио Комета",
+      "band": "FM",
+      "frequencyKhz": 92600
+    },
+    {
+      "id": "chekhov-52-radio-dacha-14187",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 94200
+    }
+  ]
+}

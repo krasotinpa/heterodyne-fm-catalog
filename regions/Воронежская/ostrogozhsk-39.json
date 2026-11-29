@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "ostrogozhsk-39",
+    "name": "Острогожск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9E%D1%81%D1%82%D1%80%D0%BE%D0%B3%D0%BE%D0%B6%D1%81%D0%BA&obl=39"
+  },
+  "stations": [
+    {
+      "id": "ostrogozhsk-39-radio-rossii-15265",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 100100
+    },
+    {
+      "id": "ostrogozhsk-39-evropa-2397",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 102600
+    },
+    {
+      "id": "ostrogozhsk-39-nashe-radio-12312",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 103300
+    },
+    {
+      "id": "ostrogozhsk-39-marusya-fm-2398",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 104100
+    },
+    {
+      "id": "ostrogozhsk-39-dorozhnoe-radio-2399",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 105600
+    },
+    {
+      "id": "ostrogozhsk-39-love-radio-11594",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 106700
+    },
+    {
+      "id": "ostrogozhsk-39-kanal-melodiya-voronezh-5488",
+      "name": "Канал Мелодия - Воронеж",
+      "band": "FM",
+      "frequencyKhz": 107700
+    }
+  ]
+}

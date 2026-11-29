@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "yugorenok-14",
+    "name": "Югоренок"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%AE%D0%B3%D0%BE%D1%80%D0%B5%D0%BD%D0%BE%D0%BA&obl=14"
+  },
+  "stations": [
+    {
+      "id": "yugorenok-14-radio-sakha-11001",
+      "name": "Радио Саха",
+      "band": "FM",
+      "frequencyKhz": 101100
+    }
+  ]
+}

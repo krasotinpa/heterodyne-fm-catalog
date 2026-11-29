@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "yagodnoe-51",
+    "name": "Ягодное"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%AF%D0%B3%D0%BE%D0%B4%D0%BD%D0%BE%D0%B5&obl=51"
+  },
+  "stations": [
+    {
+      "id": "yagodnoe-51-radio-rossii-14947",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 100800
+    },
+    {
+      "id": "yagodnoe-51-radio-kolyma-8648",
+      "name": "Радио Колыма",
+      "band": "FM",
+      "frequencyKhz": 102000
+    }
+  ]
+}

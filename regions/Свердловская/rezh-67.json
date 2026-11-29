@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "rezh-67",
+    "name": "Реж"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A0%D0%B5%D0%B6&obl=67"
+  },
+  "stations": [
+    {
+      "id": "rezh-67-volna-fm-8834",
+      "name": "Волна FM",
+      "band": "FM",
+      "frequencyKhz": 88100
+    },
+    {
+      "id": "rezh-67-novoe-radio-15953",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 91700
+    },
+    {
+      "id": "rezh-67-kanal-voskresenie-16238",
+      "name": "Канал Воскресение",
+      "band": "FM",
+      "frequencyKhz": 93100
+    },
+    {
+      "id": "rezh-67-russkoe-radio-5567",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 102300
+    },
+    {
+      "id": "rezh-67-rezh-radio-5571",
+      "name": "Реж радио",
+      "band": "FM",
+      "frequencyKhz": 102800
+    },
+    {
+      "id": "rezh-67-avtoradio-8068",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 103400
+    },
+    {
+      "id": "rezh-67-radio-dacha-9444",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 105400
+    },
+    {
+      "id": "rezh-67-radio-rossii-14742",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 107200
+    },
+    {
+      "id": "rezh-67-dzhem-fm-14634",
+      "name": "Джем FM",
+      "band": "FM",
+      "frequencyKhz": 107800
+    }
+  ]
+}

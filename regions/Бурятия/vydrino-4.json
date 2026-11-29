@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "vydrino-4",
+    "name": "Выдрино"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%92%D1%8B%D0%B4%D1%80%D0%B8%D0%BD%D0%BE&obl=4"
+  },
+  "stations": [
+    {
+      "id": "vydrino-4-radio-rossii-7704",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 101000
+    }
+  ]
+}

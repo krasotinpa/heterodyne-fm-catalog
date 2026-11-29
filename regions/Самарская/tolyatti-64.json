@@ -1,0 +1,194 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "tolyatti-64",
+    "name": "Тольятти"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A2%D0%BE%D0%BB%D1%8C%D1%8F%D1%82%D1%82%D0%B8&obl=64"
+  },
+  "stations": [
+    {
+      "id": "tolyatti-64-vesti-fm-3214",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 87500
+    },
+    {
+      "id": "tolyatti-64-russkoe-radio-3289",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 88000
+    },
+    {
+      "id": "tolyatti-64-nrj-3290",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 88400
+    },
+    {
+      "id": "tolyatti-64-radio-rossii-14078",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 88900
+    },
+    {
+      "id": "tolyatti-64-retro-fm-3291",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 90400
+    },
+    {
+      "id": "tolyatti-64-mayak-12516",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 90800
+    },
+    {
+      "id": "tolyatti-64-evropa-3292",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 91300
+    },
+    {
+      "id": "tolyatti-64-radio-450-11654",
+      "name": "Радио 450",
+      "band": "FM",
+      "frequencyKhz": 91900
+    },
+    {
+      "id": "tolyatti-64-radio-iskatel-13462",
+      "name": "Радио Искатель",
+      "band": "FM",
+      "frequencyKhz": 92700
+    },
+    {
+      "id": "tolyatti-64-radio-7-12754",
+      "name": "Радио 7",
+      "band": "FM",
+      "frequencyKhz": 94000
+    },
+    {
+      "id": "tolyatti-64-radio-vera-15064",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 94900
+    },
+    {
+      "id": "tolyatti-64-studio-21-3293",
+      "name": "Studio 21",
+      "band": "FM",
+      "frequencyKhz": 95500
+    },
+    {
+      "id": "tolyatti-64-serebryanyy-dozhd-3294",
+      "name": "Серебряный дождь",
+      "band": "FM",
+      "frequencyKhz": 96000
+    },
+    {
+      "id": "tolyatti-64-nashe-radio-3295",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 96600
+    },
+    {
+      "id": "tolyatti-64-detskoe-radio-13463",
+      "name": "Детское радио",
+      "band": "FM",
+      "frequencyKhz": 97000
+    },
+    {
+      "id": "tolyatti-64-radio-mir-3296",
+      "name": "Радио Мир",
+      "band": "FM",
+      "frequencyKhz": 98900
+    },
+    {
+      "id": "tolyatti-64-dorozhnoe-radio-3297",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 99400
+    },
+    {
+      "id": "tolyatti-64-love-radio-3298",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 100100
+    },
+    {
+      "id": "tolyatti-64-radio-gordost-13659",
+      "name": "Радио Гордость",
+      "band": "FM",
+      "frequencyKhz": 100500
+    },
+    {
+      "id": "tolyatti-64-marusya-fm-3299",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 101200
+    },
+    {
+      "id": "tolyatti-64-radio-avgust-3301",
+      "name": "Радио Август",
+      "band": "FM",
+      "frequencyKhz": 102300
+    },
+    {
+      "id": "tolyatti-64-radio-vanya-3302",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 102700
+    },
+    {
+      "id": "tolyatti-64-dfm-3303",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 103200
+    },
+    {
+      "id": "tolyatti-64-radio-rekord-3304",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 104000
+    },
+    {
+      "id": "tolyatti-64-radio-dacha-3305",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 105200
+    },
+    {
+      "id": "tolyatti-64-yumor-fm-3306",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 105700
+    },
+    {
+      "id": "tolyatti-64-novoe-radio-3307",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 106400
+    },
+    {
+      "id": "tolyatti-64-radio-omega-3308",
+      "name": "Радио Омега",
+      "band": "FM",
+      "frequencyKhz": 106900
+    },
+    {
+      "id": "tolyatti-64-kalina-krasnaya-3309",
+      "name": "Калина красная",
+      "band": "FM",
+      "frequencyKhz": 107400
+    },
+    {
+      "id": "tolyatti-64-radio-monte-karlo-3310",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 107900
+    }
+  ]
+}

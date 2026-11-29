@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kovrov-36",
+    "name": "Ковров"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%BE%D0%B2%D1%80%D0%BE%D0%B2&obl=36"
+  },
+  "stations": [
+    {
+      "id": "kovrov-36-radio-rossii-14007",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 98300
+    },
+    {
+      "id": "kovrov-36-novoe-radio-1138",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 100500
+    },
+    {
+      "id": "kovrov-36-mayak-1139",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 101000
+    },
+    {
+      "id": "kovrov-36-vesti-fm-15715",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 102200
+    },
+    {
+      "id": "kovrov-36-avtoradio-1140",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 102700
+    },
+    {
+      "id": "kovrov-36-evropa-1141",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 103200
+    },
+    {
+      "id": "kovrov-36-radio-vanya-1142",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 103700
+    },
+    {
+      "id": "kovrov-36-retro-fm-1143",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 104100
+    },
+    {
+      "id": "kovrov-36-radio-rekord-5458",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 104500
+    },
+    {
+      "id": "kovrov-36-dfm-1144",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 105100
+    },
+    {
+      "id": "kovrov-36-nrj-1145",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 105500
+    },
+    {
+      "id": "kovrov-36-radio-7-1146",
+      "name": "Радио 7",
+      "band": "FM",
+      "frequencyKhz": 106100
+    },
+    {
+      "id": "kovrov-36-dorozhnoe-radio-1147",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 106500
+    },
+    {
+      "id": "kovrov-36-russkoe-radio-1148",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 107500
+    }
+  ]
+}

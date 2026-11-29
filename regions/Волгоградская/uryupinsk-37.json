@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "uryupinsk-37",
+    "name": "Урюпинск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A3%D1%80%D1%8E%D0%BF%D0%B8%D0%BD%D1%81%D0%BA&obl=37"
+  },
+  "stations": [
+    {
+      "id": "uryupinsk-37-marusya-fm-9867",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 87700
+    },
+    {
+      "id": "uryupinsk-37-dfm-16882",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 88400
+    },
+    {
+      "id": "uryupinsk-37-radio-dacha-17290",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 89000
+    },
+    {
+      "id": "uryupinsk-37-radio-vanya-16386",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 90300
+    },
+    {
+      "id": "uryupinsk-37-yumor-fm-11521",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 94200
+    },
+    {
+      "id": "uryupinsk-37-rfm-16764",
+      "name": "RFM",
+      "band": "FM",
+      "frequencyKhz": 94800
+    },
+    {
+      "id": "uryupinsk-37-novaya-volna-17062",
+      "name": "Новая волна",
+      "band": "FM",
+      "frequencyKhz": 97900
+    },
+    {
+      "id": "uryupinsk-37-radio-rus-16521",
+      "name": "Радио Русь",
+      "band": "FM",
+      "frequencyKhz": 98400
+    },
+    {
+      "id": "uryupinsk-37-evropa-17045",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 99700
+    },
+    {
+      "id": "uryupinsk-37-radio-avantazh-3485",
+      "name": "Радио Авантаж",
+      "band": "FM",
+      "frequencyKhz": 100200
+    },
+    {
+      "id": "uryupinsk-37-retro-fm-3486",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 100600
+    },
+    {
+      "id": "uryupinsk-37-dorozhnoe-radio-3490",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 101100
+    },
+    {
+      "id": "uryupinsk-37-russkoe-radio-3487",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 102100
+    },
+    {
+      "id": "uryupinsk-37-radio-rossii-3491",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103400
+    },
+    {
+      "id": "uryupinsk-37-yumor-fm-14656",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 106400
+    },
+    {
+      "id": "uryupinsk-37-avtoradio-15974",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 107300
+    },
+    {
+      "id": "uryupinsk-37-uryupinsk-fm-3488",
+      "name": "Урюпинск FM",
+      "band": "FM",
+      "frequencyKhz": 107800
+    }
+  ]
+}

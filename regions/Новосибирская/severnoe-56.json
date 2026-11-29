@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "severnoe-56",
+    "name": "Северное"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%BE%D0%B5&obl=56"
+  },
+  "stations": [
+    {
+      "id": "severnoe-56-radio-rossii-8743",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 101200
+    }
+  ]
+}

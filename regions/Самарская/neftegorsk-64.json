@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "neftegorsk-64",
+    "name": "Нефтегорск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9D%D0%B5%D1%84%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%81%D0%BA&obl=64"
+  },
+  "stations": [
+    {
+      "id": "neftegorsk-64-strim-fm-16814",
+      "name": "Стрим FM",
+      "band": "FM",
+      "frequencyKhz": 90300
+    },
+    {
+      "id": "neftegorsk-64-radio-450-11794",
+      "name": "Радио 450",
+      "band": "FM",
+      "frequencyKhz": 104500
+    },
+    {
+      "id": "neftegorsk-64-radio-rossii-12593",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 105200
+    },
+    {
+      "id": "neftegorsk-64-radio-dacha-3250",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 107800
+    }
+  ]
+}

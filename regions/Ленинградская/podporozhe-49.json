@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "podporozhe-49",
+    "name": "Подпорожье"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9F%D0%BE%D0%B4%D0%BF%D0%BE%D1%80%D0%BE%D0%B6%D1%8C%D0%B5&obl=49"
+  },
+  "stations": [
+    {
+      "id": "podporozhe-49-russkoe-radio-16561",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 101200
+    },
+    {
+      "id": "podporozhe-49-dorozhnoe-radio-779",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 102900
+    }
+  ]
+}

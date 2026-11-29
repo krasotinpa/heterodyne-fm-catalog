@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "val-66",
+    "name": "Вал"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%92%D0%B0%D0%BB&obl=66"
+  },
+  "stations": [
+    {
+      "id": "val-66-radio-rossii-14328",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 100300
+    },
+    {
+      "id": "val-66-radio-astv-15917",
+      "name": "Радио АСТВ",
+      "band": "FM",
+      "frequencyKhz": 102500
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "makarov-66",
+    "name": "Макаров"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%BE%D0%B2&obl=66"
+  },
+  "stations": [
+    {
+      "id": "makarov-66-radio-rossii-8505",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102200
+    },
+    {
+      "id": "makarov-66-radio-astv-13327",
+      "name": "Радио АСТВ",
+      "band": "FM",
+      "frequencyKhz": 105500
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kropotkin-25",
+    "name": "Кропоткин"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D1%80%D0%BE%D0%BF%D0%BE%D1%82%D0%BA%D0%B8%D0%BD&obl=25"
+  },
+  "stations": [
+    {
+      "id": "kropotkin-25-retro-fm-15134",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 87500
+    },
+    {
+      "id": "kropotkin-25-tnt-music-radio-14582",
+      "name": "ТНТ Music Radio",
+      "band": "FM",
+      "frequencyKhz": 88200
+    },
+    {
+      "id": "kropotkin-25-radio-kavkaz-khit-4278",
+      "name": "Радио Кавказ Хит",
+      "band": "FM",
+      "frequencyKhz": 91100
+    },
+    {
+      "id": "kropotkin-25-radio-rodniki-4279",
+      "name": "Радио Родники",
+      "band": "FM",
+      "frequencyKhz": 91500
+    },
+    {
+      "id": "kropotkin-25-russkoe-radio-4280",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 92300
+    },
+    {
+      "id": "kropotkin-25-radio-monte-karlo-11132",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 92700
+    },
+    {
+      "id": "kropotkin-25-novoe-radio-12612",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 93100
+    },
+    {
+      "id": "kropotkin-25-radio-russkiy-khit-14364",
+      "name": "Радио Русский хит",
+      "band": "FM",
+      "frequencyKhz": 93700
+    },
+    {
+      "id": "kropotkin-25-kazak-fm-11846",
+      "name": "Казак FM",
+      "band": "FM",
+      "frequencyKhz": 94200
+    },
+    {
+      "id": "kropotkin-25-dfm-4704",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 95400
+    },
+    {
+      "id": "kropotkin-25-radio-dlya-dvoikh-4281",
+      "name": "Радио Для двоих",
+      "band": "FM",
+      "frequencyKhz": 95900
+    },
+    {
+      "id": "kropotkin-25-marusya-fm-4282",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 96400
+    },
+    {
+      "id": "kropotkin-25-nrj-11123",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 96800
+    },
+    {
+      "id": "kropotkin-25-yumor-fm-11545",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 97400
+    },
+    {
+      "id": "kropotkin-25-evropa-6732",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 97900
+    },
+    {
+      "id": "kropotkin-25-radio-rekord-4284",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 98900
+    },
+    {
+      "id": "kropotkin-25-rok-n-roll-fm-4285",
+      "name": "Рок-н-Ролл FM",
+      "band": "FM",
+      "frequencyKhz": 99400
+    },
+    {
+      "id": "kropotkin-25-radio-shanson-4286",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 100000
+    },
+    {
+      "id": "kropotkin-25-relaks-fm-4287",
+      "name": "Релакс FM",
+      "band": "FM",
+      "frequencyKhz": 101300
+    },
+    {
+      "id": "kropotkin-25-radio-rossii-15360",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102000
+    },
+    {
+      "id": "kropotkin-25-kazak-fm-4288",
+      "name": "Казак FM",
+      "band": "FM",
+      "frequencyKhz": 103800
+    },
+    {
+      "id": "kropotkin-25-comedy-radio-4289",
+      "name": "Comedy Radio",
+      "band": "FM",
+      "frequencyKhz": 104900
+    },
+    {
+      "id": "kropotkin-25-avtoradio-4290",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 106700
+    }
+  ]
+}

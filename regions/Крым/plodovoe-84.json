@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "plodovoe-84",
+    "name": "Плодовое"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9F%D0%BB%D0%BE%D0%B4%D0%BE%D0%B2%D0%BE%D0%B5&obl=84"
+  },
+  "stations": [
+    {
+      "id": "plodovoe-84-radio-more-14415",
+      "name": "Радио Море",
+      "band": "FM",
+      "frequencyKhz": 87800
+    },
+    {
+      "id": "plodovoe-84-radio-krym-14416",
+      "name": "Радио Крым",
+      "band": "FM",
+      "frequencyKhz": 89000
+    },
+    {
+      "id": "plodovoe-84-vatan-sedasy-16717",
+      "name": "Ватан седасы",
+      "band": "FM",
+      "frequencyKhz": 95000
+    }
+  ]
+}

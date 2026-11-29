@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "adamovka-58",
+    "name": "Адамовка"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%90%D0%B4%D0%B0%D0%BC%D0%BE%D0%B2%D0%BA%D0%B0&obl=58"
+  },
+  "stations": [
+    {
+      "id": "adamovka-58-radio-rossii-15381",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103900
+    },
+    {
+      "id": "adamovka-58-dorozhnoe-radio-11937",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 104800
+    }
+  ]
+}

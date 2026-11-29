@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "sortavala-10",
+    "name": "Сортавала"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D0%BE%D1%80%D1%82%D0%B0%D0%B2%D0%B0%D0%BB%D0%B0&obl=10"
+  },
+  "stations": [
+    {
+      "id": "sortavala-10-evropa-473",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 100300
+    },
+    {
+      "id": "sortavala-10-russkoe-radio-472",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 100800
+    },
+    {
+      "id": "sortavala-10-retro-fm-11122",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 101900
+    },
+    {
+      "id": "sortavala-10-radio-rossii-13957",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 105600
+    },
+    {
+      "id": "sortavala-10-avtoradio-13758",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 106600
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "ozyorsk-75",
+    "name": "Озёрск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9E%D0%B7%D1%91%D1%80%D1%81%D0%BA&obl=75"
+  },
+  "stations": [
+    {
+      "id": "ozyorsk-75-radio-rossii-15724",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 89100
+    },
+    {
+      "id": "ozyorsk-75-love-radio-12073",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 92800
+    },
+    {
+      "id": "ozyorsk-75-serebryanyy-dozhd-12074",
+      "name": "Серебряный дождь",
+      "band": "FM",
+      "frequencyKhz": 95400
+    },
+    {
+      "id": "ozyorsk-75-radio-olimp-5864",
+      "name": "Радио Олимп",
+      "band": "FM",
+      "frequencyKhz": 96200
+    },
+    {
+      "id": "ozyorsk-75-intervolna-11848",
+      "name": "Интерволна",
+      "band": "FM",
+      "frequencyKhz": 97000
+    },
+    {
+      "id": "ozyorsk-75-retro-fm-5924",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 101400
+    },
+    {
+      "id": "ozyorsk-75-radio-dacha-5866",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 101900
+    },
+    {
+      "id": "ozyorsk-75-avtoradio-5925",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 103100
+    },
+    {
+      "id": "ozyorsk-75-evropa-5926",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 103900
+    },
+    {
+      "id": "ozyorsk-75-radio-kontinental-5867",
+      "name": "Радио Континенталь",
+      "band": "FM",
+      "frequencyKhz": 104400
+    },
+    {
+      "id": "ozyorsk-75-nrj-5927",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 105200
+    },
+    {
+      "id": "ozyorsk-75-yumor-fm-5928",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 105600
+    },
+    {
+      "id": "ozyorsk-75-russkoe-radio-5929",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 107900
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "muzhi-83",
+    "name": "Мужи"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9C%D1%83%D0%B6%D0%B8&obl=83"
+  },
+  "stations": [
+    {
+      "id": "muzhi-83-like-fm-16425",
+      "name": "Like FM",
+      "band": "FM",
+      "frequencyKhz": 99000
+    },
+    {
+      "id": "muzhi-83-radio-rossii-14809",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102200
+    },
+    {
+      "id": "muzhi-83-avtoradio-12809",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 103400
+    }
+  ]
+}

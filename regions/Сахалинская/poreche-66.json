@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "poreche-66",
+    "name": "Поречье"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9F%D0%BE%D1%80%D0%B5%D1%87%D1%8C%D0%B5&obl=66"
+  },
+  "stations": [
+    {
+      "id": "poreche-66-radio-astv-15909",
+      "name": "Радио АСТВ",
+      "band": "FM",
+      "frequencyKhz": 100500
+    },
+    {
+      "id": "poreche-66-radio-astv-15920",
+      "name": "Радио АСТВ",
+      "band": "FM",
+      "frequencyKhz": 102800
+    }
+  ]
+}

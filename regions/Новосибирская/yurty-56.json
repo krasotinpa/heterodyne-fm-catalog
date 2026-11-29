@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "yurty-56",
+    "name": "Юрты"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%AE%D1%80%D1%82%D1%8B&obl=56"
+  },
+  "stations": [
+    {
+      "id": "yurty-56-radio-rossii-14873",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102200
+    }
+  ]
+}

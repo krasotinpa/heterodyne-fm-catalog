@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "ust-barguzin-4",
+    "name": "Усть-Баргузин"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A3%D1%81%D1%82%D1%8C-%D0%91%D0%B0%D1%80%D0%B3%D1%83%D0%B7%D0%B8%D0%BD&obl=4"
+  },
+  "stations": [
+    {
+      "id": "ust-barguzin-4-radio-rossii-12919",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 101100
+    },
+    {
+      "id": "ust-barguzin-4-radio-sibir-13366",
+      "name": "Радио Сибирь",
+      "band": "FM",
+      "frequencyKhz": 103000
+    }
+  ]
+}

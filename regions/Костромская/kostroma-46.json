@@ -1,0 +1,158 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kostroma-46",
+    "name": "Кострома"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%BC%D0%B0&obl=46"
+  },
+  "stations": [
+    {
+      "id": "kostroma-46-novoe-radio-16756",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 87500
+    },
+    {
+      "id": "kostroma-46-radio-dlya-dvoikh-16001",
+      "name": "Радио Для двоих",
+      "band": "FM",
+      "frequencyKhz": 88400
+    },
+    {
+      "id": "kostroma-46-like-fm-16002",
+      "name": "Like FM",
+      "band": "FM",
+      "frequencyKhz": 89700
+    },
+    {
+      "id": "kostroma-46-vesti-fm-16056",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 90100
+    },
+    {
+      "id": "kostroma-46-kostroma-fm-14018",
+      "name": "Кострома FM",
+      "band": "FM",
+      "frequencyKhz": 90600
+    },
+    {
+      "id": "kostroma-46-radio-vanya-12111",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 91000
+    },
+    {
+      "id": "kostroma-46-radio-rossii-13298",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 91600
+    },
+    {
+      "id": "kostroma-46-radio-vera-14019",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 92000
+    },
+    {
+      "id": "kostroma-46-radio-kp-16757",
+      "name": "Радио КП",
+      "band": "FM",
+      "frequencyKhz": 94300
+    },
+    {
+      "id": "kostroma-46-marusya-fm-13512",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 95600
+    },
+    {
+      "id": "kostroma-46-nashe-radio-13513",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 96000
+    },
+    {
+      "id": "kostroma-46-radio-gordost-13667",
+      "name": "Радио Гордость",
+      "band": "FM",
+      "frequencyKhz": 98500
+    },
+    {
+      "id": "kostroma-46-nrj-12112",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 98900
+    },
+    {
+      "id": "kostroma-46-yumor-fm-11114",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 99300
+    },
+    {
+      "id": "kostroma-46-evropa-1053",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 100300
+    },
+    {
+      "id": "kostroma-46-mayak-1054",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 100900
+    },
+    {
+      "id": "kostroma-46-retro-fm-1055",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 101400
+    },
+    {
+      "id": "kostroma-46-pi-fm-1056",
+      "name": "Пи FM",
+      "band": "FM",
+      "frequencyKhz": 103100
+    },
+    {
+      "id": "kostroma-46-khit-fm-1057",
+      "name": "Хит FM",
+      "band": "FM",
+      "frequencyKhz": 104000
+    },
+    {
+      "id": "kostroma-46-russkoe-radio-1058",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 104800
+    },
+    {
+      "id": "kostroma-46-love-radio-1059",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 105300
+    },
+    {
+      "id": "kostroma-46-radio-7-1060",
+      "name": "Радио 7",
+      "band": "FM",
+      "frequencyKhz": 105800
+    },
+    {
+      "id": "kostroma-46-dorozhnoe-radio-1061",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 106200
+    },
+    {
+      "id": "kostroma-46-avtoradio-1062",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 107400
+    }
+  ]
+}

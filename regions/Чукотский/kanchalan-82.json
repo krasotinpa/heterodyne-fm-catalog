@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kanchalan-82",
+    "name": "Канчалан"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%B0%D0%BD%D1%87%D0%B0%D0%BB%D0%B0%D0%BD&obl=82"
+  },
+  "stations": [
+    {
+      "id": "kanchalan-82-radio-rossii-14814",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 100500
+    },
+    {
+      "id": "kanchalan-82-radio-purga-13342",
+      "name": "Радио Пурга",
+      "band": "FM",
+      "frequencyKhz": 101600
+    }
+  ]
+}

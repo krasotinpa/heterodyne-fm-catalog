@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "verkhoture-67",
+    "name": "Верхотурье"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%92%D0%B5%D1%80%D1%85%D0%BE%D1%82%D1%83%D1%80%D1%8C%D0%B5&obl=67"
+  },
+  "stations": [
+    {
+      "id": "verkhoture-67-radio-rossii-14717",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102000
+    },
+    {
+      "id": "verkhoture-67-kanal-voskresenie-15566",
+      "name": "Канал Воскресение",
+      "band": "FM",
+      "frequencyKhz": 104000
+    }
+  ]
+}

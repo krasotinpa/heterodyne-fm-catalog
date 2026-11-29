@@ -1,0 +1,140 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "syktyvkar-11",
+    "name": "Сыктывкар"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D1%8B%D0%BA%D1%82%D1%8B%D0%B2%D0%BA%D0%B0%D1%80&obl=11"
+  },
+  "stations": [
+    {
+      "id": "syktyvkar-11-vesti-fm-15282",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 88300
+    },
+    {
+      "id": "syktyvkar-11-radio-shanson-14678",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 90400
+    },
+    {
+      "id": "syktyvkar-11-mayak-13116",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 90800
+    },
+    {
+      "id": "syktyvkar-11-radio-rossii-13047",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 91600
+    },
+    {
+      "id": "syktyvkar-11-detskoe-radio-16071",
+      "name": "Детское радио",
+      "band": "FM",
+      "frequencyKhz": 92000
+    },
+    {
+      "id": "syktyvkar-11-pi-fm-14679",
+      "name": "Пи FM",
+      "band": "FM",
+      "frequencyKhz": 95700
+    },
+    {
+      "id": "syktyvkar-11-radio-dacha-13481",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 98900
+    },
+    {
+      "id": "syktyvkar-11-radio-zvezda-11727",
+      "name": "Радио Звезда",
+      "band": "FM",
+      "frequencyKhz": 99300
+    },
+    {
+      "id": "syktyvkar-11-yumor-fm-16072",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 99900
+    },
+    {
+      "id": "syktyvkar-11-evropa-2616",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 100300
+    },
+    {
+      "id": "syktyvkar-11-comedy-radio-12282",
+      "name": "Comedy Radio",
+      "band": "FM",
+      "frequencyKhz": 100800
+    },
+    {
+      "id": "syktyvkar-11-novoe-radio-2617",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 101300
+    },
+    {
+      "id": "syktyvkar-11-avtoradio-2618",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 101800
+    },
+    {
+      "id": "syktyvkar-11-love-radio-2619",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 102300
+    },
+    {
+      "id": "syktyvkar-11-khit-fm-2620",
+      "name": "Хит FM",
+      "band": "FM",
+      "frequencyKhz": 102700
+    },
+    {
+      "id": "syktyvkar-11-dfm-11728",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 103200
+    },
+    {
+      "id": "syktyvkar-11-retro-fm-2621",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 103800
+    },
+    {
+      "id": "syktyvkar-11-radio-rekord-12283",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 104200
+    },
+    {
+      "id": "syktyvkar-11-dorozhnoe-radio-2622",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 104800
+    },
+    {
+      "id": "syktyvkar-11-russkoe-radio-2623",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 105200
+    },
+    {
+      "id": "syktyvkar-11-radio-mir-10278",
+      "name": "Радио Мир",
+      "band": "FM",
+      "frequencyKhz": 105600
+    }
+  ]
+}

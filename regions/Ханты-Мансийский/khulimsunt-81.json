@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "khulimsunt-81",
+    "name": "Хулимсунт"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A5%D1%83%D0%BB%D0%B8%D0%BC%D1%81%D1%83%D0%BD%D1%82&obl=81"
+  },
+  "stations": [
+    {
+      "id": "khulimsunt-81-radio-yugra-9213",
+      "name": "Радио Югра",
+      "band": "FM",
+      "frequencyKhz": 101900
+    },
+    {
+      "id": "khulimsunt-81-nord-fm-9132",
+      "name": "Норд FM",
+      "band": "FM",
+      "frequencyKhz": 102800
+    }
+  ]
+}

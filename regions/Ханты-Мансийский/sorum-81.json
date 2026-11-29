@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "sorum-81",
+    "name": "Сорум"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D0%BE%D1%80%D1%83%D0%BC&obl=81"
+  },
+  "stations": [
+    {
+      "id": "sorum-81-nord-fm-9113",
+      "name": "Норд FM",
+      "band": "FM",
+      "frequencyKhz": 102200
+    },
+    {
+      "id": "sorum-81-radio-yugra-9112",
+      "name": "Радио Югра",
+      "band": "FM",
+      "frequencyKhz": 103800
+    }
+  ]
+}

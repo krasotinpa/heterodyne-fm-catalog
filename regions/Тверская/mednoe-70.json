@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "mednoe-70",
+    "name": "Медное"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9C%D0%B5%D0%B4%D0%BD%D0%BE%D0%B5&obl=70"
+  },
+  "stations": [
+    {
+      "id": "mednoe-70-radio-vera-940",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 107900
+    }
+  ]
+}

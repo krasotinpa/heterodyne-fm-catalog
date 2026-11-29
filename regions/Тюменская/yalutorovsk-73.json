@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "yalutorovsk-73",
+    "name": "Ялуторовск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%AF%D0%BB%D1%83%D1%82%D0%BE%D1%80%D0%BE%D0%B2%D1%81%D0%BA&obl=73"
+  },
+  "stations": [
+    {
+      "id": "yalutorovsk-73-radio-rodnykh-dorog-15443",
+      "name": "Радио Родных дорог",
+      "band": "FM",
+      "frequencyKhz": 88500
+    },
+    {
+      "id": "yalutorovsk-73-retro-fm-15998",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 89000
+    },
+    {
+      "id": "yalutorovsk-73-evropa-12331",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 91400
+    },
+    {
+      "id": "yalutorovsk-73-love-radio-16317",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 92200
+    },
+    {
+      "id": "yalutorovsk-73-yumor-fm-16853",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 93900
+    },
+    {
+      "id": "yalutorovsk-73-semyorka-16800",
+      "name": "Семёрка",
+      "band": "FM",
+      "frequencyKhz": 95400
+    },
+    {
+      "id": "yalutorovsk-73-radio-rekord-6184",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 100300
+    },
+    {
+      "id": "yalutorovsk-73-marusya-fm-6185",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 101500
+    },
+    {
+      "id": "yalutorovsk-73-russkoe-radio-6181",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 104800
+    },
+    {
+      "id": "yalutorovsk-73-radio-dacha-6186",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 105900
+    },
+    {
+      "id": "yalutorovsk-73-radio-kunel-6188",
+      "name": "Радио Кунел",
+      "band": "FM",
+      "frequencyKhz": 107800
+    }
+  ]
+}

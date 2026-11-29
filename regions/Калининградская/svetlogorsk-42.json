@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "svetlogorsk-42",
+    "name": "Светлогорск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D0%B2%D0%B5%D1%82%D0%BB%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA&obl=42"
+  },
+  "stations": [
+    {
+      "id": "svetlogorsk-42-love-radio-16816",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 88100
+    },
+    {
+      "id": "svetlogorsk-42-dorozhnoe-radio-2446",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 107600
+    }
+  ]
+}

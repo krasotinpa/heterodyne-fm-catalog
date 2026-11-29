@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "okhotsk-30",
+    "name": "Охотск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9E%D1%85%D0%BE%D1%82%D1%81%D0%BA&obl=30"
+  },
+  "stations": [
+    {
+      "id": "okhotsk-30-radio-rossii-14307",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 101900
+    },
+    {
+      "id": "okhotsk-30-vostok-rossii-15853",
+      "name": "Восток России",
+      "band": "FM",
+      "frequencyKhz": 102900
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "norilsk-26",
+    "name": "Норильск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9D%D0%BE%D1%80%D0%B8%D0%BB%D1%8C%D1%81%D0%BA&obl=26"
+  },
+  "stations": [
+    {
+      "id": "norilsk-26-mayak-11639",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 87500
+    },
+    {
+      "id": "norilsk-26-radio-rossii-14006",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 87900
+    },
+    {
+      "id": "norilsk-26-radio-monte-karlo-16932",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 88700
+    },
+    {
+      "id": "norilsk-26-pi-fm-16933",
+      "name": "Пи FM",
+      "band": "FM",
+      "frequencyKhz": 89100
+    },
+    {
+      "id": "norilsk-26-vesti-fm-14696",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 90300
+    },
+    {
+      "id": "norilsk-26-nashe-radio-8800",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 91100
+    },
+    {
+      "id": "norilsk-26-novoe-radio-14642",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 91500
+    },
+    {
+      "id": "norilsk-26-khit-fm-7335",
+      "name": "Хит FM",
+      "band": "FM",
+      "frequencyKhz": 101000
+    },
+    {
+      "id": "norilsk-26-radio-rossii-7336",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 101400
+    },
+    {
+      "id": "norilsk-26-love-radio-7337",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 102000
+    },
+    {
+      "id": "norilsk-26-dorozhnoe-radio-7338",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 102500
+    },
+    {
+      "id": "norilsk-26-marusya-fm-7340",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 103500
+    },
+    {
+      "id": "norilsk-26-russkoe-radio-7341",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 104000
+    },
+    {
+      "id": "norilsk-26-radio-iskatel-12555",
+      "name": "Радио Искатель",
+      "band": "FM",
+      "frequencyKhz": 104500
+    },
+    {
+      "id": "norilsk-26-evropa-7342",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 105000
+    },
+    {
+      "id": "norilsk-26-nrj-11453",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 105700
+    },
+    {
+      "id": "norilsk-26-avtoradio-7344",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 106000
+    },
+    {
+      "id": "norilsk-26-radio-dacha-11640",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 106500
+    },
+    {
+      "id": "norilsk-26-radio-shanson-7345",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 107000
+    },
+    {
+      "id": "norilsk-26-radio-vera-14641",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 107400
+    },
+    {
+      "id": "norilsk-26-retro-fm-11046",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 107800
+    }
+  ]
+}

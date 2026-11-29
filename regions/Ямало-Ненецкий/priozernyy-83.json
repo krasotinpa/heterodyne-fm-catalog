@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "priozernyy-83",
+    "name": "Приозерный"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9F%D1%80%D0%B8%D0%BE%D0%B7%D0%B5%D1%80%D0%BD%D1%8B%D0%B9&obl=83"
+  },
+  "stations": [
+    {
+      "id": "priozernyy-83-radio-nadyma-9370",
+      "name": "Радио Надыма",
+      "band": "FM",
+      "frequencyKhz": 101500
+    },
+    {
+      "id": "priozernyy-83-nord-fm-9426",
+      "name": "Норд FM",
+      "band": "FM",
+      "frequencyKhz": 102300
+    }
+  ]
+}

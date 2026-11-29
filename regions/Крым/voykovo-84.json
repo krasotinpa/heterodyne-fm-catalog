@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "voykovo-84",
+    "name": "Войково"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%92%D0%BE%D0%B9%D0%BA%D0%BE%D0%B2%D0%BE&obl=84"
+  },
+  "stations": [
+    {
+      "id": "voykovo-84-radio-more-15863",
+      "name": "Радио Море",
+      "band": "FM",
+      "frequencyKhz": 89100
+    },
+    {
+      "id": "voykovo-84-radio-krym-15745",
+      "name": "Радио Крым",
+      "band": "FM",
+      "frequencyKhz": 99300
+    }
+  ]
+}

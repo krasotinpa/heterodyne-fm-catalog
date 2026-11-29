@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "cheremshan-16",
+    "name": "Черемшан"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A7%D0%B5%D1%80%D0%B5%D0%BC%D1%88%D0%B0%D0%BD&obl=16"
+  },
+  "stations": [
+    {
+      "id": "cheremshan-16-radio-rossii-13317",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102900
+    },
+    {
+      "id": "cheremshan-16-radio-bolgar-3199",
+      "name": "Радио Болгар",
+      "band": "FM",
+      "frequencyKhz": 107700
+    }
+  ]
+}

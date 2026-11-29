@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kizilyurt-5",
+    "name": "Кизилюрт"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%B8%D0%B7%D0%B8%D0%BB%D1%8E%D1%80%D1%82&obl=5"
+  },
+  "stations": [
+    {
+      "id": "kizilyurt-5-radio-stolitsa-4632",
+      "name": "Радио Столица",
+      "band": "FM",
+      "frequencyKhz": 100500
+    },
+    {
+      "id": "kizilyurt-5-radio-priboy-4634",
+      "name": "Радио Прибой",
+      "band": "FM",
+      "frequencyKhz": 104500
+    },
+    {
+      "id": "kizilyurt-5-dialog-fm-11722",
+      "name": "Диалог FM",
+      "band": "FM",
+      "frequencyKhz": 105000
+    },
+    {
+      "id": "kizilyurt-5-radio-vatan-4635",
+      "name": "Радио Ватан",
+      "band": "FM",
+      "frequencyKhz": 106900
+    }
+  ]
+}

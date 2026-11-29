@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "khordogoy-14",
+    "name": "Хордогой"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A5%D0%BE%D1%80%D0%B4%D0%BE%D0%B3%D0%BE%D0%B9&obl=14"
+  },
+  "stations": [
+    {
+      "id": "khordogoy-14-radio-sakha-10791",
+      "name": "Радио Саха",
+      "band": "FM",
+      "frequencyKhz": 102600
+    }
+  ]
+}

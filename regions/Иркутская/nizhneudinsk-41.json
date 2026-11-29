@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "nizhneudinsk-41",
+    "name": "Нижнеудинск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9D%D0%B8%D0%B6%D0%BD%D0%B5%D1%83%D0%B4%D0%B8%D0%BD%D1%81%D0%BA&obl=41"
+  },
+  "stations": [
+    {
+      "id": "nizhneudinsk-41-dushevnoe-radio-13683",
+      "name": "Душевное радио",
+      "band": "FM",
+      "frequencyKhz": 87500
+    },
+    {
+      "id": "nizhneudinsk-41-nashe-radio-7472",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 101700
+    },
+    {
+      "id": "nizhneudinsk-41-radio-rossii-7473",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102200
+    },
+    {
+      "id": "nizhneudinsk-41-udachnoe-radio-9474",
+      "name": "Удачное радио",
+      "band": "FM",
+      "frequencyKhz": 102700
+    },
+    {
+      "id": "nizhneudinsk-41-udaloe-radio-7475",
+      "name": "Удалое радио",
+      "band": "FM",
+      "frequencyKhz": 104100
+    },
+    {
+      "id": "nizhneudinsk-41-radio-shanson-7476",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 104600
+    },
+    {
+      "id": "nizhneudinsk-41-otlichnoe-radio-12501",
+      "name": "Отличное радио",
+      "band": "FM",
+      "frequencyKhz": 105600
+    },
+    {
+      "id": "nizhneudinsk-41-radio-msm-7477",
+      "name": "Радио МСМ",
+      "band": "FM",
+      "frequencyKhz": 106000
+    }
+  ]
+}

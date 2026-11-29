@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "chishmy-3",
+    "name": "Чишмы"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A7%D0%B8%D1%88%D0%BC%D1%8B&obl=3"
+  },
+  "stations": [
+    {
+      "id": "chishmy-3-avtoradio-15744",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 89800
+    }
+  ]
+}

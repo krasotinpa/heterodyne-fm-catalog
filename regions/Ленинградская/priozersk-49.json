@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "priozersk-49",
+    "name": "Приозерск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9F%D1%80%D0%B8%D0%BE%D0%B7%D0%B5%D1%80%D1%81%D0%BA&obl=49"
+  },
+  "stations": [
+    {
+      "id": "priozersk-49-evropa-13286",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 101200
+    },
+    {
+      "id": "priozersk-49-radio-vanya-759",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 101700
+    },
+    {
+      "id": "priozersk-49-love-radio-7152",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 102900
+    },
+    {
+      "id": "priozersk-49-russkoe-radio-760",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 103600
+    },
+    {
+      "id": "priozersk-49-radio-rodnykh-dorog-14259",
+      "name": "Радио Родных дорог",
+      "band": "FM",
+      "frequencyKhz": 106200
+    },
+    {
+      "id": "priozersk-49-dorozhnoe-radio-766",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 107600
+    }
+  ]
+}

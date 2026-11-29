@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "mangut-23",
+    "name": "Мангут"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9C%D0%B0%D0%BD%D0%B3%D1%83%D1%82&obl=23"
+  },
+  "stations": [
+    {
+      "id": "mangut-23-radio-rossii-15496",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 104600
+    }
+  ]
+}

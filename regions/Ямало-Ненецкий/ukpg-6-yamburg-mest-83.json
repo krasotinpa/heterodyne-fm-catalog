@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "ukpg-6-yamburg-mest-83",
+    "name": "УКПГ-6 Ямбург мест"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A3%D0%9A%D0%9F%D0%93-6+%D0%AF%D0%BC%D0%B1%D1%83%D1%80%D0%B3+%D0%BC%D0%B5%D1%81%D1%82&obl=83"
+  },
+  "stations": [
+    {
+      "id": "ukpg-6-yamburg-mest-83-radio-sigma-11064",
+      "name": "Радио Сигма",
+      "band": "FM",
+      "frequencyKhz": 103300
+    }
+  ]
+}

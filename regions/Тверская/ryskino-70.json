@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "ryskino-70",
+    "name": "Рыскино"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A0%D1%8B%D1%81%D0%BA%D0%B8%D0%BD%D0%BE&obl=70"
+  },
+  "stations": [
+    {
+      "id": "ryskino-70-radio-avtodor-14235",
+      "name": "Радио Автодор",
+      "band": "FM",
+      "frequencyKhz": 90900
+    }
+  ]
+}

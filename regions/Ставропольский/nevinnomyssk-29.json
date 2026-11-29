@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "nevinnomyssk-29",
+    "name": "Невинномысск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9D%D0%B5%D0%B2%D0%B8%D0%BD%D0%BD%D0%BE%D0%BC%D1%8B%D1%81%D1%81%D0%BA&obl=29"
+  },
+  "stations": [
+    {
+      "id": "nevinnomyssk-29-vesti-fm-15871",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 88100
+    },
+    {
+      "id": "nevinnomyssk-29-khit-fm-8037",
+      "name": "Хит FM",
+      "band": "FM",
+      "frequencyKhz": 93400
+    },
+    {
+      "id": "nevinnomyssk-29-marusya-fm-4793",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 93800
+    },
+    {
+      "id": "nevinnomyssk-29-radio-vera-4794",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 94200
+    },
+    {
+      "id": "nevinnomyssk-29-novoe-radio-4795",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 94600
+    },
+    {
+      "id": "nevinnomyssk-29-dorozhnoe-radio-4796",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 95400
+    },
+    {
+      "id": "nevinnomyssk-29-dfm-4797",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 95900
+    },
+    {
+      "id": "nevinnomyssk-29-n-studio-4798",
+      "name": "Н-Студио",
+      "band": "FM",
+      "frequencyKhz": 96800
+    },
+    {
+      "id": "nevinnomyssk-29-svoyo-fm-14130",
+      "name": "Своё FM",
+      "band": "FM",
+      "frequencyKhz": 97000
+    },
+    {
+      "id": "nevinnomyssk-29-radio-mir-4800",
+      "name": "Радио Мир",
+      "band": "FM",
+      "frequencyKhz": 97800
+    },
+    {
+      "id": "nevinnomyssk-29-mayak-4801",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 98300
+    },
+    {
+      "id": "nevinnomyssk-29-love-radio-4803",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 100200
+    },
+    {
+      "id": "nevinnomyssk-29-vizavi-fm-4804",
+      "name": "Визави FM",
+      "band": "FM",
+      "frequencyKhz": 102200
+    },
+    {
+      "id": "nevinnomyssk-29-retro-fm-4805",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 103900
+    },
+    {
+      "id": "nevinnomyssk-29-radio-tm-26-15733",
+      "name": "Радио ТМ-26",
+      "band": "FM",
+      "frequencyKhz": 107800
+    }
+  ]
+}

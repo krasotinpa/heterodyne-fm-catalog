@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "ust-nera-14",
+    "name": "Усть-Нера"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A3%D1%81%D1%82%D1%8C-%D0%9D%D0%B5%D1%80%D0%B0&obl=14"
+  },
+  "stations": [
+    {
+      "id": "ust-nera-14-nera-layf-16692",
+      "name": "Нера Лайф",
+      "band": "FM",
+      "frequencyKhz": 100100
+    },
+    {
+      "id": "ust-nera-14-radio-sakha-10899",
+      "name": "Радио Саха",
+      "band": "FM",
+      "frequencyKhz": 102400
+    }
+  ]
+}

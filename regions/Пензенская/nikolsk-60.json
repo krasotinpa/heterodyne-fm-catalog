@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "nikolsk-60",
+    "name": "Никольск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D1%8C%D1%81%D0%BA&obl=60"
+  },
+  "stations": [
+    {
+      "id": "nikolsk-60-novoe-radio-15907",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 103500
+    },
+    {
+      "id": "nikolsk-60-radio-dacha-1840",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 106100
+    },
+    {
+      "id": "nikolsk-60-radio-rossii-1841",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 107300
+    }
+  ]
+}

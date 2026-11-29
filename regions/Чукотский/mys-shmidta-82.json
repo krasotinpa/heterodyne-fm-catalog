@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "mys-shmidta-82",
+    "name": "Мыс Шмидта"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9C%D1%8B%D1%81+%D0%A8%D0%BC%D0%B8%D0%B4%D1%82%D0%B0&obl=82"
+  },
+  "stations": [
+    {
+      "id": "mys-shmidta-82-radio-purga-12773",
+      "name": "Радио Пурга",
+      "band": "FM",
+      "frequencyKhz": 101600
+    }
+  ]
+}

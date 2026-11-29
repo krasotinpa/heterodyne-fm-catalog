@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "teykovo-40",
+    "name": "Тейково"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A2%D0%B5%D0%B9%D0%BA%D0%BE%D0%B2%D0%BE&obl=40"
+  },
+  "stations": [
+    {
+      "id": "teykovo-40-radio-zvezda-1021",
+      "name": "Радио Звезда",
+      "band": "FM",
+      "frequencyKhz": 87500
+    },
+    {
+      "id": "teykovo-40-marusya-fm-16684",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 90700
+    }
+  ]
+}

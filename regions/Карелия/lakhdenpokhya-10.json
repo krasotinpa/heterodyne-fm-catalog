@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "lakhdenpokhya-10",
+    "name": "Лахденпохья"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9B%D0%B0%D1%85%D0%B4%D0%B5%D0%BD%D0%BF%D0%BE%D1%85%D1%8C%D1%8F&obl=10"
+  },
+  "stations": [
+    {
+      "id": "lakhdenpokhya-10-dorozhnoe-radio-456",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 104500
+    },
+    {
+      "id": "lakhdenpokhya-10-russkoe-radio-11426",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 105800
+    }
+  ]
+}

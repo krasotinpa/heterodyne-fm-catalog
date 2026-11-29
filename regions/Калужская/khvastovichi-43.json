@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "khvastovichi-43",
+    "name": "Хвастовичи"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A5%D0%B2%D0%B0%D1%81%D1%82%D0%BE%D0%B2%D0%B8%D1%87%D0%B8&obl=43"
+  },
+  "stations": [
+    {
+      "id": "khvastovichi-43-nika-fm-1358",
+      "name": "Ника FM",
+      "band": "FM",
+      "frequencyKhz": 105000
+    },
+    {
+      "id": "khvastovichi-43-radio-rossii-1439",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 105400
+    }
+  ]
+}

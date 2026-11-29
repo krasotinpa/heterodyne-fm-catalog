@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "shchelkino-84",
+    "name": "Щелкино"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A9%D0%B5%D0%BB%D0%BA%D0%B8%D0%BD%D0%BE&obl=84"
+  },
+  "stations": [
+    {
+      "id": "shchelkino-84-radio-more-14125",
+      "name": "Радио Море",
+      "band": "FM",
+      "frequencyKhz": 88000
+    },
+    {
+      "id": "shchelkino-84-radio-krym-14065",
+      "name": "Радио Крым",
+      "band": "FM",
+      "frequencyKhz": 89600
+    }
+  ]
+}

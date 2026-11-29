@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "buzdyak-3",
+    "name": "Буздяк"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D1%83%D0%B7%D0%B4%D1%8F%D0%BA&obl=3"
+  },
+  "stations": [
+    {
+      "id": "buzdyak-3-radio-yuldash-12369",
+      "name": "Радио Юлдаш",
+      "band": "FM",
+      "frequencyKhz": 100100
+    },
+    {
+      "id": "buzdyak-3-tatarskoe-radio-16330",
+      "name": "Татарское радио",
+      "band": "FM",
+      "frequencyKhz": 101100
+    },
+    {
+      "id": "buzdyak-3-avtoradio-15849",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 105400
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "tyukhtet-26",
+    "name": "Тюхтет"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A2%D1%8E%D1%85%D1%82%D0%B5%D1%82&obl=26"
+  },
+  "stations": [
+    {
+      "id": "tyukhtet-26-radio-rossii-14935",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102700
+    }
+  ]
+}

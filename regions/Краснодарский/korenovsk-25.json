@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "korenovsk-25",
+    "name": "Кореновск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%BE%D1%80%D0%B5%D0%BD%D0%BE%D0%B2%D1%81%D0%BA&obl=25"
+  },
+  "stations": [
+    {
+      "id": "korenovsk-25-korenovsk-fm-4361",
+      "name": "Кореновск ФМ",
+      "band": "FM",
+      "frequencyKhz": 87700
+    },
+    {
+      "id": "korenovsk-25-russkoe-radio-4362",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 88100
+    },
+    {
+      "id": "korenovsk-25-evropa-4363",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 88500
+    },
+    {
+      "id": "korenovsk-25-radio-monte-karlo-12514",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 89500
+    },
+    {
+      "id": "korenovsk-25-nrj-13467",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 90400
+    },
+    {
+      "id": "korenovsk-25-dorozhnoe-radio-14041",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 90800
+    },
+    {
+      "id": "korenovsk-25-retro-fm-16817",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 92800
+    },
+    {
+      "id": "korenovsk-25-kazak-fm-17281",
+      "name": "Казак FM",
+      "band": "FM",
+      "frequencyKhz": 93600
+    },
+    {
+      "id": "korenovsk-25-novoe-radio-12908",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 103800
+    },
+    {
+      "id": "korenovsk-25-khit-fm-12313",
+      "name": "Хит FM",
+      "band": "FM",
+      "frequencyKhz": 104900
+    },
+    {
+      "id": "korenovsk-25-comedy-radio-14204",
+      "name": "Comedy Radio",
+      "band": "FM",
+      "frequencyKhz": 105400
+    },
+    {
+      "id": "korenovsk-25-avtoradio-4360",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 106400
+    },
+    {
+      "id": "korenovsk-25-love-radio-4399",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 107500
+    }
+  ]
+}

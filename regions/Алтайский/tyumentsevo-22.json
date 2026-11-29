@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "tyumentsevo-22",
+    "name": "Тюменцево"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A2%D1%8E%D0%BC%D0%B5%D0%BD%D1%86%D0%B5%D0%B2%D0%BE&obl=22"
+  },
+  "stations": [
+    {
+      "id": "tyumentsevo-22-radio-rossii-13521",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 100700
+    },
+    {
+      "id": "tyumentsevo-22-militseyskaya-volna-14114",
+      "name": "Милицейская волна",
+      "band": "FM",
+      "frequencyKhz": 103100
+    }
+  ]
+}

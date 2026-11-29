@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kizner-18",
+    "name": "Кизнер"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%B8%D0%B7%D0%BD%D0%B5%D1%80&obl=18"
+  },
+  "stations": [
+    {
+      "id": "kizner-18-radio-rossii-15887",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 94300
+    },
+    {
+      "id": "kizner-18-russkoe-radio-12210",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 101400
+    },
+    {
+      "id": "kizner-18-moya-udmurtiya-3005",
+      "name": "Моя Удмуртия",
+      "band": "FM",
+      "frequencyKhz": 102900
+    },
+    {
+      "id": "kizner-18-khit-fm-16883",
+      "name": "Хит FM",
+      "band": "FM",
+      "frequencyKhz": 104700
+    }
+  ]
+}

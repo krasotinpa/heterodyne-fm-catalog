@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "shagonar-17",
+    "name": "Шагонар"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A8%D0%B0%D0%B3%D0%BE%D0%BD%D0%B0%D1%80&obl=17"
+  },
+  "stations": [
+    {
+      "id": "shagonar-17-radio-rossii-7174",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102200
+    },
+    {
+      "id": "shagonar-17-golos-azii-13832",
+      "name": "Голос Азии",
+      "band": "FM",
+      "frequencyKhz": 103700
+    }
+  ]
+}

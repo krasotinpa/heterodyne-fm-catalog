@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "sredniy-vasyugan-71",
+    "name": "Средний Васюган"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D1%80%D0%B5%D0%B4%D0%BD%D0%B8%D0%B9+%D0%92%D0%B0%D1%81%D1%8E%D0%B3%D0%B0%D0%BD&obl=71"
+  },
+  "stations": [
+    {
+      "id": "sredniy-vasyugan-71-radio-rossii-15482",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102400
+    }
+  ]
+}

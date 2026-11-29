@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "gornyy-81",
+    "name": "Горный"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%93%D0%BE%D1%80%D0%BD%D1%8B%D0%B9&obl=81"
+  },
+  "stations": [
+    {
+      "id": "gornyy-81-radio-yugra-9158",
+      "name": "Радио Югра",
+      "band": "FM",
+      "frequencyKhz": 100100
+    }
+  ]
+}

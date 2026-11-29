@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "pitkyaranta-10",
+    "name": "Питкяранта"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9F%D0%B8%D1%82%D0%BA%D1%8F%D1%80%D0%B0%D0%BD%D1%82%D0%B0&obl=10"
+  },
+  "stations": [
+    {
+      "id": "pitkyaranta-10-russkoe-radio-11411",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 103300
+    }
+  ]
+}

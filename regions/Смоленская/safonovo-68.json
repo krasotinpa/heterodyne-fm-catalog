@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "safonovo-68",
+    "name": "Сафоново"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D0%B0%D1%84%D0%BE%D0%BD%D0%BE%D0%B2%D0%BE&obl=68"
+  },
+  "stations": [
+    {
+      "id": "safonovo-68-radio-vanya-12175",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 88700
+    },
+    {
+      "id": "safonovo-68-evropa-10607",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 100900
+    },
+    {
+      "id": "safonovo-68-radio-infiniti-17069",
+      "name": "Радио Инфинити",
+      "band": "FM",
+      "frequencyKhz": 101800
+    },
+    {
+      "id": "safonovo-68-radio-dlya-dvoikh-305",
+      "name": "Радио Для двоих",
+      "band": "FM",
+      "frequencyKhz": 102500
+    },
+    {
+      "id": "safonovo-68-avtoradio-12013",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 104500
+    },
+    {
+      "id": "safonovo-68-radio-shanson-12099",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 105400
+    }
+  ]
+}

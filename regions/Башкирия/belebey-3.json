@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "belebey-3",
+    "name": "Белебей"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D0%B5%D0%BB%D0%B5%D0%B1%D0%B5%D0%B9&obl=3"
+  },
+  "stations": [
+    {
+      "id": "belebey-3-radio-iskatel-17140",
+      "name": "Радио Искатель",
+      "band": "FM",
+      "frequencyKhz": 88600
+    },
+    {
+      "id": "belebey-3-radio-shokolad-16998",
+      "name": "Радио Шоколад",
+      "band": "FM",
+      "frequencyKhz": 90900
+    },
+    {
+      "id": "belebey-3-dfm-13043",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 91300
+    },
+    {
+      "id": "belebey-3-dorozhnoe-radio-14498",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 95700
+    },
+    {
+      "id": "belebey-3-radio-rossii-14182",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 96200
+    },
+    {
+      "id": "belebey-3-l-radio-16740",
+      "name": "L-радио",
+      "band": "FM",
+      "frequencyKhz": 96800
+    },
+    {
+      "id": "belebey-3-radio-vanya-16999",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 97600
+    },
+    {
+      "id": "belebey-3-retro-fm-14499",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 98000
+    },
+    {
+      "id": "belebey-3-evropa-14500",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 98400
+    },
+    {
+      "id": "belebey-3-radio-dacha-5059",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 98900
+    },
+    {
+      "id": "belebey-3-russkoe-radio-5060",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 99300
+    },
+    {
+      "id": "belebey-3-biznes-fm-13321",
+      "name": "Бизнес FM",
+      "band": "FM",
+      "frequencyKhz": 100500
+    },
+    {
+      "id": "belebey-3-novoe-radio-5061",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 101500
+    },
+    {
+      "id": "belebey-3-love-radio-5062",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 102400
+    },
+    {
+      "id": "belebey-3-radio-ashkadar-5063",
+      "name": "Радио Ашкадар",
+      "band": "FM",
+      "frequencyKhz": 104200
+    },
+    {
+      "id": "belebey-3-radio-yuldash-5064",
+      "name": "Радио Юлдаш",
+      "band": "FM",
+      "frequencyKhz": 104700
+    },
+    {
+      "id": "belebey-3-avtoradio-5065",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 106600
+    },
+    {
+      "id": "belebey-3-sputnik-fm-5066",
+      "name": "Спутник FM",
+      "band": "FM",
+      "frequencyKhz": 107200
+    }
+  ]
+}

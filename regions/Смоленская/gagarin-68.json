@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "gagarin-68",
+    "name": "Гагарин"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%93%D0%B0%D0%B3%D0%B0%D1%80%D0%B8%D0%BD&obl=68"
+  },
+  "stations": [
+    {
+      "id": "gagarin-68-radio-vera-13318",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 95300
+    },
+    {
+      "id": "gagarin-68-radio-vanya-12121",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 98900
+    },
+    {
+      "id": "gagarin-68-radio-dacha-270",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 100400
+    },
+    {
+      "id": "gagarin-68-love-radio-271",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 101000
+    },
+    {
+      "id": "gagarin-68-radio-rossii-273",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103900
+    },
+    {
+      "id": "gagarin-68-radio-dlya-dvoikh-12185",
+      "name": "Радио Для двоих",
+      "band": "FM",
+      "frequencyKhz": 107500
+    }
+  ]
+}

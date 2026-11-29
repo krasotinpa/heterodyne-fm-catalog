@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "debyosy-18",
+    "name": "Дебёсы"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%94%D0%B5%D0%B1%D1%91%D1%81%D1%8B&obl=18"
+  },
+  "stations": [
+    {
+      "id": "debyosy-18-radio-rossii-2997",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 101000
+    },
+    {
+      "id": "debyosy-18-moya-udmurtiya-2998",
+      "name": "Моя Удмуртия",
+      "band": "FM",
+      "frequencyKhz": 101600
+    },
+    {
+      "id": "debyosy-18-russkoe-radio-12204",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 107100
+    }
+  ]
+}

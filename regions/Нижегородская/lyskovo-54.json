@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "lyskovo-54",
+    "name": "Лысково"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9B%D1%8B%D1%81%D0%BA%D0%BE%D0%B2%D0%BE&obl=54"
+  },
+  "stations": [
+    {
+      "id": "lyskovo-54-russkoe-radio-16599",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 91100
+    },
+    {
+      "id": "lyskovo-54-mariya-fm-12461",
+      "name": "Мария FM",
+      "band": "FM",
+      "frequencyKhz": 104700
+    }
+  ]
+}

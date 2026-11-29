@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "millerovo-62",
+    "name": "Миллерово"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9C%D0%B8%D0%BB%D0%BB%D0%B5%D1%80%D0%BE%D0%B2%D0%BE&obl=62"
+  },
+  "stations": [
+    {
+      "id": "millerovo-62-russkoe-radio-9608",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 88400
+    },
+    {
+      "id": "millerovo-62-evropa-16970",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 100300
+    },
+    {
+      "id": "millerovo-62-fm-na-donu-9504",
+      "name": "ФМ-на Дону",
+      "band": "FM",
+      "frequencyKhz": 102400
+    }
+  ]
+}

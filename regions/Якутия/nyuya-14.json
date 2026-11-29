@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "nyuya-14",
+    "name": "Нюя"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9D%D1%8E%D1%8F&obl=14"
+  },
+  "stations": [
+    {
+      "id": "nyuya-14-radio-sakha-10893",
+      "name": "Радио Саха",
+      "band": "FM",
+      "frequencyKhz": 102000
+    }
+  ]
+}

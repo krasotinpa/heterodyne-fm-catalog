@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "bay-khaak-17",
+    "name": "Бай-Хаак"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D0%B0%D0%B9-%D0%A5%D0%B0%D0%B0%D0%BA&obl=17"
+  },
+  "stations": [
+    {
+      "id": "bay-khaak-17-golos-azii-13835",
+      "name": "Голос Азии",
+      "band": "FM",
+      "frequencyKhz": 100000
+    }
+  ]
+}

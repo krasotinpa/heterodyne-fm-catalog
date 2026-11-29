@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "mezhozernyy-75",
+    "name": "Межозерный"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9C%D0%B5%D0%B6%D0%BE%D0%B7%D0%B5%D1%80%D0%BD%D1%8B%D0%B9&obl=75"
+  },
+  "stations": [
+    {
+      "id": "mezhozernyy-75-radio-rossii-14702",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 88800
+    }
+  ]
+}

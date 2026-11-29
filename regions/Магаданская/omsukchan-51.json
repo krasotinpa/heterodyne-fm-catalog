@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "omsukchan-51",
+    "name": "Омсукчан"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9E%D0%BC%D1%81%D1%83%D0%BA%D1%87%D0%B0%D0%BD&obl=51"
+  },
+  "stations": [
+    {
+      "id": "omsukchan-51-radio-kolyma-8641",
+      "name": "Радио Колыма",
+      "band": "FM",
+      "frequencyKhz": 102000
+    },
+    {
+      "id": "omsukchan-51-radio-rossii-14955",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 104000
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "birsk-3",
+    "name": "Бирск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D0%B8%D1%80%D1%81%D0%BA&obl=3"
+  },
+  "stations": [
+    {
+      "id": "birsk-3-comedy-radio-13136",
+      "name": "Comedy Radio",
+      "band": "FM",
+      "frequencyKhz": 87500
+    },
+    {
+      "id": "birsk-3-radio-ashkadar-10305",
+      "name": "Радио Ашкадар",
+      "band": "FM",
+      "frequencyKhz": 88500
+    },
+    {
+      "id": "birsk-3-avtoradio-16256",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 100000
+    },
+    {
+      "id": "birsk-3-radio-rossii-14183",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 101400
+    },
+    {
+      "id": "birsk-3-mayak-5208",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 101800
+    },
+    {
+      "id": "birsk-3-radio-bir-11040",
+      "name": "Радио Бирь",
+      "band": "FM",
+      "frequencyKhz": 102300
+    },
+    {
+      "id": "birsk-3-nrj-5158",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 102800
+    },
+    {
+      "id": "birsk-3-dorozhnoe-radio-5209",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 103900
+    },
+    {
+      "id": "birsk-3-evropa-5207",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 104800
+    },
+    {
+      "id": "birsk-3-radio-yuldash-5205",
+      "name": "Радио Юлдаш",
+      "band": "FM",
+      "frequencyKhz": 105300
+    },
+    {
+      "id": "birsk-3-radio-dacha-13038",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 105900
+    },
+    {
+      "id": "birsk-3-russkoe-radio-12260",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 106600
+    },
+    {
+      "id": "birsk-3-sputnik-fm-5206",
+      "name": "Спутник FM",
+      "band": "FM",
+      "frequencyKhz": 107300
+    }
+  ]
+}

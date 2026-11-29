@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "vyksa-54",
+    "name": "Выкса"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%92%D1%8B%D0%BA%D1%81%D0%B0&obl=54"
+  },
+  "stations": [
+    {
+      "id": "vyksa-54-evropa-13612",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 92100
+    },
+    {
+      "id": "vyksa-54-radio-monte-karlo-16959",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 93400
+    },
+    {
+      "id": "vyksa-54-pi-fm-16960",
+      "name": "Пи FM",
+      "band": "FM",
+      "frequencyKhz": 94000
+    },
+    {
+      "id": "vyksa-54-radio-shanson-16645",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 94400
+    },
+    {
+      "id": "vyksa-54-radio-rossii-16246",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 94800
+    },
+    {
+      "id": "vyksa-54-russkoe-radio-16655",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 95300
+    },
+    {
+      "id": "vyksa-54-radio-obraz-1700",
+      "name": "Радио Образ",
+      "band": "FM",
+      "frequencyKhz": 95800
+    },
+    {
+      "id": "vyksa-54-avtoradio-1699",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 96200
+    },
+    {
+      "id": "vyksa-54-radio-rodnykh-dorog-15137",
+      "name": "Радио Родных дорог",
+      "band": "FM",
+      "frequencyKhz": 96900
+    },
+    {
+      "id": "vyksa-54-mariya-fm-2840",
+      "name": "Мария FM",
+      "band": "FM",
+      "frequencyKhz": 97400
+    },
+    {
+      "id": "vyksa-54-radio-dacha-1701",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 99400
+    }
+  ]
+}

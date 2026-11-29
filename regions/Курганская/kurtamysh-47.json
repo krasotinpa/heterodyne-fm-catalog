@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kurtamysh-47",
+    "name": "Куртамыш"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D1%83%D1%80%D1%82%D0%B0%D0%BC%D1%8B%D1%88&obl=47"
+  },
+  "stations": [
+    {
+      "id": "kurtamysh-47-vashe-102-2-16084",
+      "name": "Ваше 102.2",
+      "band": "FM",
+      "frequencyKhz": 102200
+    }
+  ]
+}

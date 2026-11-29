@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "pokosnoe-41",
+    "name": "Покосное"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9F%D0%BE%D0%BA%D0%BE%D1%81%D0%BD%D0%BE%D0%B5&obl=41"
+  },
+  "stations": [
+    {
+      "id": "pokosnoe-41-radio-shanson-7557",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 104400
+    }
+  ]
+}

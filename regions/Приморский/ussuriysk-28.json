@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "ussuriysk-28",
+    "name": "Уссурийск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A3%D1%81%D1%81%D1%83%D1%80%D0%B8%D0%B9%D1%81%D0%BA&obl=28"
+  },
+  "stations": [
+    {
+      "id": "ussuriysk-28-zhara-fm-8409",
+      "name": "Жара FM",
+      "band": "FM",
+      "frequencyKhz": 87500
+    },
+    {
+      "id": "ussuriysk-28-dorozhnoe-radio-8410",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 88600
+    },
+    {
+      "id": "ussuriysk-28-dfm-8411",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 89100
+    },
+    {
+      "id": "ussuriysk-28-retro-fm-8412",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 89600
+    },
+    {
+      "id": "ussuriysk-28-primorskaya-volna-12491",
+      "name": "Приморская волна",
+      "band": "FM",
+      "frequencyKhz": 90000
+    },
+    {
+      "id": "ussuriysk-28-mayak-15106",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 92500
+    },
+    {
+      "id": "ussuriysk-28-25-region-14054",
+      "name": "25 регион",
+      "band": "FM",
+      "frequencyKhz": 96200
+    },
+    {
+      "id": "ussuriysk-28-nrj-16248",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 98100
+    },
+    {
+      "id": "ussuriysk-28-vesti-fm-15110",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 98800
+    },
+    {
+      "id": "ussuriysk-28-radio-kp-8413",
+      "name": "Радио КП",
+      "band": "FM",
+      "frequencyKhz": 99400
+    },
+    {
+      "id": "ussuriysk-28-avtoradio-8414",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 100100
+    },
+    {
+      "id": "ussuriysk-28-evropa-8415",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 100700
+    },
+    {
+      "id": "ussuriysk-28-radio-dacha-11770",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 101900
+    },
+    {
+      "id": "ussuriysk-28-radio-monte-karlo-8417",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 102300
+    },
+    {
+      "id": "ussuriysk-28-vladivostok-fm-8418",
+      "name": "Владивосток FM",
+      "band": "FM",
+      "frequencyKhz": 104400
+    },
+    {
+      "id": "ussuriysk-28-russkoe-radio-8419",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 105500
+    },
+    {
+      "id": "ussuriysk-28-radio-rossii-8420",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 106000
+    },
+    {
+      "id": "ussuriysk-28-radio-maksimum-8421",
+      "name": "Радио Максимум",
+      "band": "FM",
+      "frequencyKhz": 106700
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "pravda-66",
+    "name": "Правда"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9F%D1%80%D0%B0%D0%B2%D0%B4%D0%B0&obl=66"
+  },
+  "stations": [
+    {
+      "id": "pravda-66-radio-astv-14941",
+      "name": "Радио АСТВ",
+      "band": "FM",
+      "frequencyKhz": 100300
+    },
+    {
+      "id": "pravda-66-radio-rossii-14213",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 101800
+    }
+  ]
+}

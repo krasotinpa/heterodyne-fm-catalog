@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "beloyarsk-83",
+    "name": "Белоярск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D0%B5%D0%BB%D0%BE%D1%8F%D1%80%D1%81%D0%BA&obl=83"
+  },
+  "stations": [
+    {
+      "id": "beloyarsk-83-avtoradio-12892",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 100200
+    }
+  ]
+}

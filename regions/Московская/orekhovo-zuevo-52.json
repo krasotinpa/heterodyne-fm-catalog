@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "orekhovo-zuevo-52",
+    "name": "Орехово-Зуево"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9E%D1%80%D0%B5%D1%85%D0%BE%D0%B2%D0%BE-%D0%97%D1%83%D0%B5%D0%B2%D0%BE&obl=52"
+  },
+  "stations": [
+    {
+      "id": "orekhovo-zuevo-52-vesti-fm-12166",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 89300
+    },
+    {
+      "id": "orekhovo-zuevo-52-retro-fm-1573",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 90100
+    },
+    {
+      "id": "orekhovo-zuevo-52-evropa-1574",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 90500
+    },
+    {
+      "id": "orekhovo-zuevo-52-mayak-1581",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 92200
+    },
+    {
+      "id": "orekhovo-zuevo-52-like-fm-1575",
+      "name": "Like FM",
+      "band": "FM",
+      "frequencyKhz": 92600
+    },
+    {
+      "id": "orekhovo-zuevo-52-militseyskaya-volna-1576",
+      "name": "Милицейская волна",
+      "band": "FM",
+      "frequencyKhz": 93000
+    },
+    {
+      "id": "orekhovo-zuevo-52-love-radio-1577",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 93400
+    },
+    {
+      "id": "orekhovo-zuevo-52-marusya-fm-10026",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 93800
+    },
+    {
+      "id": "orekhovo-zuevo-52-nrj-9930",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 94200
+    },
+    {
+      "id": "orekhovo-zuevo-52-radio-dacha-9929",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 97800
+    },
+    {
+      "id": "orekhovo-zuevo-52-comedy-radio-13972",
+      "name": "Comedy Radio",
+      "band": "FM",
+      "frequencyKhz": 98600
+    },
+    {
+      "id": "orekhovo-zuevo-52-russkoe-radio-1578",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 99300
+    },
+    {
+      "id": "orekhovo-zuevo-52-radio-rossii-1579",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102100
+    },
+    {
+      "id": "orekhovo-zuevo-52-yumor-fm-9539",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 103200
+    },
+    {
+      "id": "orekhovo-zuevo-52-nashe-radio-1580",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 106800
+    },
+    {
+      "id": "orekhovo-zuevo-52-vesti-fm-16340",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 107600
+    }
+  ]
+}

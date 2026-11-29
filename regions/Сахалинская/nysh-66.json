@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "nysh-66",
+    "name": "Ныш"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9D%D1%8B%D1%88&obl=66"
+  },
+  "stations": [
+    {
+      "id": "nysh-66-radio-rossii-14326",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102000
+    },
+    {
+      "id": "nysh-66-radio-astv-15924",
+      "name": "Радио АСТВ",
+      "band": "FM",
+      "frequencyKhz": 103800
+    }
+  ]
+}

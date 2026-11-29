@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "sovetsk-42",
+    "name": "Советск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA&obl=42"
+  },
+  "stations": [
+    {
+      "id": "sovetsk-42-radio-rossii-15889",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 88600
+    },
+    {
+      "id": "sovetsk-42-radio-sputnik-11525",
+      "name": "Радио Спутник",
+      "band": "FM",
+      "frequencyKhz": 94700
+    },
+    {
+      "id": "sovetsk-42-dorozhnoe-radio-11667",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 95200
+    },
+    {
+      "id": "sovetsk-42-voltazh-fm-2462",
+      "name": "Вольтаж FM",
+      "band": "FM",
+      "frequencyKhz": 100000
+    },
+    {
+      "id": "sovetsk-42-baltik-plyus-9906",
+      "name": "Балтик плюс",
+      "band": "FM",
+      "frequencyKhz": 101200
+    },
+    {
+      "id": "sovetsk-42-radio-massiv-2464",
+      "name": "Радио Массив",
+      "band": "FM",
+      "frequencyKhz": 101900
+    },
+    {
+      "id": "sovetsk-42-radio-rodnykh-dorog-2465",
+      "name": "Радио Родных дорог",
+      "band": "FM",
+      "frequencyKhz": 103800
+    },
+    {
+      "id": "sovetsk-42-love-radio-2466",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 104400
+    },
+    {
+      "id": "sovetsk-42-avtoradio-2467",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 105000
+    },
+    {
+      "id": "sovetsk-42-radio-vera-2468",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 106900
+    }
+  ]
+}

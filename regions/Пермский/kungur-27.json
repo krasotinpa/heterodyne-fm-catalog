@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kungur-27",
+    "name": "Кунгур"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D1%83%D0%BD%D0%B3%D1%83%D1%80&obl=27"
+  },
+  "stations": [
+    {
+      "id": "kungur-27-radio-ermak-kungur-16574",
+      "name": "Радио Ермак Кунгур",
+      "band": "FM",
+      "frequencyKhz": 89100
+    },
+    {
+      "id": "kungur-27-nrj-12865",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 90400
+    },
+    {
+      "id": "kungur-27-radio-dacha-12483",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 91000
+    },
+    {
+      "id": "kungur-27-sol-fm-15686",
+      "name": "Соль FM",
+      "band": "FM",
+      "frequencyKhz": 91500
+    },
+    {
+      "id": "kungur-27-yumor-fm-15645",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 92000
+    },
+    {
+      "id": "kungur-27-dfm-16109",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 92500
+    },
+    {
+      "id": "kungur-27-radio-permyak-16763",
+      "name": "Радио Пермяк",
+      "band": "FM",
+      "frequencyKhz": 97200
+    },
+    {
+      "id": "kungur-27-retro-fm-15742",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 99100
+    },
+    {
+      "id": "kungur-27-pervoe-kungurskoe-radio-8041",
+      "name": "Первое Кунгурское радио",
+      "band": "FM",
+      "frequencyKhz": 100300
+    },
+    {
+      "id": "kungur-27-radio-rossii-15955",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 100900
+    },
+    {
+      "id": "kungur-27-comedy-radio-2860",
+      "name": "Comedy Radio",
+      "band": "FM",
+      "frequencyKhz": 101300
+    },
+    {
+      "id": "kungur-27-evropa-9987",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 101700
+    },
+    {
+      "id": "kungur-27-love-radio-7155",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 102300
+    },
+    {
+      "id": "kungur-27-novoe-radio-12159",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 103400
+    },
+    {
+      "id": "kungur-27-radio-khit-kungur-4953",
+      "name": "Радио Хит Кунгур",
+      "band": "FM",
+      "frequencyKhz": 103800
+    },
+    {
+      "id": "kungur-27-radio-shanson-14128",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 104500
+    },
+    {
+      "id": "kungur-27-marusya-fm-11971",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 106400
+    },
+    {
+      "id": "kungur-27-avtoradio-4955",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 107600
+    }
+  ]
+}

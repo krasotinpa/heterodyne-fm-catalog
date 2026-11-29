@@ -1,0 +1,146 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "buzuluk-58",
+    "name": "Бузулук"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D1%83%D0%B7%D1%83%D0%BB%D1%83%D0%BA&obl=58"
+  },
+  "stations": [
+    {
+      "id": "buzuluk-58-dfm-14039",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 95400
+    },
+    {
+      "id": "buzuluk-58-radio-russkiy-khit-13417",
+      "name": "Радио Русский хит",
+      "band": "FM",
+      "frequencyKhz": 95800
+    },
+    {
+      "id": "buzuluk-58-radio-rossii-15655",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 96900
+    },
+    {
+      "id": "buzuluk-58-avtoradio-11849",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 98400
+    },
+    {
+      "id": "buzuluk-58-radio-vanya-11736",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 98800
+    },
+    {
+      "id": "buzuluk-58-radio-rekord-11737",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 99200
+    },
+    {
+      "id": "buzuluk-58-evropa-5366",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 99600
+    },
+    {
+      "id": "buzuluk-58-maksima-fm-5367",
+      "name": "Максима FM",
+      "band": "FM",
+      "frequencyKhz": 100200
+    },
+    {
+      "id": "buzuluk-58-radio-monte-karlo-5368",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 100600
+    },
+    {
+      "id": "buzuluk-58-russkoe-radio-5369",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 101300
+    },
+    {
+      "id": "buzuluk-58-planeta-fm-5370",
+      "name": "Планета FM",
+      "band": "FM",
+      "frequencyKhz": 101800
+    },
+    {
+      "id": "buzuluk-58-love-radio-5371",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 102300
+    },
+    {
+      "id": "buzuluk-58-novoe-radio-12466",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 102700
+    },
+    {
+      "id": "buzuluk-58-nrj-5372",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 103300
+    },
+    {
+      "id": "buzuluk-58-yumor-fm-5373",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 103800
+    },
+    {
+      "id": "buzuluk-58-radio-shanson-5374",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 104400
+    },
+    {
+      "id": "buzuluk-58-radio-dacha-5375",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 104900
+    },
+    {
+      "id": "buzuluk-58-dorozhnoe-radio-11588",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 105500
+    },
+    {
+      "id": "buzuluk-58-comedy-radio-5377",
+      "name": "Comedy Radio",
+      "band": "FM",
+      "frequencyKhz": 106300
+    },
+    {
+      "id": "buzuluk-58-radio-iskatel-12542",
+      "name": "Радио Искатель",
+      "band": "FM",
+      "frequencyKhz": 106800
+    },
+    {
+      "id": "buzuluk-58-retro-fm-5378",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 107300
+    },
+    {
+      "id": "buzuluk-58-khit-fm-12637",
+      "name": "Хит FM",
+      "band": "FM",
+      "frequencyKhz": 107900
+    }
+  ]
+}

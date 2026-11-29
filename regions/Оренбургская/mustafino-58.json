@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "mustafino-58",
+    "name": "Мустафино"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9C%D1%83%D1%81%D1%82%D0%B0%D1%84%D0%B8%D0%BD%D0%BE&obl=58"
+  },
+  "stations": [
+    {
+      "id": "mustafino-58-dorozhnoe-radio-11783",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 103700
+    }
+  ]
+}

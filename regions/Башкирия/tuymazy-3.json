@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "tuymazy-3",
+    "name": "Туймазы"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A2%D1%83%D0%B9%D0%BC%D0%B0%D0%B7%D1%8B&obl=3"
+  },
+  "stations": [
+    {
+      "id": "tuymazy-3-dfm-12237",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 87500
+    },
+    {
+      "id": "tuymazy-3-radio-rossii-14153",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 87900
+    },
+    {
+      "id": "tuymazy-3-russkoe-radio-12238",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 88300
+    },
+    {
+      "id": "tuymazy-3-tatarskoe-radio-14074",
+      "name": "Татарское радио",
+      "band": "FM",
+      "frequencyKhz": 89300
+    },
+    {
+      "id": "tuymazy-3-avtoradio-12900",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 89700
+    },
+    {
+      "id": "tuymazy-3-dorozhnoe-radio-13747",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 90100
+    },
+    {
+      "id": "tuymazy-3-radio-tartip-14360",
+      "name": "Радио Тартип",
+      "band": "FM",
+      "frequencyKhz": 91900
+    },
+    {
+      "id": "tuymazy-3-radio-iskatel-17141",
+      "name": "Радио Искатель",
+      "band": "FM",
+      "frequencyKhz": 97300
+    },
+    {
+      "id": "tuymazy-3-radio-roksana-17109",
+      "name": "Радио Роксана",
+      "band": "FM",
+      "frequencyKhz": 98600
+    },
+    {
+      "id": "tuymazy-3-radio-ashkadar-5113",
+      "name": "Радио Ашкадар",
+      "band": "FM",
+      "frequencyKhz": 100800
+    },
+    {
+      "id": "tuymazy-3-retro-fm-5114",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 101300
+    },
+    {
+      "id": "tuymazy-3-radio-dacha-5115",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 104400
+    },
+    {
+      "id": "tuymazy-3-yumor-fm-14660",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 105100
+    },
+    {
+      "id": "tuymazy-3-biznes-fm-15939",
+      "name": "Бизнес FM",
+      "band": "FM",
+      "frequencyKhz": 107300
+    },
+    {
+      "id": "tuymazy-3-evropa-5116",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 107700
+    }
+  ]
+}

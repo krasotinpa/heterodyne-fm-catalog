@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "orlovskiy-62",
+    "name": "Орловский"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9E%D1%80%D0%BB%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9&obl=62"
+  },
+  "stations": [
+    {
+      "id": "orlovskiy-62-fm-na-donu-10023",
+      "name": "ФМ-на Дону",
+      "band": "FM",
+      "frequencyKhz": 103900
+    }
+  ]
+}

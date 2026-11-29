@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "buy-46",
+    "name": "Буй"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D1%83%D0%B9&obl=46"
+  },
+  "stations": [
+    {
+      "id": "buy-46-russkoe-radio-1082",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 100500
+    },
+    {
+      "id": "buy-46-radio-rossii-1083",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 101200
+    },
+    {
+      "id": "buy-46-retro-fm-6754",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 103900
+    },
+    {
+      "id": "buy-46-avtoradio-1086",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 105500
+    }
+  ]
+}

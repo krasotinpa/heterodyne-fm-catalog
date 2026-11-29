@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "bykovo-37",
+    "name": "Быково"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D1%8B%D0%BA%D0%BE%D0%B2%D0%BE&obl=37"
+  },
+  "stations": [
+    {
+      "id": "bykovo-37-belyy-lebed-3549",
+      "name": "Белый лебедь",
+      "band": "FM",
+      "frequencyKhz": 102400
+    }
+  ]
+}

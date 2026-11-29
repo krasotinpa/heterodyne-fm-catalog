@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "sernur-12",
+    "name": "Сернур"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D0%B5%D1%80%D0%BD%D1%83%D1%80&obl=12"
+  },
+  "stations": [
+    {
+      "id": "sernur-12-novoe-radio-17092",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 100000
+    },
+    {
+      "id": "sernur-12-radio-rossii-14671",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103400
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kargat-56",
+    "name": "Каргат"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%B0%D1%80%D0%B3%D0%B0%D1%82&obl=56"
+  },
+  "stations": [
+    {
+      "id": "kargat-56-radio-rossii-14886",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102900
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "nakhodka-28",
+    "name": "Находка"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9D%D0%B0%D1%85%D0%BE%D0%B4%D0%BA%D0%B0&obl=28"
+  },
+  "stations": [
+    {
+      "id": "nakhodka-28-primorskaya-volna-16700",
+      "name": "Приморская волна",
+      "band": "FM",
+      "frequencyKhz": 87600
+    },
+    {
+      "id": "nakhodka-28-mayak-15936",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 96800
+    },
+    {
+      "id": "nakhodka-28-vesti-fm-15937",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 98800
+    },
+    {
+      "id": "nakhodka-28-25-region-17105",
+      "name": "25 регион",
+      "band": "FM",
+      "frequencyKhz": 99800
+    },
+    {
+      "id": "nakhodka-28-vladivostok-fm-8391",
+      "name": "Владивосток FM",
+      "band": "FM",
+      "frequencyKhz": 100900
+    },
+    {
+      "id": "nakhodka-28-radio-rossii-12494",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 101400
+    },
+    {
+      "id": "nakhodka-28-evropa-8393",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 102400
+    },
+    {
+      "id": "nakhodka-28-avtoradio-8394",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 102900
+    },
+    {
+      "id": "nakhodka-28-novoe-radio-16836",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 103900
+    },
+    {
+      "id": "nakhodka-28-radio-svobodnaya-nakhodka-8397",
+      "name": "Радио Свободная Находка",
+      "band": "FM",
+      "frequencyKhz": 104500
+    },
+    {
+      "id": "nakhodka-28-russkoe-radio-8399",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 105500
+    },
+    {
+      "id": "nakhodka-28-radio-kp-8402",
+      "name": "Радио КП",
+      "band": "FM",
+      "frequencyKhz": 107200
+    },
+    {
+      "id": "nakhodka-28-dorozhnoe-radio-8403",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 107900
+    }
+  ]
+}

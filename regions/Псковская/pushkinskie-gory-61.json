@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "pushkinskie-gory-61",
+    "name": "Пушкинские Горы"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B5+%D0%93%D0%BE%D1%80%D1%8B&obl=61"
+  },
+  "stations": [
+    {
+      "id": "pushkinskie-gory-61-radio-rossii-186",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102800
+    },
+    {
+      "id": "pushkinskie-gory-61-dorozhnoe-radio-184",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 104400
+    }
+  ]
+}

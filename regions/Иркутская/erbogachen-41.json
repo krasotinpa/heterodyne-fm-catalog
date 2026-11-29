@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "erbogachen-41",
+    "name": "Ербогачен"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%95%D1%80%D0%B1%D0%BE%D0%B3%D0%B0%D1%87%D0%B5%D0%BD&obl=41"
+  },
+  "stations": [
+    {
+      "id": "erbogachen-41-radio-rossii-14980",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102000
+    }
+  ]
+}

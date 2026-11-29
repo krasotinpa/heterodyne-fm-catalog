@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "reydovo-66",
+    "name": "Рейдово"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A0%D0%B5%D0%B9%D0%B4%D0%BE%D0%B2%D0%BE&obl=66"
+  },
+  "stations": [
+    {
+      "id": "reydovo-66-radio-rossii-8524",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 101000
+    },
+    {
+      "id": "reydovo-66-radio-astv-15805",
+      "name": "Радио АСТВ",
+      "band": "FM",
+      "frequencyKhz": 103000
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "nozhay-yurt-20",
+    "name": "Ножай-Юрт"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9D%D0%BE%D0%B6%D0%B0%D0%B9-%D0%AE%D1%80%D1%82&obl=20"
+  },
+  "stations": [
+    {
+      "id": "nozhay-yurt-20-radio-rossii-4529",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 104300
+    },
+    {
+      "id": "nozhay-yurt-20-mayak-4557",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 107900
+    }
+  ]
+}

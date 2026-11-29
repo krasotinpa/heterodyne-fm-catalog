@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "leppyasilta-10",
+    "name": "Леппясилта"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9B%D0%B5%D0%BF%D0%BF%D1%8F%D1%81%D0%B8%D0%BB%D1%82%D0%B0&obl=10"
+  },
+  "stations": [
+    {
+      "id": "leppyasilta-10-dorozhnoe-radio-457",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 102600
+    }
+  ]
+}

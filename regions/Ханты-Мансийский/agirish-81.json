@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "agirish-81",
+    "name": "Агириш"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%90%D0%B3%D0%B8%D1%80%D0%B8%D1%88&obl=81"
+  },
+  "stations": [
+    {
+      "id": "agirish-81-radio-rossii-14805",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 100800
+    },
+    {
+      "id": "agirish-81-radio-yugra-9205",
+      "name": "Радио Югра",
+      "band": "FM",
+      "frequencyKhz": 103600
+    }
+  ]
+}

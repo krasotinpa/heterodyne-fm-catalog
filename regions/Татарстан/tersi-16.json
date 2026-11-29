@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "tersi-16",
+    "name": "Терси"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A2%D0%B5%D1%80%D1%81%D0%B8&obl=16"
+  },
+  "stations": [
+    {
+      "id": "tersi-16-radio-bolgar-3072",
+      "name": "Радио Болгар",
+      "band": "FM",
+      "frequencyKhz": 107900
+    }
+  ]
+}

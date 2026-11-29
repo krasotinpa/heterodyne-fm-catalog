@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "izobilnyy-29",
+    "name": "Изобильный"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%98%D0%B7%D0%BE%D0%B1%D0%B8%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9&obl=29"
+  },
+  "stations": [
+    {
+      "id": "izobilnyy-29-dorozhnoe-radio-16961",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 91700
+    },
+    {
+      "id": "izobilnyy-29-marusya-fm-16732",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 92400
+    },
+    {
+      "id": "izobilnyy-29-radio-vera-9495",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 94800
+    },
+    {
+      "id": "izobilnyy-29-novoe-radio-4821",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 97300
+    },
+    {
+      "id": "izobilnyy-29-khit-fm-4822",
+      "name": "Хит FM",
+      "band": "FM",
+      "frequencyKhz": 97700
+    },
+    {
+      "id": "izobilnyy-29-radio-dacha-4823",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 98200
+    },
+    {
+      "id": "izobilnyy-29-evropa-4824",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 99900
+    }
+  ]
+}

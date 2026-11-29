@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "liski-39",
+    "name": "Лиски"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9B%D0%B8%D1%81%D0%BA%D0%B8&obl=39"
+  },
+  "stations": [
+    {
+      "id": "liski-39-russkoe-radio-2391",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 87500
+    },
+    {
+      "id": "liski-39-evropa-2390",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 103600
+    },
+    {
+      "id": "liski-39-radio-vanya-2389",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 104600
+    },
+    {
+      "id": "liski-39-elit-fm-2392",
+      "name": "Элит FM",
+      "band": "FM",
+      "frequencyKhz": 105100
+    },
+    {
+      "id": "liski-39-marusya-fm-11752",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 105900
+    }
+  ]
+}

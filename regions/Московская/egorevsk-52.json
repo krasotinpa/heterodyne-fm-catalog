@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "egorevsk-52",
+    "name": "Егорьевск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%95%D0%B3%D0%BE%D1%80%D1%8C%D0%B5%D0%B2%D1%81%D0%BA&obl=52"
+  },
+  "stations": [
+    {
+      "id": "egorevsk-52-dorozhnoe-radio-1535",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 87700
+    },
+    {
+      "id": "egorevsk-52-nrj-1536",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 88500
+    },
+    {
+      "id": "egorevsk-52-yumor-fm-8302",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 89700
+    },
+    {
+      "id": "egorevsk-52-vesti-fm-15447",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 94600
+    },
+    {
+      "id": "egorevsk-52-radio-dacha-12572",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 95000
+    },
+    {
+      "id": "egorevsk-52-russkoe-radio-1537",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 95800
+    },
+    {
+      "id": "egorevsk-52-evropa-1538",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 96200
+    },
+    {
+      "id": "egorevsk-52-retro-fm-11039",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 96600
+    },
+    {
+      "id": "egorevsk-52-pi-fm-1539",
+      "name": "Пи FM",
+      "band": "FM",
+      "frequencyKhz": 100200
+    },
+    {
+      "id": "egorevsk-52-radio-rossii-16383",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103300
+    },
+    {
+      "id": "egorevsk-52-radio-rodnykh-dorog-14262",
+      "name": "Радио Родных дорог",
+      "band": "FM",
+      "frequencyKhz": 104400
+    }
+  ]
+}

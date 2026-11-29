@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "noyabrsk-83",
+    "name": "Ноябрьск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9D%D0%BE%D1%8F%D0%B1%D1%80%D1%8C%D1%81%D0%BA&obl=83"
+  },
+  "stations": [
+    {
+      "id": "noyabrsk-83-yamal-1-9931",
+      "name": "Ямал 1",
+      "band": "FM",
+      "frequencyKhz": 87900
+    },
+    {
+      "id": "noyabrsk-83-mayak-16235",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 89500
+    },
+    {
+      "id": "noyabrsk-83-radio-rossii-9332",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 101100
+    },
+    {
+      "id": "noyabrsk-83-russkoe-radio-9333",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 101600
+    },
+    {
+      "id": "noyabrsk-83-rock-fm-12187",
+      "name": "Rock FM",
+      "band": "FM",
+      "frequencyKhz": 102100
+    },
+    {
+      "id": "noyabrsk-83-radio-shanson-9335",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 102600
+    },
+    {
+      "id": "noyabrsk-83-radio-noyabrsk-9336",
+      "name": "Радио Ноябрьск",
+      "band": "FM",
+      "frequencyKhz": 103000
+    },
+    {
+      "id": "noyabrsk-83-radio-kp-12141",
+      "name": "Радио КП",
+      "band": "FM",
+      "frequencyKhz": 104000
+    },
+    {
+      "id": "noyabrsk-83-avtoradio-9339",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 104900
+    },
+    {
+      "id": "noyabrsk-83-dorozhnoe-radio-9340",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 105300
+    },
+    {
+      "id": "noyabrsk-83-vesti-fm-9341",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 105800
+    },
+    {
+      "id": "noyabrsk-83-nashe-radio-12233",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 106900
+    },
+    {
+      "id": "noyabrsk-83-dfm-10273",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 107800
+    }
+  ]
+}

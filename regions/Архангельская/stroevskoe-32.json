@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "stroevskoe-32",
+    "name": "Строевское"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D1%82%D1%80%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B5&obl=32"
+  },
+  "stations": [
+    {
+      "id": "stroevskoe-32-radio-rossii-15228",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103800
+    }
+  ]
+}

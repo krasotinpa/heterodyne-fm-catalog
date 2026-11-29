@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "budovo-70",
+    "name": "Будово"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D1%83%D0%B4%D0%BE%D0%B2%D0%BE&obl=70"
+  },
+  "stations": [
+    {
+      "id": "budovo-70-radio-avtodor-14232",
+      "name": "Радио Автодор",
+      "band": "FM",
+      "frequencyKhz": 90900
+    }
+  ]
+}

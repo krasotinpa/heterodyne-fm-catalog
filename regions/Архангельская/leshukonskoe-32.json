@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "leshukonskoe-32",
+    "name": "Лешуконское"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9B%D0%B5%D1%88%D1%83%D0%BA%D0%BE%D0%BD%D1%81%D0%BA%D0%BE%D0%B5&obl=32"
+  },
+  "stations": [
+    {
+      "id": "leshukonskoe-32-radio-rossii-15046",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102800
+    }
+  ]
+}

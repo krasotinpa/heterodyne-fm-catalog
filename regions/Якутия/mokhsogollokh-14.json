@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "mokhsogollokh-14",
+    "name": "Мохсоголлох"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9C%D0%BE%D1%85%D1%81%D0%BE%D0%B3%D0%BE%D0%BB%D0%BB%D0%BE%D1%85&obl=14"
+  },
+  "stations": [
+    {
+      "id": "mokhsogollokh-14-radio-sakha-12710",
+      "name": "Радио Саха",
+      "band": "FM",
+      "frequencyKhz": 100900
+    },
+    {
+      "id": "mokhsogollokh-14-avtoradio-10753",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 106800
+    }
+  ]
+}

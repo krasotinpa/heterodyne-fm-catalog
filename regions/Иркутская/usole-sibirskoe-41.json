@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "usole-sibirskoe-41",
+    "name": "Усолье-Сибирское"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A3%D1%81%D0%BE%D0%BB%D1%8C%D0%B5-%D0%A1%D0%B8%D0%B1%D0%B8%D1%80%D1%81%D0%BA%D0%BE%D0%B5&obl=41"
+  },
+  "stations": [
+    {
+      "id": "usole-sibirskoe-41-avtoradio-7492",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 100700
+    },
+    {
+      "id": "usole-sibirskoe-41-radio-rossii-7493",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 101900
+    },
+    {
+      "id": "usole-sibirskoe-41-radio-dacha-7494",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 102300
+    },
+    {
+      "id": "usole-sibirskoe-41-russkaya-volna-7496",
+      "name": "Русская волна",
+      "band": "FM",
+      "frequencyKhz": 104800
+    },
+    {
+      "id": "usole-sibirskoe-41-usole-fm-7497",
+      "name": "Усолье FM",
+      "band": "FM",
+      "frequencyKhz": 105300
+    },
+    {
+      "id": "usole-sibirskoe-41-nashe-radio-7498",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 105800
+    },
+    {
+      "id": "usole-sibirskoe-41-dorozhnoe-radio-7499",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 106200
+    },
+    {
+      "id": "usole-sibirskoe-41-radio-shanson-7500",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 107300
+    }
+  ]
+}

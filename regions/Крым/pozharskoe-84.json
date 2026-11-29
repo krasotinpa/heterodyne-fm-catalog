@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "pozharskoe-84",
+    "name": "Пожарское"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9F%D0%BE%D0%B6%D0%B0%D1%80%D1%81%D0%BA%D0%BE%D0%B5&obl=84"
+  },
+  "stations": [
+    {
+      "id": "pozharskoe-84-radio-krym-16491",
+      "name": "Радио Крым",
+      "band": "FM",
+      "frequencyKhz": 92700
+    },
+    {
+      "id": "pozharskoe-84-radio-more-16485",
+      "name": "Радио Море",
+      "band": "FM",
+      "frequencyKhz": 97900
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kaduy-38",
+    "name": "Кадуй"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%B0%D0%B4%D1%83%D0%B9&obl=38"
+  },
+  "stations": [
+    {
+      "id": "kaduy-38-radio-vanya-12963",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 105700
+    }
+  ]
+}

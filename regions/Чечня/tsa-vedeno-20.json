@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "tsa-vedeno-20",
+    "name": "Ца-Ведено"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A6%D0%B0-%D0%92%D0%B5%D0%B4%D0%B5%D0%BD%D0%BE&obl=20"
+  },
+  "stations": [
+    {
+      "id": "tsa-vedeno-20-mayak-4482",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 88300
+    },
+    {
+      "id": "tsa-vedeno-20-radio-rossii-4516",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103100
+    }
+  ]
+}

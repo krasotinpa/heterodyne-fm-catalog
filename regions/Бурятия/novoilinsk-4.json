@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "novoilinsk-4",
+    "name": "Новоильинск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9D%D0%BE%D0%B2%D0%BE%D0%B8%D0%BB%D1%8C%D0%B8%D0%BD%D1%81%D0%BA&obl=4"
+  },
+  "stations": [
+    {
+      "id": "novoilinsk-4-radio-rossii-7759",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 107100
+    }
+  ]
+}

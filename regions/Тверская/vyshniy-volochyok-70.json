@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "vyshniy-volochyok-70",
+    "name": "Вышний Волочёк"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%92%D1%8B%D1%88%D0%BD%D0%B8%D0%B9+%D0%92%D0%BE%D0%BB%D0%BE%D1%87%D1%91%D0%BA&obl=70"
+  },
+  "stations": [
+    {
+      "id": "vyshniy-volochyok-70-radio-rossii-9520",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 87500
+    },
+    {
+      "id": "vyshniy-volochyok-70-dfm-6326",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 88400
+    },
+    {
+      "id": "vyshniy-volochyok-70-radio-dlya-dvoikh-10595",
+      "name": "Радио Для двоих",
+      "band": "FM",
+      "frequencyKhz": 88800
+    },
+    {
+      "id": "vyshniy-volochyok-70-radio-zvezda-12870",
+      "name": "Радио Звезда",
+      "band": "FM",
+      "frequencyKhz": 89200
+    },
+    {
+      "id": "vyshniy-volochyok-70-radio-7-857",
+      "name": "Радио 7",
+      "band": "FM",
+      "frequencyKhz": 102000
+    },
+    {
+      "id": "vyshniy-volochyok-70-radio-rekord-858",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 102600
+    },
+    {
+      "id": "vyshniy-volochyok-70-avtoradio-9521",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 103200
+    },
+    {
+      "id": "vyshniy-volochyok-70-dorozhnoe-radio-859",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 103600
+    },
+    {
+      "id": "vyshniy-volochyok-70-radio-vera-860",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 104500
+    },
+    {
+      "id": "vyshniy-volochyok-70-radio-vanya-861",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 105100
+    },
+    {
+      "id": "vyshniy-volochyok-70-retro-fm-862",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 105700
+    },
+    {
+      "id": "vyshniy-volochyok-70-evropa-12930",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 106100
+    },
+    {
+      "id": "vyshniy-volochyok-70-love-radio-6325",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 107400
+    }
+  ]
+}

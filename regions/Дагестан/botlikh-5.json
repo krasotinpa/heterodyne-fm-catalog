@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "botlikh-5",
+    "name": "Ботлих"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D0%BE%D1%82%D0%BB%D0%B8%D1%85&obl=5"
+  },
+  "stations": [
+    {
+      "id": "botlikh-5-radio-priboy-4654",
+      "name": "Радио Прибой",
+      "band": "FM",
+      "frequencyKhz": 103000
+    }
+  ]
+}

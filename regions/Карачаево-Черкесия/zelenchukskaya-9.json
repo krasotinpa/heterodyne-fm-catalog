@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "zelenchukskaya-9",
+    "name": "Зеленчукская"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%97%D0%B5%D0%BB%D0%B5%D0%BD%D1%87%D1%83%D0%BA%D1%81%D0%BA%D0%B0%D1%8F&obl=9"
+  },
+  "stations": [
+    {
+      "id": "zelenchukskaya-9-radio-rossii-15117",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102800
+    }
+  ]
+}

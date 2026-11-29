@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "sol-iletsk-58",
+    "name": "Соль-Илецк"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D0%BE%D0%BB%D1%8C-%D0%98%D0%BB%D0%B5%D1%86%D0%BA&obl=58"
+  },
+  "stations": [
+    {
+      "id": "sol-iletsk-58-novoe-radio-13403",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 91600
+    },
+    {
+      "id": "sol-iletsk-58-nrj-13404",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 102700
+    },
+    {
+      "id": "sol-iletsk-58-dorozhnoe-radio-11958",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 105100
+    },
+    {
+      "id": "sol-iletsk-58-radio-rossii-15380",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 106000
+    },
+    {
+      "id": "sol-iletsk-58-evropa-11859",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 107000
+    },
+    {
+      "id": "sol-iletsk-58-radio-dacha-13402",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 107400
+    },
+    {
+      "id": "sol-iletsk-58-avtoradio-11968",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 107900
+    }
+  ]
+}

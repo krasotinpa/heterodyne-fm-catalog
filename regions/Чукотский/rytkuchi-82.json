@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "rytkuchi-82",
+    "name": "Рыткучи"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A0%D1%8B%D1%82%D0%BA%D1%83%D1%87%D0%B8&obl=82"
+  },
+  "stations": [
+    {
+      "id": "rytkuchi-82-radio-purga-12780",
+      "name": "Радио Пурга",
+      "band": "FM",
+      "frequencyKhz": 101600
+    },
+    {
+      "id": "rytkuchi-82-radio-rossii-14816",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102000
+    }
+  ]
+}

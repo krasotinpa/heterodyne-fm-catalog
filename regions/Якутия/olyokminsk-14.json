@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "olyokminsk-14",
+    "name": "Олёкминск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9E%D0%BB%D1%91%D0%BA%D0%BC%D0%B8%D0%BD%D1%81%D0%BA&obl=14"
+  },
+  "stations": [
+    {
+      "id": "olyokminsk-14-radio-sakha-10788",
+      "name": "Радио Саха",
+      "band": "FM",
+      "frequencyKhz": 102500
+    },
+    {
+      "id": "olyokminsk-14-radio-rossii-14756",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103700
+    }
+  ]
+}

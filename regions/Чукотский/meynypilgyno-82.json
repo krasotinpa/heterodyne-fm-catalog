@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "meynypilgyno-82",
+    "name": "Мейныпильгыно"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9C%D0%B5%D0%B9%D0%BD%D1%8B%D0%BF%D0%B8%D0%BB%D1%8C%D0%B3%D1%8B%D0%BD%D0%BE&obl=82"
+  },
+  "stations": [
+    {
+      "id": "meynypilgyno-82-radio-purga-13346",
+      "name": "Радио Пурга",
+      "band": "FM",
+      "frequencyKhz": 101600
+    },
+    {
+      "id": "meynypilgyno-82-radio-rossii-10499",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102700
+    }
+  ]
+}

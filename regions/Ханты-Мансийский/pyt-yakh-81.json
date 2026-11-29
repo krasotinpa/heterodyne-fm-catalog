@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "pyt-yakh-81",
+    "name": "Пыть-Ях"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9F%D1%8B%D1%82%D1%8C-%D0%AF%D1%85&obl=81"
+  },
+  "stations": [
+    {
+      "id": "pyt-yakh-81-radio-rossii-15343",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 89300
+    },
+    {
+      "id": "pyt-yakh-81-radio-shanson-17094",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 92400
+    },
+    {
+      "id": "pyt-yakh-81-radio-yugra-8980",
+      "name": "Радио Югра",
+      "band": "FM",
+      "frequencyKhz": 104500
+    },
+    {
+      "id": "pyt-yakh-81-love-radio-8981",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 105300
+    },
+    {
+      "id": "pyt-yakh-81-russkoe-radio-13311",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 107600
+    }
+  ]
+}

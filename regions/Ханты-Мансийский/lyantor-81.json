@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "lyantor-81",
+    "name": "Лянтор"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9B%D1%8F%D0%BD%D1%82%D0%BE%D1%80&obl=81"
+  },
+  "stations": [
+    {
+      "id": "lyantor-81-radio-star-plus-17043",
+      "name": "Радио Star Plus",
+      "band": "FM",
+      "frequencyKhz": 100400
+    },
+    {
+      "id": "lyantor-81-radio-yugra-8935",
+      "name": "Радио Югра",
+      "band": "FM",
+      "frequencyKhz": 101500
+    },
+    {
+      "id": "lyantor-81-russkoe-radio-13312",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 102200
+    },
+    {
+      "id": "lyantor-81-radio-shanson-8939",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 107500
+    }
+  ]
+}

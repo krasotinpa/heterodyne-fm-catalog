@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kuanda-23",
+    "name": "Куанда"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D1%83%D0%B0%D0%BD%D0%B4%D0%B0&obl=23"
+  },
+  "stations": [
+    {
+      "id": "kuanda-23-radio-rossii-15408",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102000
+    }
+  ]
+}

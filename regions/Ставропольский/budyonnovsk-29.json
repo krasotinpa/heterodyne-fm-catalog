@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "budyonnovsk-29",
+    "name": "Будённовск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D1%83%D0%B4%D1%91%D0%BD%D0%BD%D0%BE%D0%B2%D1%81%D0%BA&obl=29"
+  },
+  "stations": [
+    {
+      "id": "budyonnovsk-29-radio-dacha-11897",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 88500
+    },
+    {
+      "id": "budyonnovsk-29-radio-vera-4810",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 101700
+    },
+    {
+      "id": "budyonnovsk-29-novoe-radio-4811",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 102300
+    },
+    {
+      "id": "budyonnovsk-29-marusya-fm-4812",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 102800
+    },
+    {
+      "id": "budyonnovsk-29-khit-fm-4813",
+      "name": "Хит FM",
+      "band": "FM",
+      "frequencyKhz": 103600
+    },
+    {
+      "id": "budyonnovsk-29-radio-tochka-11912",
+      "name": "Радио Точка",
+      "band": "FM",
+      "frequencyKhz": 104000
+    },
+    {
+      "id": "budyonnovsk-29-russkoe-radio-4814",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 104700
+    },
+    {
+      "id": "budyonnovsk-29-evropa-4815",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 105200
+    },
+    {
+      "id": "budyonnovsk-29-dorozhnoe-radio-4816",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 105600
+    },
+    {
+      "id": "budyonnovsk-29-avtoradio-4817",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 106000
+    },
+    {
+      "id": "budyonnovsk-29-radio-mir-4818",
+      "name": "Радио Мир",
+      "band": "FM",
+      "frequencyKhz": 106500
+    },
+    {
+      "id": "budyonnovsk-29-radio-rossii-4819",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 106900
+    },
+    {
+      "id": "budyonnovsk-29-radio-zvezda-4820",
+      "name": "Радио Звезда",
+      "band": "FM",
+      "frequencyKhz": 107300
+    }
+  ]
+}

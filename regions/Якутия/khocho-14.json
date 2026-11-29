@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "khocho-14",
+    "name": "Хочо"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A5%D0%BE%D1%87%D0%BE&obl=14"
+  },
+  "stations": [
+    {
+      "id": "khocho-14-radio-sakha-12718",
+      "name": "Радио Саха",
+      "band": "FM",
+      "frequencyKhz": 101800
+    }
+  ]
+}

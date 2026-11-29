@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "vytegra-38",
+    "name": "Вытегра"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%92%D1%8B%D1%82%D0%B5%D0%B3%D1%80%D0%B0&obl=38"
+  },
+  "stations": [
+    {
+      "id": "vytegra-38-radio-transmit-595",
+      "name": "Радио Трансмит",
+      "band": "FM",
+      "frequencyKhz": 100300
+    },
+    {
+      "id": "vytegra-38-radio-rossii-15007",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102100
+    }
+  ]
+}

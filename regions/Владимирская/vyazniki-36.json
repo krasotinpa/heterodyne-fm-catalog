@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "vyazniki-36",
+    "name": "Вязники"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%92%D1%8F%D0%B7%D0%BD%D0%B8%D0%BA%D0%B8&obl=36"
+  },
+  "stations": [
+    {
+      "id": "vyazniki-36-avtoradio-11598",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 88100
+    },
+    {
+      "id": "vyazniki-36-yumor-fm-11599",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 89700
+    },
+    {
+      "id": "vyazniki-36-radio-rossii-6719",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 90100
+    },
+    {
+      "id": "vyazniki-36-radio-vanya-10156",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 91100
+    },
+    {
+      "id": "vyazniki-36-radio-dacha-12254",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 91500
+    },
+    {
+      "id": "vyazniki-36-novoe-radio-10181",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 100200
+    },
+    {
+      "id": "vyazniki-36-radio-rekord-9945",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 101500
+    },
+    {
+      "id": "vyazniki-36-evropa-11808",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 103000
+    },
+    {
+      "id": "vyazniki-36-russkoe-radio-1180",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 103500
+    },
+    {
+      "id": "vyazniki-36-radio-7-11802",
+      "name": "Радио 7",
+      "band": "FM",
+      "frequencyKhz": 104300
+    },
+    {
+      "id": "vyazniki-36-dfm-11810",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 105800
+    },
+    {
+      "id": "vyazniki-36-dorozhnoe-radio-8582",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 107000
+    },
+    {
+      "id": "vyazniki-36-marusya-fm-14106",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 107900
+    }
+  ]
+}

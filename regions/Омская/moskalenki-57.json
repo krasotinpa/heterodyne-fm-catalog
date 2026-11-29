@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "moskalenki-57",
+    "name": "Москаленки"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9C%D0%BE%D1%81%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%BA%D0%B8&obl=57"
+  },
+  "stations": [
+    {
+      "id": "moskalenki-57-evropa-11931",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 101800
+    },
+    {
+      "id": "moskalenki-57-radio-3-13336",
+      "name": "Радио 3",
+      "band": "FM",
+      "frequencyKhz": 103300
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "uren-54",
+    "name": "Урень"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A3%D1%80%D0%B5%D0%BD%D1%8C&obl=54"
+  },
+  "stations": [
+    {
+      "id": "uren-54-russkoe-radio-12866",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 101800
+    }
+  ]
+}

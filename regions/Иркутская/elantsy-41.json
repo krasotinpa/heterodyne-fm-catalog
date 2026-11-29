@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "elantsy-41",
+    "name": "Еланцы"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%95%D0%BB%D0%B0%D0%BD%D1%86%D1%8B&obl=41"
+  },
+  "stations": [
+    {
+      "id": "elantsy-41-radio-rossii-14987",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103600
+    }
+  ]
+}

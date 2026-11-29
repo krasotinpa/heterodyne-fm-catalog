@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "saryg-sep-17",
+    "name": "Сарыг-Сеп"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D0%B0%D1%80%D1%8B%D0%B3-%D0%A1%D0%B5%D0%BF&obl=17"
+  },
+  "stations": [
+    {
+      "id": "saryg-sep-17-golos-azii-13828",
+      "name": "Голос Азии",
+      "band": "FM",
+      "frequencyKhz": 100000
+    }
+  ]
+}

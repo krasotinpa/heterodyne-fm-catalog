@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "dorozhnyy-len-14",
+    "name": "Дорожный (Лен)"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%94%D0%BE%D1%80%D0%BE%D0%B6%D0%BD%D1%8B%D0%B9+%28%D0%9B%D0%B5%D0%BD%29&obl=14"
+  },
+  "stations": [
+    {
+      "id": "dorozhnyy-len-14-radio-sakha-10926",
+      "name": "Радио Саха",
+      "band": "FM",
+      "frequencyKhz": 102000
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kopyovo-19",
+    "name": "Копьёво"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%BE%D0%BF%D1%8C%D1%91%D0%B2%D0%BE&obl=19"
+  },
+  "stations": [
+    {
+      "id": "kopyovo-19-radio-rossii-15364",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 104600
+    }
+  ]
+}

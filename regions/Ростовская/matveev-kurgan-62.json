@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "matveev-kurgan-62",
+    "name": "Матвеев Курган"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9C%D0%B0%D1%82%D0%B2%D0%B5%D0%B5%D0%B2+%D0%9A%D1%83%D1%80%D0%B3%D0%B0%D0%BD&obl=62"
+  },
+  "stations": [
+    {
+      "id": "matveev-kurgan-62-radio-vanya-3822",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 103900
+    },
+    {
+      "id": "matveev-kurgan-62-fm-na-donu-3823",
+      "name": "ФМ-на Дону",
+      "band": "FM",
+      "frequencyKhz": 105200
+    },
+    {
+      "id": "matveev-kurgan-62-radio-vera-11430",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 107000
+    }
+  ]
+}

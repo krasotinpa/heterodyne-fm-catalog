@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "yantikovo-21",
+    "name": "Янтиково"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%AF%D0%BD%D1%82%D0%B8%D0%BA%D0%BE%D0%B2%D0%BE&obl=21"
+  },
+  "stations": [
+    {
+      "id": "yantikovo-21-natsionalnoe-radio-chuvashii-chavash-en-15861",
+      "name": "Национальное радио Чувашии - Чăваш Ен",
+      "band": "FM",
+      "frequencyKhz": 98300
+    }
+  ]
+}

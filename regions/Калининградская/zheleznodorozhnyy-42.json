@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "zheleznodorozhnyy-42",
+    "name": "Железнодорожный"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%96%D0%B5%D0%BB%D0%B5%D0%B7%D0%BD%D0%BE%D0%B4%D0%BE%D1%80%D0%BE%D0%B6%D0%BD%D1%8B%D0%B9&obl=42"
+  },
+  "stations": [
+    {
+      "id": "zheleznodorozhnyy-42-radio-rossii-16479",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 96100
+    }
+  ]
+}

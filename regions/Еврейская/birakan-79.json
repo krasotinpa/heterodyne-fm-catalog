@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "birakan-79",
+    "name": "Биракан"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D0%B8%D1%80%D0%B0%D0%BA%D0%B0%D0%BD&obl=79"
+  },
+  "stations": [
+    {
+      "id": "birakan-79-radio-rossii-14966",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 101900
+    }
+  ]
+}

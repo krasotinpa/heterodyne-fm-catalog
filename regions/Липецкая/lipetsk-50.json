@@ -1,0 +1,170 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "lipetsk-50",
+    "name": "Липецк"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9B%D0%B8%D0%BF%D0%B5%D1%86%D0%BA&obl=50"
+  },
+  "stations": [
+    {
+      "id": "lipetsk-50-radio-rossii-13391",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 89100
+    },
+    {
+      "id": "lipetsk-50-vesti-fm-1961",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 90300
+    },
+    {
+      "id": "lipetsk-50-lipetsk-fm-1962",
+      "name": "Липецк FM",
+      "band": "FM",
+      "frequencyKhz": 90700
+    },
+    {
+      "id": "lipetsk-50-biznes-fm-1963",
+      "name": "Бизнес FM",
+      "band": "FM",
+      "frequencyKhz": 91100
+    },
+    {
+      "id": "lipetsk-50-nashe-radio-14647",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 91700
+    },
+    {
+      "id": "lipetsk-50-nrj-13803",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 95700
+    },
+    {
+      "id": "lipetsk-50-radio-orfey-15704",
+      "name": "Радио Орфей",
+      "band": "FM",
+      "frequencyKhz": 96100
+    },
+    {
+      "id": "lipetsk-50-radio-gordost-13664",
+      "name": "Радио Гордость",
+      "band": "FM",
+      "frequencyKhz": 96700
+    },
+    {
+      "id": "lipetsk-50-radio-vera-13804",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 97900
+    },
+    {
+      "id": "lipetsk-50-radio-russkiy-khit-11281",
+      "name": "Радио Русский хит",
+      "band": "FM",
+      "frequencyKhz": 98300
+    },
+    {
+      "id": "lipetsk-50-marusya-fm-1964",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 98800
+    },
+    {
+      "id": "lipetsk-50-yumor-fm-11289",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 99400
+    },
+    {
+      "id": "lipetsk-50-detskoe-radio-11294",
+      "name": "Детское радио",
+      "band": "FM",
+      "frequencyKhz": 100000
+    },
+    {
+      "id": "lipetsk-50-russkoe-radio-1966",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 100500
+    },
+    {
+      "id": "lipetsk-50-dorozhnoe-radio-1967",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 100900
+    },
+    {
+      "id": "lipetsk-50-evropa-1968",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 101300
+    },
+    {
+      "id": "lipetsk-50-avtoradio-1970",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 102100
+    },
+    {
+      "id": "lipetsk-50-retro-fm-1971",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 103100
+    },
+    {
+      "id": "lipetsk-50-comedy-radio-1972",
+      "name": "Comedy Radio",
+      "band": "FM",
+      "frequencyKhz": 103700
+    },
+    {
+      "id": "lipetsk-50-pervoe-setevoe-15705",
+      "name": "Первое Сетевое",
+      "band": "FM",
+      "frequencyKhz": 104200
+    },
+    {
+      "id": "lipetsk-50-love-radio-1973",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 104600
+    },
+    {
+      "id": "lipetsk-50-kalina-krasnaya-1974",
+      "name": "Калина красная",
+      "band": "FM",
+      "frequencyKhz": 105100
+    },
+    {
+      "id": "lipetsk-50-radio-shanson-1975",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 105600
+    },
+    {
+      "id": "lipetsk-50-radio-7-1976",
+      "name": "Радио 7",
+      "band": "FM",
+      "frequencyKhz": 106200
+    },
+    {
+      "id": "lipetsk-50-mayak-1977",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 106600
+    },
+    {
+      "id": "lipetsk-50-novoe-radio-1978",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 107200
+    }
+  ]
+}

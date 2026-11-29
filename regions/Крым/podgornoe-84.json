@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "podgornoe-84",
+    "name": "Подгорное"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9F%D0%BE%D0%B4%D0%B3%D0%BE%D1%80%D0%BD%D0%BE%D0%B5&obl=84"
+  },
+  "stations": [
+    {
+      "id": "podgornoe-84-radio-more-16481",
+      "name": "Радио Море",
+      "band": "FM",
+      "frequencyKhz": 98900
+    },
+    {
+      "id": "podgornoe-84-radio-krym-16493",
+      "name": "Радио Крым",
+      "band": "FM",
+      "frequencyKhz": 105600
+    }
+  ]
+}

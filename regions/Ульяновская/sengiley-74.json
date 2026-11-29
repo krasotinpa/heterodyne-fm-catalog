@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "sengiley-74",
+    "name": "Сенгилей"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D0%B5%D0%BD%D0%B3%D0%B8%D0%BB%D0%B5%D0%B9&obl=74"
+  },
+  "stations": [
+    {
+      "id": "sengiley-74-radio-dacha-9455",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 88200
+    },
+    {
+      "id": "sengiley-74-dorozhnoe-radio-10021",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 106000
+    }
+  ]
+}

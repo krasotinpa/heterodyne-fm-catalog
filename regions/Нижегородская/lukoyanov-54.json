@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "lukoyanov-54",
+    "name": "Лукоянов"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9B%D1%83%D0%BA%D0%BE%D1%8F%D0%BD%D0%BE%D0%B2&obl=54"
+  },
+  "stations": [
+    {
+      "id": "lukoyanov-54-radio-etalon-7609",
+      "name": "Радио Эталон",
+      "band": "FM",
+      "frequencyKhz": 102100
+    },
+    {
+      "id": "lukoyanov-54-radio-rossii-15010",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103300
+    },
+    {
+      "id": "lukoyanov-54-dorozhnoe-radio-12005",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 106900
+    }
+  ]
+}

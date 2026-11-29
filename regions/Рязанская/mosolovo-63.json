@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "mosolovo-63",
+    "name": "Мосолово"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9C%D0%BE%D1%81%D0%BE%D0%BB%D0%BE%D0%B2%D0%BE&obl=63"
+  },
+  "stations": [
+    {
+      "id": "mosolovo-63-russkoe-radio-16694",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 89100
+    },
+    {
+      "id": "mosolovo-63-radio-russkiy-khit-12972",
+      "name": "Радио Русский хит",
+      "band": "FM",
+      "frequencyKhz": 98500
+    },
+    {
+      "id": "mosolovo-63-avtoradio-1221",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 101000
+    },
+    {
+      "id": "mosolovo-63-radio-rossii-1222",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103500
+    },
+    {
+      "id": "mosolovo-63-tkr-fm-7148",
+      "name": "ТКР FM",
+      "band": "FM",
+      "frequencyKhz": 107500
+    }
+  ]
+}

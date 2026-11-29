@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "sentelek-22",
+    "name": "Сентелек"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D0%B5%D0%BD%D1%82%D0%B5%D0%BB%D0%B5%D0%BA&obl=22"
+  },
+  "stations": [
+    {
+      "id": "sentelek-22-radio-rossii-13539",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103000
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "pogoreloe-gorodishche-70",
+    "name": "Погорелое Городище"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9F%D0%BE%D0%B3%D0%BE%D1%80%D0%B5%D0%BB%D0%BE%D0%B5+%D0%93%D0%BE%D1%80%D0%BE%D0%B4%D0%B8%D1%89%D0%B5&obl=70"
+  },
+  "stations": [
+    {
+      "id": "pogoreloe-gorodishche-70-radio-rossii-14350",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 107100
+    }
+  ]
+}

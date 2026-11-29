@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "mostovskoy-25",
+    "name": "Мостовской"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9C%D0%BE%D1%81%D1%82%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B9&obl=25"
+  },
+  "stations": [
+    {
+      "id": "mostovskoy-25-russkoe-radio-12625",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 100800
+    },
+    {
+      "id": "mostovskoy-25-evropa-12495",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 101900
+    },
+    {
+      "id": "mostovskoy-25-radio-monte-karlo-12570",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 105600
+    }
+  ]
+}

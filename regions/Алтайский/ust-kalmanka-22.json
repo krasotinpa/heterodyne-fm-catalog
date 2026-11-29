@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "ust-kalmanka-22",
+    "name": "Усть-Калманка"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A3%D1%81%D1%82%D1%8C-%D0%9A%D0%B0%D0%BB%D0%BC%D0%B0%D0%BD%D0%BA%D0%B0&obl=22"
+  },
+  "stations": [
+    {
+      "id": "ust-kalmanka-22-radio-rossii-13523",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 101200
+    },
+    {
+      "id": "ust-kalmanka-22-militseyskaya-volna-14111",
+      "name": "Милицейская волна",
+      "band": "FM",
+      "frequencyKhz": 102300
+    }
+  ]
+}

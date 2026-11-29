@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "sukhinichi-43",
+    "name": "Сухиничи"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D1%83%D1%85%D0%B8%D0%BD%D0%B8%D1%87%D0%B8&obl=43"
+  },
+  "stations": [
+    {
+      "id": "sukhinichi-43-radio-rossii-1392",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 101300
+    },
+    {
+      "id": "sukhinichi-43-nika-fm-1395",
+      "name": "Ника FM",
+      "band": "FM",
+      "frequencyKhz": 103800
+    }
+  ]
+}

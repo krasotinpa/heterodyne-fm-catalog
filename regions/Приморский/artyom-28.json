@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "artyom-28",
+    "name": "Артём"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%90%D1%80%D1%82%D1%91%D0%BC&obl=28"
+  },
+  "stations": [
+    {
+      "id": "artyom-28-radio-dacha-11768",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 90100
+    },
+    {
+      "id": "artyom-28-nashe-radio-17193",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 92000
+    },
+    {
+      "id": "artyom-28-mayak-15983",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 93600
+    },
+    {
+      "id": "artyom-28-vesti-fm-15979",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 98600
+    },
+    {
+      "id": "artyom-28-radio-rossii-15990",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 99900
+    },
+    {
+      "id": "artyom-28-primorskaya-volna-8369",
+      "name": "Приморская волна",
+      "band": "FM",
+      "frequencyKhz": 100400
+    },
+    {
+      "id": "artyom-28-radio-avn-8371",
+      "name": "Радио AVN",
+      "band": "FM",
+      "frequencyKhz": 101000
+    },
+    {
+      "id": "artyom-28-evropa-8370",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 105000
+    },
+    {
+      "id": "artyom-28-avtoradio-11772",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 106100
+    }
+  ]
+}

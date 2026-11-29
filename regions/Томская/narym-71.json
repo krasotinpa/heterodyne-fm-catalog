@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "narym-71",
+    "name": "Нарым"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9D%D0%B0%D1%80%D1%8B%D0%BC&obl=71"
+  },
+  "stations": [
+    {
+      "id": "narym-71-radio-rossii-15489",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103700
+    }
+  ]
+}

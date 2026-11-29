@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "strezhevoy-71",
+    "name": "Стрежевой"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D1%82%D1%80%D0%B5%D0%B6%D0%B5%D0%B2%D0%BE%D0%B9&obl=71"
+  },
+  "stations": [
+    {
+      "id": "strezhevoy-71-dorozhnoe-radio-15951",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 100700
+    },
+    {
+      "id": "strezhevoy-71-radio-sibir-9518",
+      "name": "Радио Сибирь",
+      "band": "FM",
+      "frequencyKhz": 101500
+    },
+    {
+      "id": "strezhevoy-71-avtoradio-6619",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 102900
+    },
+    {
+      "id": "strezhevoy-71-evropa-6621",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 104400
+    },
+    {
+      "id": "strezhevoy-71-radio-shanson-6622",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 105000
+    },
+    {
+      "id": "strezhevoy-71-radio-rossii-15488",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 105700
+    }
+  ]
+}

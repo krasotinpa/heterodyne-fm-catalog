@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "volokolamsk-52",
+    "name": "Волоколамск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%92%D0%BE%D0%BB%D0%BE%D0%BA%D0%BE%D0%BB%D0%B0%D0%BC%D1%81%D0%BA&obl=52"
+  },
+  "stations": [
+    {
+      "id": "volokolamsk-52-radio-dacha-16112",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 87600
+    },
+    {
+      "id": "volokolamsk-52-russkoe-radio-16886",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 88000
+    },
+    {
+      "id": "volokolamsk-52-dorozhnoe-radio-1514",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 90100
+    },
+    {
+      "id": "volokolamsk-52-avtoradio-1515",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 91000
+    },
+    {
+      "id": "volokolamsk-52-radio-rossii-16571",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 93000
+    },
+    {
+      "id": "volokolamsk-52-retro-fm-14105",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 100700
+    },
+    {
+      "id": "volokolamsk-52-radio-rodnykh-dorog-14260",
+      "name": "Радио Родных дорог",
+      "band": "FM",
+      "frequencyKhz": 102300
+    },
+    {
+      "id": "volokolamsk-52-yumor-fm-1518",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 104500
+    },
+    {
+      "id": "volokolamsk-52-nrj-1519",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 106000
+    },
+    {
+      "id": "volokolamsk-52-radio-1-1520",
+      "name": "Радио 1",
+      "band": "FM",
+      "frequencyKhz": 106800
+    }
+  ]
+}

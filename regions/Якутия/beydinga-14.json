@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "beydinga-14",
+    "name": "Бейдинга"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D0%B5%D0%B9%D0%B4%D0%B8%D0%BD%D0%B3%D0%B0&obl=14"
+  },
+  "stations": [
+    {
+      "id": "beydinga-14-radio-sakha-10917",
+      "name": "Радио Саха",
+      "band": "FM",
+      "frequencyKhz": 101400
+    }
+  ]
+}

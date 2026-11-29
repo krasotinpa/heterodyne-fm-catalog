@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kepteni-14",
+    "name": "Кептени"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%B5%D0%BF%D1%82%D0%B5%D0%BD%D0%B8&obl=14"
+  },
+  "stations": [
+    {
+      "id": "kepteni-14-radio-sakha-10818",
+      "name": "Радио Саха",
+      "band": "FM",
+      "frequencyKhz": 103900
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "bolshoy-uluy-26",
+    "name": "Большой Улуй"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%BE%D0%B9+%D0%A3%D0%BB%D1%83%D0%B9&obl=26"
+  },
+  "stations": [
+    {
+      "id": "bolshoy-uluy-26-radio-rossii-14934",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 100100
+    }
+  ]
+}

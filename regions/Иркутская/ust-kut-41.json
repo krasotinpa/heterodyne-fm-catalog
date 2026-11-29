@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "ust-kut-41",
+    "name": "Усть-Кут"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A3%D1%81%D1%82%D1%8C-%D0%9A%D1%83%D1%82&obl=41"
+  },
+  "stations": [
+    {
+      "id": "ust-kut-41-radio-dacha-13322",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 87500
+    },
+    {
+      "id": "ust-kut-41-retro-fm-7532",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 102000
+    },
+    {
+      "id": "ust-kut-41-russkoe-radio-13866",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 103200
+    },
+    {
+      "id": "ust-kut-41-radio-rossii-15168",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103600
+    },
+    {
+      "id": "ust-kut-41-dorozhnoe-radio-14206",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 104300
+    },
+    {
+      "id": "ust-kut-41-evropa-15266",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 105100
+    },
+    {
+      "id": "ust-kut-41-lena-fm-7560",
+      "name": "Лена FM",
+      "band": "FM",
+      "frequencyKhz": 105500
+    },
+    {
+      "id": "ust-kut-41-comedy-radio-15642",
+      "name": "Comedy Radio",
+      "band": "FM",
+      "frequencyKhz": 105900
+    }
+  ]
+}

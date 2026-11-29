@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "taseevo-26",
+    "name": "Тасеево"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A2%D0%B0%D1%81%D0%B5%D0%B5%D0%B2%D0%BE&obl=26"
+  },
+  "stations": [
+    {
+      "id": "taseevo-26-radio-rossii-14921",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 101700
+    },
+    {
+      "id": "taseevo-26-taseevskoe-radio-11961",
+      "name": "Тасеевское радио",
+      "band": "FM",
+      "frequencyKhz": 103000
+    }
+  ]
+}

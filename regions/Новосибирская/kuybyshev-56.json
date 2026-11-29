@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kuybyshev-56",
+    "name": "Куйбышев"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D1%83%D0%B9%D0%B1%D1%8B%D1%88%D0%B5%D0%B2&obl=56"
+  },
+  "stations": [
+    {
+      "id": "kuybyshev-56-radio-54-6384",
+      "name": "Радио 54",
+      "band": "FM",
+      "frequencyKhz": 101100
+    },
+    {
+      "id": "kuybyshev-56-avtoradio-6387",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 102800
+    },
+    {
+      "id": "kuybyshev-56-radio-rossii-14880",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 105200
+    }
+  ]
+}

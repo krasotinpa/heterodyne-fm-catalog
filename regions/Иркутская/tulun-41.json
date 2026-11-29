@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "tulun-41",
+    "name": "Тулун"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A2%D1%83%D0%BB%D1%83%D0%BD&obl=41"
+  },
+  "stations": [
+    {
+      "id": "tulun-41-radio-msm-13682",
+      "name": "Радио МСМ",
+      "band": "FM",
+      "frequencyKhz": 87500
+    },
+    {
+      "id": "tulun-41-evropa-13765",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 91600
+    },
+    {
+      "id": "tulun-41-avtoradio-8587",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 100000
+    },
+    {
+      "id": "tulun-41-golos-angary-7480",
+      "name": "Голос Ангары",
+      "band": "FM",
+      "frequencyKhz": 100500
+    },
+    {
+      "id": "tulun-41-retro-fm-7481",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 100900
+    },
+    {
+      "id": "tulun-41-khit-fm-7482",
+      "name": "Хит FM",
+      "band": "FM",
+      "frequencyKhz": 101900
+    },
+    {
+      "id": "tulun-41-radio-shanson-7484",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 102800
+    },
+    {
+      "id": "tulun-41-tulun-fm-7485",
+      "name": "Тулун FM",
+      "band": "FM",
+      "frequencyKhz": 103400
+    },
+    {
+      "id": "tulun-41-yumor-fm-7486",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 103800
+    },
+    {
+      "id": "tulun-41-radio-rodnykh-dorog-7489",
+      "name": "Радио Родных дорог",
+      "band": "FM",
+      "frequencyKhz": 105200
+    },
+    {
+      "id": "tulun-41-radio-rossii-14990",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 106300
+    },
+    {
+      "id": "tulun-41-russkoe-radio-14612",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 106800
+    },
+    {
+      "id": "tulun-41-nashe-radio-14624",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 107200
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "svobodnyy-31",
+    "name": "Свободный"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9&obl=31"
+  },
+  "stations": [
+    {
+      "id": "svobodnyy-31-russkoe-radio-8125",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 101900
+    },
+    {
+      "id": "svobodnyy-31-avtoradio-8126",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 103400
+    },
+    {
+      "id": "svobodnyy-31-radio-rossii-15178",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 104600
+    },
+    {
+      "id": "svobodnyy-31-comedy-radio-14567",
+      "name": "Comedy Radio",
+      "band": "FM",
+      "frequencyKhz": 105200
+    },
+    {
+      "id": "svobodnyy-31-dorozhnoe-radio-8130",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 106700
+    },
+    {
+      "id": "svobodnyy-31-evropa-8127",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 107200
+    },
+    {
+      "id": "svobodnyy-31-love-radio-11458",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 107600
+    }
+  ]
+}

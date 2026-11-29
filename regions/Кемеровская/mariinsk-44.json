@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "mariinsk-44",
+    "name": "Мариинск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9C%D0%B0%D1%80%D0%B8%D0%B8%D0%BD%D1%81%D0%BA&obl=44"
+  },
+  "stations": [
+    {
+      "id": "mariinsk-44-nrj-7134",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 100300
+    },
+    {
+      "id": "mariinsk-44-radio-vanya-7133",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 102100
+    },
+    {
+      "id": "mariinsk-44-evropa-8031",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 102600
+    }
+  ]
+}

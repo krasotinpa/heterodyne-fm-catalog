@@ -1,0 +1,146 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "obninsk-43",
+    "name": "Обнинск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9E%D0%B1%D0%BD%D0%B8%D0%BD%D1%81%D0%BA&obl=43"
+  },
+  "stations": [
+    {
+      "id": "obninsk-43-mayak-16082",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 88900
+    },
+    {
+      "id": "obninsk-43-vesti-fm-16083",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 89300
+    },
+    {
+      "id": "obninsk-43-radio-shanson-15681",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 91000
+    },
+    {
+      "id": "obninsk-43-khit-fm-15682",
+      "name": "Хит FM",
+      "band": "FM",
+      "frequencyKhz": 91400
+    },
+    {
+      "id": "obninsk-43-novoe-radio-14014",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 93400
+    },
+    {
+      "id": "obninsk-43-evropa-9497",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 94600
+    },
+    {
+      "id": "obninsk-43-nrj-9541",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 95000
+    },
+    {
+      "id": "obninsk-43-relaks-fm-9542",
+      "name": "Релакс FM",
+      "band": "FM",
+      "frequencyKhz": 95400
+    },
+    {
+      "id": "obninsk-43-radio-dacha-4455",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 95800
+    },
+    {
+      "id": "obninsk-43-yumor-fm-1406",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 96600
+    },
+    {
+      "id": "obninsk-43-dfm-6317",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 97000
+    },
+    {
+      "id": "obninsk-43-dorozhnoe-radio-4457",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 98500
+    },
+    {
+      "id": "obninsk-43-radio-monte-karlo-5462",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 99000
+    },
+    {
+      "id": "obninsk-43-russkoe-radio-1407",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 99500
+    },
+    {
+      "id": "obninsk-43-nashe-radio-1408",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 100200
+    },
+    {
+      "id": "obninsk-43-retro-fm-1410",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 103400
+    },
+    {
+      "id": "obninsk-43-nika-fm-1411",
+      "name": "Ника FM",
+      "band": "FM",
+      "frequencyKhz": 104500
+    },
+    {
+      "id": "obninsk-43-love-radio-1412",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 104900
+    },
+    {
+      "id": "obninsk-43-biznes-fm-1413",
+      "name": "Бизнес FM",
+      "band": "FM",
+      "frequencyKhz": 105400
+    },
+    {
+      "id": "obninsk-43-avtoradio-1414",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 105900
+    },
+    {
+      "id": "obninsk-43-radio-rossii-12540",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 106400
+    },
+    {
+      "id": "obninsk-43-like-fm-1416",
+      "name": "Like FM",
+      "band": "FM",
+      "frequencyKhz": 107700
+    }
+  ]
+}

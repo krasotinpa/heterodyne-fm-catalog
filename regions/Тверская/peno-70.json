@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "peno-70",
+    "name": "Пено"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9F%D0%B5%D0%BD%D0%BE&obl=70"
+  },
+  "stations": [
+    {
+      "id": "peno-70-radio-dacha-920",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 103500
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "bolugur-14",
+    "name": "Болугур"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D0%BE%D0%BB%D1%83%D0%B3%D1%83%D1%80&obl=14"
+  },
+  "stations": [
+    {
+      "id": "bolugur-14-radio-sakha-10697",
+      "name": "Радио Саха",
+      "band": "FM",
+      "frequencyKhz": 100000
+    }
+  ]
+}

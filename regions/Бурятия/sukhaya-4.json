@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "sukhaya-4",
+    "name": "Сухая"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D1%83%D1%85%D0%B0%D1%8F&obl=4"
+  },
+  "stations": [
+    {
+      "id": "sukhaya-4-radio-rossii-7786",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 101000
+    }
+  ]
+}

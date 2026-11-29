@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "biysk-22",
+    "name": "Бийск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D0%B8%D0%B9%D1%81%D0%BA&obl=22"
+  },
+  "stations": [
+    {
+      "id": "biysk-22-vesti-fm-15104",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 88200
+    },
+    {
+      "id": "biysk-22-pi-fm-15787",
+      "name": "Пи FM",
+      "band": "FM",
+      "frequencyKhz": 88600
+    },
+    {
+      "id": "biysk-22-radio-mir-8803",
+      "name": "Радио Мир",
+      "band": "FM",
+      "frequencyKhz": 90800
+    },
+    {
+      "id": "biysk-22-marusya-fm-11297",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 100900
+    },
+    {
+      "id": "biysk-22-russkoe-radio-6852",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 101300
+    },
+    {
+      "id": "biysk-22-avtoradio-6853",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 101900
+    },
+    {
+      "id": "biysk-22-evropa-6854",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 102500
+    },
+    {
+      "id": "biysk-22-yumor-fm-6855",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 103100
+    },
+    {
+      "id": "biysk-22-retro-fm-6856",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 103700
+    },
+    {
+      "id": "biysk-22-radio-rossii-6857",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 104700
+    },
+    {
+      "id": "biysk-22-radio-sibir-14683",
+      "name": "Радио Сибирь",
+      "band": "FM",
+      "frequencyKhz": 105300
+    },
+    {
+      "id": "biysk-22-love-radio-6858",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 105700
+    },
+    {
+      "id": "biysk-22-dorozhnoe-radio-6859",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 106200
+    },
+    {
+      "id": "biysk-22-dfm-6860",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 106600
+    },
+    {
+      "id": "biysk-22-mayak-6861",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 107200
+    },
+    {
+      "id": "biysk-22-radio-dacha-6862",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 107800
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "oboyan-48",
+    "name": "Обоянь"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9E%D0%B1%D0%BE%D1%8F%D0%BD%D1%8C&obl=48"
+  },
+  "stations": [
+    {
+      "id": "oboyan-48-radio-kurs-2125",
+      "name": "Радио Курс",
+      "band": "FM",
+      "frequencyKhz": 102300
+    }
+  ]
+}

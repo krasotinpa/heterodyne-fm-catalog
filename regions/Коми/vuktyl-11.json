@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "vuktyl-11",
+    "name": "Вуктыл"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%92%D1%83%D0%BA%D1%82%D1%8B%D0%BB&obl=11"
+  },
+  "stations": [
+    {
+      "id": "vuktyl-11-radio-rossii-2664",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 101100
+    },
+    {
+      "id": "vuktyl-11-russkoe-radio-2663",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 102400
+    }
+  ]
+}

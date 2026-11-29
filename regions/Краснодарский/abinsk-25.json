@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "abinsk-25",
+    "name": "Абинск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%90%D0%B1%D0%B8%D0%BD%D1%81%D0%BA&obl=25"
+  },
+  "stations": [
+    {
+      "id": "abinsk-25-marusya-fm-16273",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 93000
+    },
+    {
+      "id": "abinsk-25-radio-dacha-16257",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 98000
+    },
+    {
+      "id": "abinsk-25-love-radio-11699",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 106500
+    }
+  ]
+}

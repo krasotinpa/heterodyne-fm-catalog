@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kresttsy-55",
+    "name": "Крестцы"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D1%80%D0%B5%D1%81%D1%82%D1%86%D1%8B&obl=55"
+  },
+  "stations": [
+    {
+      "id": "kresttsy-55-radio-rossii-238",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 106300
+    }
+  ]
+}

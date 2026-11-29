@@ -1,0 +1,140 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "feodosiya-84",
+    "name": "Феодосия"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A4%D0%B5%D0%BE%D0%B4%D0%BE%D1%81%D0%B8%D1%8F&obl=84"
+  },
+  "stations": [
+    {
+      "id": "feodosiya-84-nashe-radio-16704",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 94700
+    },
+    {
+      "id": "feodosiya-84-marusya-fm-14547",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 95600
+    },
+    {
+      "id": "feodosiya-84-dorozhnoe-radio-14373",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 96600
+    },
+    {
+      "id": "feodosiya-84-radio-orfey-16948",
+      "name": "Радио Орфей",
+      "band": "FM",
+      "frequencyKhz": 97500
+    },
+    {
+      "id": "feodosiya-84-dfm-16705",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 97900
+    },
+    {
+      "id": "feodosiya-84-radio-dzhaz-15067",
+      "name": "Радио Джаз",
+      "band": "FM",
+      "frequencyKhz": 98500
+    },
+    {
+      "id": "feodosiya-84-radio-more-14374",
+      "name": "Радио Море",
+      "band": "FM",
+      "frequencyKhz": 98900
+    },
+    {
+      "id": "feodosiya-84-kazak-fm-14375",
+      "name": "Казак FM",
+      "band": "FM",
+      "frequencyKhz": 100100
+    },
+    {
+      "id": "feodosiya-84-evropa-14376",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 100500
+    },
+    {
+      "id": "feodosiya-84-radio-maksimum-14377",
+      "name": "Радио Максимум",
+      "band": "FM",
+      "frequencyKhz": 101100
+    },
+    {
+      "id": "feodosiya-84-retro-fm-14378",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 101800
+    },
+    {
+      "id": "feodosiya-84-radio-sputnik-14379",
+      "name": "Радио Спутник",
+      "band": "FM",
+      "frequencyKhz": 102300
+    },
+    {
+      "id": "feodosiya-84-yumor-fm-14380",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 102700
+    },
+    {
+      "id": "feodosiya-84-radio-dacha-14381",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 103400
+    },
+    {
+      "id": "feodosiya-84-vesti-fm-14382",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 104200
+    },
+    {
+      "id": "feodosiya-84-russkoe-radio-14383",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 105100
+    },
+    {
+      "id": "feodosiya-84-radio-krym-13796",
+      "name": "Радио Крым",
+      "band": "FM",
+      "frequencyKhz": 105600
+    },
+    {
+      "id": "feodosiya-84-radio-vera-14384",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 106100
+    },
+    {
+      "id": "feodosiya-84-avtoradio-14385",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 106900
+    },
+    {
+      "id": "feodosiya-84-vatan-sedasy-14386",
+      "name": "Ватан седасы",
+      "band": "FM",
+      "frequencyKhz": 107300
+    },
+    {
+      "id": "feodosiya-84-radio-zvezda-14387",
+      "name": "Радио Звезда",
+      "band": "FM",
+      "frequencyKhz": 107900
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "tomtor-oym-14",
+    "name": "Томтор (Ойм)"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A2%D0%BE%D0%BC%D1%82%D0%BE%D1%80+%28%D0%9E%D0%B9%D0%BC%29&obl=14"
+  },
+  "stations": [
+    {
+      "id": "tomtor-oym-14-radio-sakha-12706",
+      "name": "Радио Саха",
+      "band": "FM",
+      "frequencyKhz": 100100
+    },
+    {
+      "id": "tomtor-oym-14-impuls-fm-16719",
+      "name": "Импульс FM",
+      "band": "FM",
+      "frequencyKhz": 102700
+    }
+  ]
+}

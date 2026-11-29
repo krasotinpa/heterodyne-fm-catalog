@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "sharkan-18",
+    "name": "Шаркан"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A8%D0%B0%D1%80%D0%BA%D0%B0%D0%BD&obl=18"
+  },
+  "stations": [
+    {
+      "id": "sharkan-18-moya-udmurtiya-3014",
+      "name": "Моя Удмуртия",
+      "band": "FM",
+      "frequencyKhz": 102100
+    },
+    {
+      "id": "sharkan-18-russkoe-radio-12209",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 102600
+    }
+  ]
+}

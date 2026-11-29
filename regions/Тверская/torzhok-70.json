@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "torzhok-70",
+    "name": "Торжок"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A2%D0%BE%D1%80%D0%B6%D0%BE%D0%BA&obl=70"
+  },
+  "stations": [
+    {
+      "id": "torzhok-70-evropa-16151",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 90000
+    },
+    {
+      "id": "torzhok-70-radio-vera-14211",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 94700
+    },
+    {
+      "id": "torzhok-70-radio-rodnykh-dorog-897",
+      "name": "Радио Родных дорог",
+      "band": "FM",
+      "frequencyKhz": 96300
+    },
+    {
+      "id": "torzhok-70-avtoradio-13766",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 96700
+    },
+    {
+      "id": "torzhok-70-dorozhnoe-radio-11544",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 97100
+    },
+    {
+      "id": "torzhok-70-radio-rekord-6711",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 98300
+    },
+    {
+      "id": "torzhok-70-radio-dacha-899",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 98900
+    },
+    {
+      "id": "torzhok-70-radio-vanya-903",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 100200
+    },
+    {
+      "id": "torzhok-70-nashe-radio-11765",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 103400
+    },
+    {
+      "id": "torzhok-70-radio-rossii-14513",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 104600
+    },
+    {
+      "id": "torzhok-70-yumor-fm-926",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 105300
+    },
+    {
+      "id": "torzhok-70-love-radio-939",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 107600
+    }
+  ]
+}

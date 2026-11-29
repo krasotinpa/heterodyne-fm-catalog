@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "ermaki-73",
+    "name": "Ермаки"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%95%D1%80%D0%BC%D0%B0%D0%BA%D0%B8&obl=73"
+  },
+  "stations": [
+    {
+      "id": "ermaki-73-semyorka-6294",
+      "name": "Семёрка",
+      "band": "FM",
+      "frequencyKhz": 101800
+    },
+    {
+      "id": "ermaki-73-radio-vera-6295",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 103300
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "progress-31",
+    "name": "Прогресс"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9F%D1%80%D0%BE%D0%B3%D1%80%D0%B5%D1%81%D1%81&obl=31"
+  },
+  "stations": [
+    {
+      "id": "progress-31-radio-rossii-8139",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103600
+    },
+    {
+      "id": "progress-31-dorozhnoe-radio-13015",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 105400
+    }
+  ]
+}

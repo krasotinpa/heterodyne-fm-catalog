@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "volsk-65",
+    "name": "Вольск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%92%D0%BE%D0%BB%D1%8C%D1%81%D0%BA&obl=65"
+  },
+  "stations": [
+    {
+      "id": "volsk-65-khit-fm-3385",
+      "name": "Хит FM",
+      "band": "FM",
+      "frequencyKhz": 96200
+    }
+  ]
+}

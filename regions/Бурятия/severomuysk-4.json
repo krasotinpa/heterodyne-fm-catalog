@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "severomuysk-4",
+    "name": "Северомуйск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BE%D0%BC%D1%83%D0%B9%D1%81%D0%BA&obl=4"
+  },
+  "stations": [
+    {
+      "id": "severomuysk-4-militseyskaya-volna-12926",
+      "name": "Милицейская волна",
+      "band": "FM",
+      "frequencyKhz": 102200
+    },
+    {
+      "id": "severomuysk-4-radio-rekord-12925",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 105000
+    }
+  ]
+}

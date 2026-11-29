@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "malaya-serdoba-60",
+    "name": "Малая Сердоба"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9C%D0%B0%D0%BB%D0%B0%D1%8F+%D0%A1%D0%B5%D1%80%D0%B4%D0%BE%D0%B1%D0%B0&obl=60"
+  },
+  "stations": [
+    {
+      "id": "malaya-serdoba-60-radio-rossii-15357",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 105400
+    }
+  ]
+}

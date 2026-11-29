@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "khatyrka-82",
+    "name": "Хатырка"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A5%D0%B0%D1%82%D1%8B%D1%80%D0%BA%D0%B0&obl=82"
+  },
+  "stations": [
+    {
+      "id": "khatyrka-82-radio-rossii-10569",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102800
+    },
+    {
+      "id": "khatyrka-82-radio-purga-10564",
+      "name": "Радио Пурга",
+      "band": "FM",
+      "frequencyKhz": 104700
+    }
+  ]
+}

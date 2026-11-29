@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "vostochnyy-67",
+    "name": "Восточный"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%92%D0%BE%D1%81%D1%82%D0%BE%D1%87%D0%BD%D1%8B%D0%B9&obl=67"
+  },
+  "stations": [
+    {
+      "id": "vostochnyy-67-radio-rossii-14732",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 100400
+    },
+    {
+      "id": "vostochnyy-67-kanal-voskresenie-15561",
+      "name": "Канал Воскресение",
+      "band": "FM",
+      "frequencyKhz": 102400
+    }
+  ]
+}

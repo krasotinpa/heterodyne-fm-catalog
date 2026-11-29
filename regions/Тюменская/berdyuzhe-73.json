@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "berdyuzhe-73",
+    "name": "Бердюжье"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D0%B5%D1%80%D0%B4%D1%8E%D0%B6%D1%8C%D0%B5&obl=73"
+  },
+  "stations": [
+    {
+      "id": "berdyuzhe-73-radio-rossii-15245",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 100700
+    },
+    {
+      "id": "berdyuzhe-73-semyorka-6241",
+      "name": "Семёрка",
+      "band": "FM",
+      "frequencyKhz": 102700
+    },
+    {
+      "id": "berdyuzhe-73-radio-vera-6284",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 103200
+    },
+    {
+      "id": "berdyuzhe-73-love-radio-16304",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 104600
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "bograd-19",
+    "name": "Боград"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D0%BE%D0%B3%D1%80%D0%B0%D0%B4&obl=19"
+  },
+  "stations": [
+    {
+      "id": "bograd-19-radio-rossii-15362",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102400
+    }
+  ]
+}

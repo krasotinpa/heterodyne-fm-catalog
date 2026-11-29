@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "yagelnyy-83",
+    "name": "Ягельный"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%AF%D0%B3%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9&obl=83"
+  },
+  "stations": [
+    {
+      "id": "yagelnyy-83-nord-fm-9429",
+      "name": "Норд FM",
+      "band": "FM",
+      "frequencyKhz": 102400
+    },
+    {
+      "id": "yagelnyy-83-radio-nadyma-9371",
+      "name": "Радио Надыма",
+      "band": "FM",
+      "frequencyKhz": 103400
+    }
+  ]
+}

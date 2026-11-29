@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "ozerskoe-66",
+    "name": "Озерское"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9E%D0%B7%D0%B5%D1%80%D1%81%D0%BA%D0%BE%D0%B5&obl=66"
+  },
+  "stations": [
+    {
+      "id": "ozerskoe-66-radio-astv-15778",
+      "name": "Радио АСТВ",
+      "band": "FM",
+      "frequencyKhz": 105300
+    },
+    {
+      "id": "ozerskoe-66-radio-rossii-8516",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 107200
+    }
+  ]
+}

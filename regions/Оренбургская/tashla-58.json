@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "tashla-58",
+    "name": "Ташла"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A2%D0%B0%D1%88%D0%BB%D0%B0&obl=58"
+  },
+  "stations": [
+    {
+      "id": "tashla-58-radio-rossii-15379",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 96000
+    },
+    {
+      "id": "tashla-58-dorozhnoe-radio-13377",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 99600
+    }
+  ]
+}

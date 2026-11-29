@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "pokachi-81",
+    "name": "Покачи"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9F%D0%BE%D0%BA%D0%B0%D1%87%D0%B8&obl=81"
+  },
+  "stations": [
+    {
+      "id": "pokachi-81-radio-yugra-9003",
+      "name": "Радио Югра",
+      "band": "FM",
+      "frequencyKhz": 101700
+    },
+    {
+      "id": "pokachi-81-russkoe-radio-9004",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 102300
+    },
+    {
+      "id": "pokachi-81-radio-rossii-14802",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102700
+    }
+  ]
+}

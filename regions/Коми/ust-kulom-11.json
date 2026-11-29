@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "ust-kulom-11",
+    "name": "Усть-Кулом"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A3%D1%81%D1%82%D1%8C-%D0%9A%D1%83%D0%BB%D0%BE%D0%BC&obl=11"
+  },
+  "stations": [
+    {
+      "id": "ust-kulom-11-radio-dacha-16835",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 99700
+    },
+    {
+      "id": "ust-kulom-11-radio-vanya-16795",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 101200
+    },
+    {
+      "id": "ust-kulom-11-radio-rossii-14760",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102100
+    }
+  ]
+}

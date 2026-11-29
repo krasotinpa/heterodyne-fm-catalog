@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "chapaevo-66",
+    "name": "Чапаево"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A7%D0%B0%D0%BF%D0%B0%D0%B5%D0%B2%D0%BE&obl=66"
+  },
+  "stations": [
+    {
+      "id": "chapaevo-66-radio-rossii-8542",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 101500
+    },
+    {
+      "id": "chapaevo-66-radio-astv-15777",
+      "name": "Радио АСТВ",
+      "band": "FM",
+      "frequencyKhz": 104800
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kharovsk-38",
+    "name": "Харовск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A5%D0%B0%D1%80%D0%BE%D0%B2%D1%81%D0%BA&obl=38"
+  },
+  "stations": [
+    {
+      "id": "kharovsk-38-radio-rossii-646",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102200
+    },
+    {
+      "id": "kharovsk-38-dorozhnoe-radio-15716",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 107600
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "petrun-11",
+    "name": "Петрунь"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9F%D0%B5%D1%82%D1%80%D1%83%D0%BD%D1%8C&obl=11"
+  },
+  "stations": [
+    {
+      "id": "petrun-11-radio-rossii-14787",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 100000
+    }
+  ]
+}

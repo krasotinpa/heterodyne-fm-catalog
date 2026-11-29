@@ -6,6 +6,7 @@
     python3 scripts/catalog.py build OUT_DIR REVISION
 """
 import argparse
+from collections import defaultdict
 import datetime
 import hashlib
 import json
@@ -100,8 +101,21 @@ def validate_region(path):
     return errors
 
 
-def region_files():
-    return sorted(REGIONS.glob("*.json"))
+# The online set keeps its original loose files. Also include them in their area ZIPs.
+DEFAULT_AREAS = {"moskva": "Москва", "yaroslavl": "Ярославская"}
+CYRILLIC = str.maketrans(dict(zip(
+    "абвгдеёжзийклмнопрстуфхцчшщъыьэюяă",
+    "a b v g d e yo zh z i y k l m n o p r s t u f kh ts ch sh shch _ y _ e yu ya a".split(),
+)))
+
+
+def slug(text):
+    # ASCII names can be used as app IDs and GitHub release asset names.
+    return re.sub("[^a-z0-9]+", "-", text.lower().translate(CYRILLIC).replace("_", "")).strip("-")
+
+
+def region_files(regions=REGIONS):
+    return sorted(regions.rglob("*.json"))
 
 
 def region_revision(raw):
@@ -112,57 +126,86 @@ def region_revision(raw):
 
 
 def check_revision_bumped(base):
-    """A changed region file must carry a new revision."""
+    """Compare existing changed files only, including edits in the working tree."""
     errors = []
-    for path in region_files():
-        rel = path.relative_to(ROOT).as_posix()
-        old = subprocess.run(["git", "show", f"{base}:{rel}"], cwd=ROOT, capture_output=True)
-        if old.returncode == 0 and old.stdout != path.read_bytes() \
-                and region_revision(old.stdout) == region_revision(path.read_bytes()):
-            errors.append(f"{rel}: file changed but revision was not changed")
+    diff = subprocess.check_output(
+        ["git", "diff", "--no-renames", "--name-only", "-z", "--diff-filter=M", base, "--", "regions"],
+        cwd=ROOT,
+    )
+    for rel in diff.decode().split("\0"):
+        if rel.endswith(".json"):
+            old = subprocess.check_output(["git", "show", f"{base}:{rel}"], cwd=ROOT)
+            if region_revision(old) == region_revision((ROOT / rel).read_bytes()):
+                errors.append(f"{rel}: file changed but revision was not changed")
     return errors
 
 
-def validate_all(base=None):
+def validate_all(base=None, regions=REGIONS):
     errors = []
-    files = region_files()
-    if not files:
-        errors.append("no region files")
-    if len(files) > MAX_REGIONS:
-        errors.append(f"more than {MAX_REGIONS} regions")
+    files = region_files(regions)
+    default = list(regions.glob("*.json"))
+    if not default:
+        errors.append("no region files in the default catalog set")
+    if len(default) > MAX_REGIONS:
+        errors.append(f"more than {MAX_REGIONS} regions in the default catalog set")
+    seen = set()
     for path in files:
-        errors += [f"{path.name}: {e}" for e in validate_region(path)]
+        if path.stem in seen:
+            errors.append(f"duplicate region id: {path.stem}")
+        seen.add(path.stem)
+        errors += [f"{path.relative_to(regions)}: {e}" for e in validate_region(path)]
     if base:
         errors += check_revision_bumped(base)
     return errors
 
 
-def build(out, revision):
+def write_set(out, revision, files, archive_name, loose=False):
+    entries = []
+    content = {}
+    for path in files:
+        raw = path.read_bytes()
+        data = json.loads(raw)
+        entries.append({"id": data["region"]["id"], "name": data["region"]["name"], "file": path.name,
+                        "sha256": hashlib.sha256(raw).hexdigest(), "revision": data["revision"]})
+        content[path.name] = raw
+    index = {"schema": 1, "revision": revision, "regions": entries}
+    content["index.json"] = (json.dumps(index, ensure_ascii=False, indent=2) + "\n").encode()
+    if len(content["index.json"]) > MAX_INDEX_BYTES:
+        sys.exit(f"{archive_name}: index.json is larger than {MAX_INDEX_BYTES} bytes")
+    archive = out / archive_name
+    with zipfile.ZipFile(archive, "w", zipfile.ZIP_DEFLATED) as z:
+        for name, raw in content.items():
+            z.writestr(name, raw)
+            if loose:
+                (out / name).write_bytes(raw)
+    if archive.stat().st_size > MAX_ZIP_BYTES:
+        sys.exit(f"{archive_name} is larger than {MAX_ZIP_BYTES} bytes")
+
+
+def build(out, revision, regions=REGIONS):
     if not is_date(revision):
         sys.exit("revision must be a date YYYY-MM-DD")
-    errors = validate_all()
+    errors = validate_all(regions=regions)
     if errors:
         sys.exit("\n".join(errors))
     out.mkdir(parents=True, exist_ok=True)
-    regions = []
-    for path in region_files():
-        raw = path.read_bytes()
-        data = json.loads(raw)
-        regions.append({"id": data["region"]["id"], "name": data["region"]["name"], "file": path.name,
-                        "sha256": hashlib.sha256(raw).hexdigest(), "revision": data["revision"]})
-        (out / path.name).write_bytes(raw)
-    index = (json.dumps({"schema": 1, "revision": revision, "regions": regions},
-                        ensure_ascii=False, indent=2) + "\n").encode()
-    if len(index) > MAX_INDEX_BYTES:
-        sys.exit(f"index.json is larger than {MAX_INDEX_BYTES} bytes")
-    (out / "index.json").write_bytes(index)
-    archive = out / f"catalog-{revision}.zip"
-    with zipfile.ZipFile(archive, "w", zipfile.ZIP_DEFLATED) as z:
-        z.writestr("index.json", index)
-        for r in regions:
-            z.write(out / r["file"], r["file"])
-    if archive.stat().st_size > MAX_ZIP_BYTES:
-        sys.exit(f"ZIP is larger than {MAX_ZIP_BYTES} bytes")
+    write_set(out, revision, sorted(regions.glob("*.json")), f"catalog-{revision}.zip", loose=True)
+    areas = defaultdict(list)
+    for path in region_files(regions):
+        area = DEFAULT_AREAS.get(path.stem) if path.parent == regions else path.parent.name
+        if area:
+            city = json.loads(path.read_bytes())["region"]["name"]
+            areas[area].append((city, path))
+    guide = ["# Offline catalog sets", "", "| Area | Cities (first to last) | ZIP |", "|---|---|---|"]
+    for area, cities in sorted(areas.items()):
+        cities.sort(key=lambda item: (item[0].casefold().replace("ё", "е"), item[1]))
+        for start in range(0, len(cities), MAX_REGIONS):
+            part = cities[start:start + MAX_REGIONS]
+            suffix = f"-{start // MAX_REGIONS + 1}" if len(cities) > MAX_REGIONS else ""
+            archive = f"catalog-{slug(area)}{suffix}-{revision}.zip"
+            write_set(out, revision, [path for _, path in part], archive)
+            guide.append(f"| {area} | {part[0][0]} – {part[-1][0]} | [{archive}](./{archive}) |")
+    (out / "areas.md").write_text("\n".join(guide) + "\n", encoding="utf-8")
 
 
 def main():

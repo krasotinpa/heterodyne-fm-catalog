@@ -1,0 +1,140 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "votkinsk-18",
+    "name": "Воткинск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%92%D0%BE%D1%82%D0%BA%D0%B8%D0%BD%D1%81%D0%BA&obl=18"
+  },
+  "stations": [
+    {
+      "id": "votkinsk-18-evropa-16985",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 88500
+    },
+    {
+      "id": "votkinsk-18-radio-vanya-13920",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 93100
+    },
+    {
+      "id": "votkinsk-18-novoe-radio-13629",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 93700
+    },
+    {
+      "id": "votkinsk-18-khit-fm-13142",
+      "name": "Хит FM",
+      "band": "FM",
+      "frequencyKhz": 94100
+    },
+    {
+      "id": "votkinsk-18-dfm-13153",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 94700
+    },
+    {
+      "id": "votkinsk-18-nashe-radio-13708",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 95200
+    },
+    {
+      "id": "votkinsk-18-nrj-11174",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 95600
+    },
+    {
+      "id": "votkinsk-18-yumor-fm-11175",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 96000
+    },
+    {
+      "id": "votkinsk-18-radio-rekord-9142",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 96400
+    },
+    {
+      "id": "votkinsk-18-comedy-radio-13745",
+      "name": "Comedy Radio",
+      "band": "FM",
+      "frequencyKhz": 96800
+    },
+    {
+      "id": "votkinsk-18-love-radio-12198",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 97200
+    },
+    {
+      "id": "votkinsk-18-like-fm-13709",
+      "name": "Like FM",
+      "band": "FM",
+      "frequencyKhz": 97600
+    },
+    {
+      "id": "votkinsk-18-radio-monte-karlo-6737",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 98300
+    },
+    {
+      "id": "votkinsk-18-russkoe-radio-2965",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 98700
+    },
+    {
+      "id": "votkinsk-18-moya-udmurtiya-2966",
+      "name": "Моя Удмуртия",
+      "band": "FM",
+      "frequencyKhz": 99100
+    },
+    {
+      "id": "votkinsk-18-retro-fm-11048",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 99500
+    },
+    {
+      "id": "votkinsk-18-dorozhnoe-radio-11047",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 99900
+    },
+    {
+      "id": "votkinsk-18-militseyskaya-volna-2967",
+      "name": "Милицейская волна",
+      "band": "FM",
+      "frequencyKhz": 105100
+    },
+    {
+      "id": "votkinsk-18-radio-dacha-2968",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 106400
+    },
+    {
+      "id": "votkinsk-18-avtoradio-2969",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 107300
+    },
+    {
+      "id": "votkinsk-18-radio-rossii-15000",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 107900
+    }
+  ]
+}

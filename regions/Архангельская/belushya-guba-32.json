@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "belushya-guba-32",
+    "name": "Белушья Губа"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D0%B5%D0%BB%D1%83%D1%88%D1%8C%D1%8F+%D0%93%D1%83%D0%B1%D0%B0&obl=32"
+  },
+  "stations": [
+    {
+      "id": "belushya-guba-32-radio-rossii-15238",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103500
+    }
+  ]
+}

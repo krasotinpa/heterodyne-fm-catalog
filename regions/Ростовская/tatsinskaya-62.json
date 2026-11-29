@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "tatsinskaya-62",
+    "name": "Тацинская"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A2%D0%B0%D1%86%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F&obl=62"
+  },
+  "stations": [
+    {
+      "id": "tatsinskaya-62-dfm-16573",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 99700
+    },
+    {
+      "id": "tatsinskaya-62-fm-na-donu-3874",
+      "name": "ФМ-на Дону",
+      "band": "FM",
+      "frequencyKhz": 103000
+    },
+    {
+      "id": "tatsinskaya-62-russkoe-radio-14080",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 103600
+    }
+  ]
+}

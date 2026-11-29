@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kyzyl-17",
+    "name": "Кызыл"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D1%8B%D0%B7%D1%8B%D0%BB&obl=17"
+  },
+  "stations": [
+    {
+      "id": "kyzyl-17-avtoradio-7164",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 101900
+    },
+    {
+      "id": "kyzyl-17-golos-azii-7165",
+      "name": "Голос Азии",
+      "band": "FM",
+      "frequencyKhz": 102500
+    },
+    {
+      "id": "kyzyl-17-mayak-7167",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 103400
+    },
+    {
+      "id": "kyzyl-17-russkoe-radio-7168",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 103800
+    },
+    {
+      "id": "kyzyl-17-radio-zvezda-14093",
+      "name": "Радио Звезда",
+      "band": "FM",
+      "frequencyKhz": 104400
+    },
+    {
+      "id": "kyzyl-17-radio-vera-14095",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 104800
+    },
+    {
+      "id": "kyzyl-17-radio-rossii-12896",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 105500
+    },
+    {
+      "id": "kyzyl-17-retro-fm-7169",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 105900
+    },
+    {
+      "id": "kyzyl-17-evropa-7170",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 106400
+    },
+    {
+      "id": "kyzyl-17-vesti-fm-7171",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 107500
+    }
+  ]
+}

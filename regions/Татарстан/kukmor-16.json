@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kukmor-16",
+    "name": "Кукмор"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D1%83%D0%BA%D0%BC%D0%BE%D1%80&obl=16"
+  },
+  "stations": [
+    {
+      "id": "kukmor-16-radio-bolgar-3178",
+      "name": "Радио Болгар",
+      "band": "FM",
+      "frequencyKhz": 107900
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "dimitrovgrad-74",
+    "name": "Димитровград"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%94%D0%B8%D0%BC%D0%B8%D1%82%D1%80%D0%BE%D0%B2%D0%B3%D1%80%D0%B0%D0%B4&obl=74"
+  },
+  "stations": [
+    {
+      "id": "dimitrovgrad-74-khit-fm-2904",
+      "name": "Хит FM",
+      "band": "FM",
+      "frequencyKhz": 88600
+    },
+    {
+      "id": "dimitrovgrad-74-radio-shanson-2905",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 89000
+    },
+    {
+      "id": "dimitrovgrad-74-avtoradio-2906",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 89400
+    },
+    {
+      "id": "dimitrovgrad-74-dorozhnoe-radio-2907",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 89800
+    },
+    {
+      "id": "dimitrovgrad-74-love-radio-2908",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 90200
+    },
+    {
+      "id": "dimitrovgrad-74-radio-rekord-14291",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 91100
+    },
+    {
+      "id": "dimitrovgrad-74-yumor-fm-2910",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 91600
+    },
+    {
+      "id": "dimitrovgrad-74-mayak-15107",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 95800
+    },
+    {
+      "id": "dimitrovgrad-74-radio-vera-16939",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 97100
+    },
+    {
+      "id": "dimitrovgrad-74-novoe-radio-15795",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 98300
+    },
+    {
+      "id": "dimitrovgrad-74-vesti-fm-16046",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 98700
+    },
+    {
+      "id": "dimitrovgrad-74-radio-dzhaz-6045",
+      "name": "Радио Джаз",
+      "band": "FM",
+      "frequencyKhz": 99200
+    },
+    {
+      "id": "dimitrovgrad-74-radio-mir-6046",
+      "name": "Радио Мир",
+      "band": "FM",
+      "frequencyKhz": 99600
+    },
+    {
+      "id": "dimitrovgrad-74-radio-voyazh-14292",
+      "name": "Радио Вояж",
+      "band": "FM",
+      "frequencyKhz": 100000
+    },
+    {
+      "id": "dimitrovgrad-74-russkoe-radio-2911",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 100400
+    },
+    {
+      "id": "dimitrovgrad-74-dfm-2912",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 100800
+    },
+    {
+      "id": "dimitrovgrad-74-evropa-2913",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 101600
+    },
+    {
+      "id": "dimitrovgrad-74-radio-dacha-2916",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 103900
+    },
+    {
+      "id": "dimitrovgrad-74-2kh2-radio-2917",
+      "name": "2х2 Радио",
+      "band": "FM",
+      "frequencyKhz": 104500
+    },
+    {
+      "id": "dimitrovgrad-74-radio-rossii-2918",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 107200
+    },
+    {
+      "id": "dimitrovgrad-74-retro-fm-2919",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 107600
+    }
+  ]
+}

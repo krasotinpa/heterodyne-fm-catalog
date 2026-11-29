@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kochevo-27",
+    "name": "Кочево"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D0%BE%D1%87%D0%B5%D0%B2%D0%BE&obl=27"
+  },
+  "stations": [
+    {
+      "id": "kochevo-27-radio-rossii-14995",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 101100
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kuminskiy-81",
+    "name": "Куминский"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D1%83%D0%BC%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9&obl=81"
+  },
+  "stations": [
+    {
+      "id": "kuminskiy-81-radio-yugra-9223",
+      "name": "Радио Югра",
+      "band": "FM",
+      "frequencyKhz": 100100
+    },
+    {
+      "id": "kuminskiy-81-radio-rossii-9077",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102100
+    }
+  ]
+}

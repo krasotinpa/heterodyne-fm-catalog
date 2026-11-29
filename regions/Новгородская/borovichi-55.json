@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "borovichi-55",
+    "name": "Боровичи"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D0%BE%D1%80%D0%BE%D0%B2%D0%B8%D1%87%D0%B8&obl=55"
+  },
+  "stations": [
+    {
+      "id": "borovichi-55-marusya-fm-17113",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 98400
+    },
+    {
+      "id": "borovichi-55-evropa-10185",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 101900
+    },
+    {
+      "id": "borovichi-55-radio-53-222",
+      "name": "Радио 53",
+      "band": "FM",
+      "frequencyKhz": 102500
+    },
+    {
+      "id": "borovichi-55-radio-vanya-223",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 102900
+    },
+    {
+      "id": "borovichi-55-dorozhnoe-radio-224",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 103800
+    },
+    {
+      "id": "borovichi-55-radio-rekord-225",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 104700
+    },
+    {
+      "id": "borovichi-55-avtoradio-226",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 105400
+    },
+    {
+      "id": "borovichi-55-radio-rossii-10179",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 107200
+    }
+  ]
+}

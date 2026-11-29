@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "snezhinsk-75",
+    "name": "Снежинск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D0%BD%D0%B5%D0%B6%D0%B8%D0%BD%D1%81%D0%BA&obl=75"
+  },
+  "stations": [
+    {
+      "id": "snezhinsk-75-evropa-16371",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 95700
+    },
+    {
+      "id": "snezhinsk-75-avtoradio-16372",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 99800
+    },
+    {
+      "id": "snezhinsk-75-radio-kontinental-5931",
+      "name": "Радио Континенталь",
+      "band": "FM",
+      "frequencyKhz": 100600
+    },
+    {
+      "id": "snezhinsk-75-yumor-fm-5932",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 106500
+    },
+    {
+      "id": "snezhinsk-75-nashe-radio-5933",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 107200
+    }
+  ]
+}

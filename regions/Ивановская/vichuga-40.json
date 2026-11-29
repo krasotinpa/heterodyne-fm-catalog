@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "vichuga-40",
+    "name": "Вичуга"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%92%D0%B8%D1%87%D1%83%D0%B3%D0%B0&obl=40"
+  },
+  "stations": [
+    {
+      "id": "vichuga-40-novoe-radio-17068",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 97700
+    },
+    {
+      "id": "vichuga-40-nashe-radio-12502",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 104600
+    }
+  ]
+}

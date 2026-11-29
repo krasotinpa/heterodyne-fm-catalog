@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "bazarnye-mataki-16",
+    "name": "Базарные Матаки"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D0%B0%D0%B7%D0%B0%D1%80%D0%BD%D1%8B%D0%B5+%D0%9C%D0%B0%D1%82%D0%B0%D0%BA%D0%B8&obl=16"
+  },
+  "stations": [
+    {
+      "id": "bazarnye-mataki-16-radio-bolgar-3171",
+      "name": "Радио Болгар",
+      "band": "FM",
+      "frequencyKhz": 107100
+    },
+    {
+      "id": "bazarnye-mataki-16-radio-rossii-3170",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 107800
+    }
+  ]
+}

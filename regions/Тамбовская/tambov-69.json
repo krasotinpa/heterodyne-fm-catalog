@@ -1,0 +1,158 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "tambov-69",
+    "name": "Тамбов"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A2%D0%B0%D0%BC%D0%B1%D0%BE%D0%B2&obl=69"
+  },
+  "stations": [
+    {
+      "id": "tambov-69-mayak-11215",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 89800
+    },
+    {
+      "id": "tambov-69-marusya-fm-7636",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 90200
+    },
+    {
+      "id": "tambov-69-radio-dacha-12375",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 90900
+    },
+    {
+      "id": "tambov-69-nashe-radio-1884",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 91300
+    },
+    {
+      "id": "tambov-69-vesti-fm-15280",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 91800
+    },
+    {
+      "id": "tambov-69-yumor-fm-11258",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 95900
+    },
+    {
+      "id": "tambov-69-radio-kp-15288",
+      "name": "Радио КП",
+      "band": "FM",
+      "frequencyKhz": 96400
+    },
+    {
+      "id": "tambov-69-pi-fm-15289",
+      "name": "Пи FM",
+      "band": "FM",
+      "frequencyKhz": 99100
+    },
+    {
+      "id": "tambov-69-global-fm-14356",
+      "name": "Global FM",
+      "band": "FM",
+      "frequencyKhz": 99500
+    },
+    {
+      "id": "tambov-69-radio-vera-16266",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 99900
+    },
+    {
+      "id": "tambov-69-radio-7-13353",
+      "name": "Радио 7",
+      "band": "FM",
+      "frequencyKhz": 100300
+    },
+    {
+      "id": "tambov-69-radio-rossii-12756",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 100900
+    },
+    {
+      "id": "tambov-69-radio-iskatel-1885",
+      "name": "Радио Искатель",
+      "band": "FM",
+      "frequencyKhz": 101400
+    },
+    {
+      "id": "tambov-69-nrj-12374",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 101800
+    },
+    {
+      "id": "tambov-69-love-radio-1886",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 102400
+    },
+    {
+      "id": "tambov-69-avtoradio-1887",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 102900
+    },
+    {
+      "id": "tambov-69-evropa-1888",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 103400
+    },
+    {
+      "id": "tambov-69-novoe-radio-1889",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 103900
+    },
+    {
+      "id": "tambov-69-retro-fm-1890",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 104400
+    },
+    {
+      "id": "tambov-69-detskoe-radio-1891",
+      "name": "Детское радио",
+      "band": "FM",
+      "frequencyKhz": 104900
+    },
+    {
+      "id": "tambov-69-russkoe-radio-1892",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 105900
+    },
+    {
+      "id": "tambov-69-dorozhnoe-radio-1893",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 106400
+    },
+    {
+      "id": "tambov-69-radio-shanson-1894",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 107400
+    },
+    {
+      "id": "tambov-69-radio-gordost-1895",
+      "name": "Радио Гордость",
+      "band": "FM",
+      "frequencyKhz": 107900
+    }
+  ]
+}

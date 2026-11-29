@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "krasnogorskoe-22",
+    "name": "Красногорское"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA%D0%BE%D0%B5&obl=22"
+  },
+  "stations": [
+    {
+      "id": "krasnogorskoe-22-altay-fm-17297",
+      "name": "Алтай FM",
+      "band": "FM",
+      "frequencyKhz": 101100
+    },
+    {
+      "id": "krasnogorskoe-22-militseyskaya-volna-14107",
+      "name": "Милицейская волна",
+      "band": "FM",
+      "frequencyKhz": 101500
+    },
+    {
+      "id": "krasnogorskoe-22-radio-rossii-13560",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 106800
+    }
+  ]
+}

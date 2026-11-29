@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "benoy-20",
+    "name": "Беной"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%91%D0%B5%D0%BD%D0%BE%D0%B9&obl=20"
+  },
+  "stations": [
+    {
+      "id": "benoy-20-mayak-4492",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 96300
+    },
+    {
+      "id": "benoy-20-radio-rossii-4501",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 100600
+    },
+    {
+      "id": "benoy-20-mayak-4502",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 101000
+    },
+    {
+      "id": "benoy-20-radio-rossii-9490",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 106900
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "aleksandrovskoe-29",
+    "name": "Александровское"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B5&obl=29"
+  },
+  "stations": [
+    {
+      "id": "aleksandrovskoe-29-radio-vera-9494",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 101900
+    },
+    {
+      "id": "aleksandrovskoe-29-radio-rodnykh-dorog-11301",
+      "name": "Радио Родных дорог",
+      "band": "FM",
+      "frequencyKhz": 102300
+    },
+    {
+      "id": "aleksandrovskoe-29-novoe-radio-14577",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 102700
+    },
+    {
+      "id": "aleksandrovskoe-29-marusya-fm-9912",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 104400
+    },
+    {
+      "id": "aleksandrovskoe-29-evropa-16104",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 104900
+    },
+    {
+      "id": "aleksandrovskoe-29-svoyo-fm-13696",
+      "name": "Своё FM",
+      "band": "FM",
+      "frequencyKhz": 107300
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "serov-67",
+    "name": "Серов"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D0%B5%D1%80%D0%BE%D0%B2&obl=67"
+  },
+  "stations": [
+    {
+      "id": "serov-67-nashe-radio-12194",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 87500
+    },
+    {
+      "id": "serov-67-radio-rossii-5657",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 87900
+    },
+    {
+      "id": "serov-67-yumor-fm-5658",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 88300
+    },
+    {
+      "id": "serov-67-spetsialnoe-radio-5659",
+      "name": "Специальное радио",
+      "band": "FM",
+      "frequencyKhz": 88700
+    },
+    {
+      "id": "serov-67-volna-fm-11117",
+      "name": "Волна FM",
+      "band": "FM",
+      "frequencyKhz": 89100
+    },
+    {
+      "id": "serov-67-radio-kp-10640",
+      "name": "Радио КП",
+      "band": "FM",
+      "frequencyKhz": 89500
+    },
+    {
+      "id": "serov-67-radio-rekord-12142",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 89900
+    },
+    {
+      "id": "serov-67-radio-dacha-12931",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 90300
+    },
+    {
+      "id": "serov-67-dorozhnoe-radio-14044",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 91100
+    },
+    {
+      "id": "serov-67-radio-shanson-12891",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 91500
+    },
+    {
+      "id": "serov-67-blagodat-fm-16862",
+      "name": "Благодать FM",
+      "band": "FM",
+      "frequencyKhz": 92500
+    },
+    {
+      "id": "serov-67-kanal-voskresenie-15693",
+      "name": "Канал Воскресение",
+      "band": "FM",
+      "frequencyKhz": 99300
+    },
+    {
+      "id": "serov-67-marusya-fm-10070",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 102100
+    },
+    {
+      "id": "serov-67-radio-monte-karlo-5660",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 102500
+    },
+    {
+      "id": "serov-67-love-radio-10071",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 103700
+    },
+    {
+      "id": "serov-67-khit-fm-5662",
+      "name": "Хит FM",
+      "band": "FM",
+      "frequencyKhz": 105200
+    },
+    {
+      "id": "serov-67-like-fm-5663",
+      "name": "Like FM",
+      "band": "FM",
+      "frequencyKhz": 105700
+    },
+    {
+      "id": "serov-67-avtoradio-5664",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 106300
+    },
+    {
+      "id": "serov-67-russkoe-radio-5665",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 106800
+    },
+    {
+      "id": "serov-67-radio-vanya-6705",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 107300
+    }
+  ]
+}

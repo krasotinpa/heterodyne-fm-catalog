@@ -1,0 +1,206 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "tomsk-71",
+    "name": "Томск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A2%D0%BE%D0%BC%D1%81%D0%BA&obl=71"
+  },
+  "stations": [
+    {
+      "id": "tomsk-71-radio-7-13111",
+      "name": "Радио 7",
+      "band": "FM",
+      "frequencyKhz": 87700
+    },
+    {
+      "id": "tomsk-71-radio-zvezda-7622",
+      "name": "Радио Звезда",
+      "band": "FM",
+      "frequencyKhz": 88500
+    },
+    {
+      "id": "tomsk-71-relaks-fm-16525",
+      "name": "Релакс FM",
+      "band": "FM",
+      "frequencyKhz": 88900
+    },
+    {
+      "id": "tomsk-71-radio-monte-karlo-11446",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 89500
+    },
+    {
+      "id": "tomsk-71-comedy-radio-13112",
+      "name": "Comedy Radio",
+      "band": "FM",
+      "frequencyKhz": 90300
+    },
+    {
+      "id": "tomsk-71-nashe-radio-11181",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 90700
+    },
+    {
+      "id": "tomsk-71-vesti-fm-12820",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 91100
+    },
+    {
+      "id": "tomsk-71-radio-mir-9553",
+      "name": "Радио Мир",
+      "band": "FM",
+      "frequencyKhz": 91500
+    },
+    {
+      "id": "tomsk-71-radio-vera-14508",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 92600
+    },
+    {
+      "id": "tomsk-71-love-radio-13508",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 95700
+    },
+    {
+      "id": "tomsk-71-radio-shanson-15656",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 96100
+    },
+    {
+      "id": "tomsk-71-radio-vanya-15657",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 96500
+    },
+    {
+      "id": "tomsk-71-radio-gordost-13658",
+      "name": "Радио Гордость",
+      "band": "FM",
+      "frequencyKhz": 98000
+    },
+    {
+      "id": "tomsk-71-dorozhnoe-radio-13509",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 98400
+    },
+    {
+      "id": "tomsk-71-radio-maksimum-13815",
+      "name": "Радио Максимум",
+      "band": "FM",
+      "frequencyKhz": 98800
+    },
+    {
+      "id": "tomsk-71-novoe-radio-14507",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 99200
+    },
+    {
+      "id": "tomsk-71-radio-dzhaz-13816",
+      "name": "Радио Джаз",
+      "band": "FM",
+      "frequencyKhz": 99600
+    },
+    {
+      "id": "tomsk-71-tomskiy-blagovest-6587",
+      "name": "Томский Благовест",
+      "band": "FM",
+      "frequencyKhz": 100900
+    },
+    {
+      "id": "tomsk-71-pi-fm-6588",
+      "name": "Пи FM",
+      "band": "FM",
+      "frequencyKhz": 101300
+    },
+    {
+      "id": "tomsk-71-khit-fm-6589",
+      "name": "Хит FM",
+      "band": "FM",
+      "frequencyKhz": 101700
+    },
+    {
+      "id": "tomsk-71-russkoe-radio-6590",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 102100
+    },
+    {
+      "id": "tomsk-71-retro-fm-6591",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 102500
+    },
+    {
+      "id": "tomsk-71-radio-rossii-6592",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102900
+    },
+    {
+      "id": "tomsk-71-detskoe-radio-6593",
+      "name": "Детское радио",
+      "band": "FM",
+      "frequencyKhz": 103400
+    },
+    {
+      "id": "tomsk-71-dfm-6594",
+      "name": "DFM",
+      "band": "FM",
+      "frequencyKhz": 103800
+    },
+    {
+      "id": "tomsk-71-yumor-fm-6595",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 104200
+    },
+    {
+      "id": "tomsk-71-radio-sibir-6596",
+      "name": "Радио Сибирь",
+      "band": "FM",
+      "frequencyKhz": 104600
+    },
+    {
+      "id": "tomsk-71-avtoradio-6598",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 105400
+    },
+    {
+      "id": "tomsk-71-nrj-6599",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 106100
+    },
+    {
+      "id": "tomsk-71-mayak-6600",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 106600
+    },
+    {
+      "id": "tomsk-71-radio-dacha-6601",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 107100
+    },
+    {
+      "id": "tomsk-71-evropa-11620",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 107600
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "arsk-16",
+    "name": "Арск"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%90%D1%80%D1%81%D0%BA&obl=16"
+  },
+  "stations": [
+    {
+      "id": "arsk-16-radio-kunel-3046",
+      "name": "Радио Кунел",
+      "band": "FM",
+      "frequencyKhz": 103600
+    }
+  ]
+}

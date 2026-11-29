@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "kustur-even-14",
+    "name": "Кустур (Эвен)"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9A%D1%83%D1%81%D1%82%D1%83%D1%80+%28%D0%AD%D0%B2%D0%B5%D0%BD%29&obl=14"
+  },
+  "stations": [
+    {
+      "id": "kustur-even-14-radio-sakha-10939",
+      "name": "Радио Саха",
+      "band": "FM",
+      "frequencyKhz": 102000
+    }
+  ]
+}

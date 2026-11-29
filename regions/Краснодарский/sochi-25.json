@@ -1,0 +1,158 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "sochi-25",
+    "name": "Сочи"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A1%D0%BE%D1%87%D0%B8&obl=25"
+  },
+  "stations": [
+    {
+      "id": "sochi-25-vesti-fm-15866",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 87500
+    },
+    {
+      "id": "sochi-25-radio-rossii-15988",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 88300
+    },
+    {
+      "id": "sochi-25-mayak-15877",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 89200
+    },
+    {
+      "id": "sochi-25-radio-kp-16827",
+      "name": "Радио КП",
+      "band": "FM",
+      "frequencyKhz": 91200
+    },
+    {
+      "id": "sochi-25-radio-sputnik-16713",
+      "name": "Радио Спутник",
+      "band": "FM",
+      "frequencyKhz": 97200
+    },
+    {
+      "id": "sochi-25-radio-monte-karlo-16554",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 97600
+    },
+    {
+      "id": "sochi-25-detskoe-radio-16512",
+      "name": "Детское радио",
+      "band": "FM",
+      "frequencyKhz": 98100
+    },
+    {
+      "id": "sochi-25-dorozhnoe-radio-16555",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 98900
+    },
+    {
+      "id": "sochi-25-radio-orfey-16392",
+      "name": "Радио Орфей",
+      "band": "FM",
+      "frequencyKhz": 99300
+    },
+    {
+      "id": "sochi-25-avtoradio-16391",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 99800
+    },
+    {
+      "id": "sochi-25-kazak-fm-4249",
+      "name": "Казак FM",
+      "band": "FM",
+      "frequencyKhz": 100600
+    },
+    {
+      "id": "sochi-25-relaks-fm-4250",
+      "name": "Релакс FM",
+      "band": "FM",
+      "frequencyKhz": 101100
+    },
+    {
+      "id": "sochi-25-serebryanyy-dozhd-4252",
+      "name": "Серебряный дождь",
+      "band": "FM",
+      "frequencyKhz": 101900
+    },
+    {
+      "id": "sochi-25-radio-shanson-4253",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 102500
+    },
+    {
+      "id": "sochi-25-russkoe-radio-4254",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 103100
+    },
+    {
+      "id": "sochi-25-radio-dacha-4255",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 103700
+    },
+    {
+      "id": "sochi-25-evropa-4256",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 104400
+    },
+    {
+      "id": "sochi-25-novoe-radio-4257",
+      "name": "Новое радио",
+      "band": "FM",
+      "frequencyKhz": 104800
+    },
+    {
+      "id": "sochi-25-nashe-radio-4258",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 105200
+    },
+    {
+      "id": "sochi-25-pervoe-radio-4259",
+      "name": "Первое радио",
+      "band": "FM",
+      "frequencyKhz": 105700
+    },
+    {
+      "id": "sochi-25-nrj-4260",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 106100
+    },
+    {
+      "id": "sochi-25-radio-shokolad-4261",
+      "name": "Радио Шоколад",
+      "band": "FM",
+      "frequencyKhz": 106900
+    },
+    {
+      "id": "sochi-25-maks-fm-4262",
+      "name": "Макс FM",
+      "band": "FM",
+      "frequencyKhz": 107400
+    },
+    {
+      "id": "sochi-25-retro-fm-4263",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 107900
+    }
+  ]
+}

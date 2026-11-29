@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "mukhorshibir-4",
+    "name": "Мухоршибирь"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9C%D1%83%D1%85%D0%BE%D1%80%D1%88%D0%B8%D0%B1%D0%B8%D1%80%D1%8C&obl=4"
+  },
+  "stations": [
+    {
+      "id": "mukhorshibir-4-radio-rossii-7745",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102500
+    },
+    {
+      "id": "mukhorshibir-4-radio-rossii-15670",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 103000
+    }
+  ]
+}

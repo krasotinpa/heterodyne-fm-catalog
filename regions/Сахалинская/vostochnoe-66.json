@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "vostochnoe-66",
+    "name": "Восточное"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%92%D0%BE%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%BE%D0%B5&obl=66"
+  },
+  "stations": [
+    {
+      "id": "vostochnoe-66-radio-rossii-14332",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 100600
+    },
+    {
+      "id": "vostochnoe-66-radio-astv-15921",
+      "name": "Радио АСТВ",
+      "band": "FM",
+      "frequencyKhz": 103000
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "priobe-81",
+    "name": "Приобье"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9F%D1%80%D0%B8%D0%BE%D0%B1%D1%8C%D0%B5&obl=81"
+  },
+  "stations": [
+    {
+      "id": "priobe-81-nord-fm-9102",
+      "name": "Норд FM",
+      "band": "FM",
+      "frequencyKhz": 102300
+    },
+    {
+      "id": "priobe-81-radio-yugra-9565",
+      "name": "Радио Югра",
+      "band": "FM",
+      "frequencyKhz": 103200
+    }
+  ]
+}

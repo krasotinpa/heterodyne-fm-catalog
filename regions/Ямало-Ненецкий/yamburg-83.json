@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "yamburg-83",
+    "name": "Ямбург"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%AF%D0%BC%D0%B1%D1%83%D1%80%D0%B3&obl=83"
+  },
+  "stations": [
+    {
+      "id": "yamburg-83-radio-sigma-9350",
+      "name": "Радио Сигма",
+      "band": "FM",
+      "frequencyKhz": 101400
+    },
+    {
+      "id": "yamburg-83-nord-fm-9361",
+      "name": "Норд FM",
+      "band": "FM",
+      "frequencyKhz": 103600
+    },
+    {
+      "id": "yamburg-83-radio-monte-karlo-9362",
+      "name": "Радио Монте-Карло",
+      "band": "FM",
+      "frequencyKhz": 105100
+    }
+  ]
+}

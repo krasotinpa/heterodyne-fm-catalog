@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "ingair-73",
+    "name": "Ингаир"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%98%D0%BD%D0%B3%D0%B0%D0%B8%D1%80&obl=73"
+  },
+  "stations": [
+    {
+      "id": "ingair-73-avtoradio-6263",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 102700
+    },
+    {
+      "id": "ingair-73-radio-vera-6296",
+      "name": "Радио Вера",
+      "band": "FM",
+      "frequencyKhz": 103200
+    },
+    {
+      "id": "ingair-73-semyorka-16818",
+      "name": "Семёрка",
+      "band": "FM",
+      "frequencyKhz": 104600
+    }
+  ]
+}

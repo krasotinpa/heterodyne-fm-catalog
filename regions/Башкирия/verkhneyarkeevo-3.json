@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "verkhneyarkeevo-3",
+    "name": "Верхнеяркеево"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%92%D0%B5%D1%80%D1%85%D0%BD%D0%B5%D1%8F%D1%80%D0%BA%D0%B5%D0%B5%D0%B2%D0%BE&obl=3"
+  },
+  "stations": [
+    {
+      "id": "verkhneyarkeevo-3-radio-ilish-15440",
+      "name": "Радио Илиш",
+      "band": "FM",
+      "frequencyKhz": 88100
+    },
+    {
+      "id": "verkhneyarkeevo-3-radio-yuldash-12370",
+      "name": "Радио Юлдаш",
+      "band": "FM",
+      "frequencyKhz": 90700
+    },
+    {
+      "id": "verkhneyarkeevo-3-radio-rossii-14163",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 102600
+    }
+  ]
+}

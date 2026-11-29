@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "valuyki-34",
+    "name": "Валуйки"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%92%D0%B0%D0%BB%D1%83%D0%B9%D0%BA%D0%B8&obl=34"
+  },
+  "stations": [
+    {
+      "id": "valuyki-34-z-fm-16357",
+      "name": "Z-FM",
+      "band": "FM",
+      "frequencyKhz": 90000
+    },
+    {
+      "id": "valuyki-34-radio-shanson-13078",
+      "name": "Радио Шансон",
+      "band": "FM",
+      "frequencyKhz": 99900
+    },
+    {
+      "id": "valuyki-34-marusya-fm-13750",
+      "name": "Маруся FM",
+      "band": "FM",
+      "frequencyKhz": 100300
+    },
+    {
+      "id": "valuyki-34-yumor-fm-12012",
+      "name": "Юмор FM",
+      "band": "FM",
+      "frequencyKhz": 101100
+    },
+    {
+      "id": "valuyki-34-mir-belogorya-2221",
+      "name": "Мир Белогорья",
+      "band": "FM",
+      "frequencyKhz": 102800
+    },
+    {
+      "id": "valuyki-34-radio-vanya-2220",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 104400
+    },
+    {
+      "id": "valuyki-34-russkoe-radio-2223",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 104800
+    },
+    {
+      "id": "valuyki-34-avtoradio-2224",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 106900
+    },
+    {
+      "id": "valuyki-34-radio-rossii-2225",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 107500
+    }
+  ]
+}

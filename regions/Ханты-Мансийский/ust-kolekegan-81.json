@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "ust-kolekegan-81",
+    "name": "Усть-Колекъеган"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%A3%D1%81%D1%82%D1%8C-%D0%9A%D0%BE%D0%BB%D0%B5%D0%BA%D1%8A%D0%B5%D0%B3%D0%B0%D0%BD&obl=81"
+  },
+  "stations": [
+    {
+      "id": "ust-kolekegan-81-radio-yugra-9265",
+      "name": "Радио Югра",
+      "band": "FM",
+      "frequencyKhz": 100600
+    }
+  ]
+}

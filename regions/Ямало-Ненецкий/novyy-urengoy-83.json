@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "revision": "2026-11-29",
+  "region": {
+    "id": "novyy-urengoy-83",
+    "name": "Новый Уренгой"
+  },
+  "source": {
+    "text": "vcfm.ru",
+    "url": "https://vcfm.ru/radio/gorod.php?gorod=%D0%9D%D0%BE%D0%B2%D1%8B%D0%B9+%D0%A3%D1%80%D0%B5%D0%BD%D0%B3%D0%BE%D0%B9&obl=83"
+  },
+  "stations": [
+    {
+      "id": "novyy-urengoy-83-retro-fm-9311",
+      "name": "Ретро FM",
+      "band": "FM",
+      "frequencyKhz": 87800
+    },
+    {
+      "id": "novyy-urengoy-83-radio-vanya-9312",
+      "name": "Радио Ваня",
+      "band": "FM",
+      "frequencyKhz": 88300
+    },
+    {
+      "id": "novyy-urengoy-83-evropa-10272",
+      "name": "Европа+",
+      "band": "FM",
+      "frequencyKhz": 88700
+    },
+    {
+      "id": "novyy-urengoy-83-avtoradio-9313",
+      "name": "Авторадио",
+      "band": "FM",
+      "frequencyKhz": 89100
+    },
+    {
+      "id": "novyy-urengoy-83-radio-rekord-9314",
+      "name": "Радио Рекорд",
+      "band": "FM",
+      "frequencyKhz": 89500
+    },
+    {
+      "id": "novyy-urengoy-83-nashe-radio-9315",
+      "name": "Наше радио",
+      "band": "FM",
+      "frequencyKhz": 89900
+    },
+    {
+      "id": "novyy-urengoy-83-mayak-15881",
+      "name": "Маяк",
+      "band": "FM",
+      "frequencyKhz": 90700
+    },
+    {
+      "id": "novyy-urengoy-83-radio-rossii-16714",
+      "name": "Радио России",
+      "band": "FM",
+      "frequencyKhz": 100000
+    },
+    {
+      "id": "novyy-urengoy-83-khit-fm-9317",
+      "name": "Хит FM",
+      "band": "FM",
+      "frequencyKhz": 101800
+    },
+    {
+      "id": "novyy-urengoy-83-radio-sigma-9318",
+      "name": "Радио Сигма",
+      "band": "FM",
+      "frequencyKhz": 102300
+    },
+    {
+      "id": "novyy-urengoy-83-dorozhnoe-radio-9319",
+      "name": "Дорожное радио",
+      "band": "FM",
+      "frequencyKhz": 102800
+    },
+    {
+      "id": "novyy-urengoy-83-russkoe-radio-9320",
+      "name": "Русское радио",
+      "band": "FM",
+      "frequencyKhz": 103300
+    },
+    {
+      "id": "novyy-urengoy-83-radio-dacha-9322",
+      "name": "Радио Дача",
+      "band": "FM",
+      "frequencyKhz": 104400
+    },
+    {
+      "id": "novyy-urengoy-83-comedy-radio-9323",
+      "name": "Comedy Radio",
+      "band": "FM",
+      "frequencyKhz": 104800
+    },
+    {
+      "id": "novyy-urengoy-83-radio-iskatel-9324",
+      "name": "Радио Искатель",
+      "band": "FM",
+      "frequencyKhz": 105200
+    },
+    {
+      "id": "novyy-urengoy-83-nrj-9326",
+      "name": "NRJ",
+      "band": "FM",
+      "frequencyKhz": 106100
+    },
+    {
+      "id": "novyy-urengoy-83-nord-fm-9327",
+      "name": "Норд FM",
+      "band": "FM",
+      "frequencyKhz": 106500
+    },
+    {
+      "id": "novyy-urengoy-83-love-radio-9328",
+      "name": "Love Радио",
+      "band": "FM",
+      "frequencyKhz": 106900
+    },
+    {
+      "id": "novyy-urengoy-83-vesti-fm-15279",
+      "name": "Вести FM",
+      "band": "FM",
+      "frequencyKhz": 107500
+    }
+  ]
+}
