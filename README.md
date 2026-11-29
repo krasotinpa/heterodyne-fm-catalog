@@ -29,9 +29,9 @@ tests/                     unit tests and fixtures; the app copies the fixtures
 
 The default online set contains Moscow and Yaroslavl. Its release assets are `index.json`, one `<id>.json` per city and `catalog-<revision>.zip`. The app downloads the [latest index](https://github.com/krasotinpa/heterodyne-fm-catalog/releases/latest/download/index.json).
 
-For other cities, choose an area ZIP from the [releases](https://github.com/krasotinpa/heterodyne-fm-catalog/releases). The release guide `areas.md` lists the area and the first and last city in each archive. Areas with over 100 cities have numbered ZIPs in city-name order. Each ZIP has its own `index.json` and a schema-1 file for each city, with the original city and station names.
+In Heterodyne FM, open **Стоянка → Настройки → Обновить Справочник** to download the online set. The app reads the release index, fetches the city JSON files it lists and installs the set if its revision is newer.
 
-Import the ZIP that contains your city into Heterodyne FM. The app replaces the installed set and requires a strictly newer revision. Choose the area or part you want before installing another set from the same release.
+The release also builds offline ZIPs by area. The release guide `areas.md` lists the area and the first and last city in each archive. Areas with over 100 cities have numbered ZIPs in city-name order. Each ZIP has its own `index.json` and a schema-1 file per city. Using these archives in the app requires the ZIP import control tracked in [Heterodyne FM issue #277](https://github.com/krasotinpa/heterodyne-fm/issues/277).
 
 ## Update from Victor City
 
