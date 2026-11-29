@@ -50,30 +50,58 @@ class Update(unittest.TestCase):
             key = ("76", "Ярославская", "Ярославль")
             other = ("76", "Ярославская", "Рыбинск")
             rows = {key: [("Первая", 90100, "1"), ("Вторая", 90300, "2")], other: [("Маяк", 95000, "3")]}
-            self.assertEqual(vcfm.refresh(rows, directory, "2026-01-01"), (2, 0))
-            path = directory / "yaroslavl.json"
+            moscow = ("77", "Москва", "Москва")
+            rows[moscow] = [("Москва FM", 92000, "5")]
+            self.assertEqual(vcfm.refresh(rows, directory, "2026-01-01"), (3, 0))
+            path = directory / "yaroslavskaya/yaroslavl.json"
             initial = path.read_bytes()
             self.assertEqual(vcfm.refresh(rows, directory, "2026-01-02"), (0, 0))
             self.assertEqual(path.read_bytes(), initial)
             old = json.loads(initial)["stations"]
             # A changed source row, a duplicate transmitter and a new brand on the old frequency.
             update = {key: [("Первая", 90200, "8"), ("Первая", 90200, "9"), ("Третья", 90300, "2")]}
+            update[moscow] = rows[moscow]
             self.assertEqual(vcfm.refresh(update, directory, "2026-01-03"), (1, 1))
             data = json.loads(path.read_bytes())
             self.assertEqual(data["revision"], "2026-01-03")
             first, second = data["stations"]
             self.assertEqual(first["id"], old[0]["id"])
             self.assertNotEqual(second["id"], old[1]["id"])
-            self.assertFalse((directory / vcfm.city_file(*other)).exists())
+            self.assertFalse((directory / "yaroslavskaya/rybinsk-76.json").exists())
 
     def test_invalid_candidate_preserves_originals(self):
         with tempfile.TemporaryDirectory() as tmp:
             directory = Path(tmp) / "regions"
             directory.mkdir()
             key = ("77", "Москва", "Москва")
-            vcfm.refresh({key: [("Маяк", 90100, "1")]}, directory, "2026-01-01")
-            path = directory / "moskva.json"
+            other = ("76", "Ярославская", "Ярославль")
+            vcfm.refresh({key: [("Маяк", 90100, "1")], other: [("FM", 90100, "2")]}, directory, "2026-01-01")
+            path = directory / "moskva/moskva.json"
             original = path.read_bytes()
             with self.assertRaises(SystemExit):
-                vcfm.refresh({key: [("Маяк", 10101, "1")]}, directory, "2026-01-02")
+                vcfm.refresh({key: [("Маяк", 10101, "1")], other: [("FM", 90100, "2")]}, directory, "2026-01-02")
             self.assertEqual(original, path.read_bytes())
+
+    def test_source_rename_and_area_correction_keep_city_and_station_ids(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            regions = Path(tmp) / "regions"
+            regions.mkdir()
+            rows = {("77", "Москва", "Москва"): [("А", 90100, "11")],
+                    ("76", "Ярославская", "Ярославль"): [("Б", 90200, "22")]}
+            old_key = ("76", "Ярославская", "Первый")
+            rows[old_key] = [("В", 90300, "33")]
+            vcfm.refresh(rows, regions, "2026-01-01")
+            old_path = regions / "yaroslavskaya/pervyy-76.json"
+            before = json.loads(old_path.read_bytes())
+            rows["16", "Изменённая подпись VCFM", "Новый"] = rows.pop(old_key)
+            self.assertEqual(vcfm.refresh(rows, regions, "2026-01-02"), (1, 1))
+            new_path = regions / "tatarstan/pervyy-76.json"
+            after = json.loads(new_path.read_bytes())
+            self.assertEqual(after["region"], {"id": before["region"]["id"], "name": "Новый"})
+            self.assertEqual(before["stations"], after["stations"])
+            self.assertFalse(old_path.exists())
+            self.assertEqual(vcfm.refresh(rows, regions, "2026-01-03"), (0, 0))
+            rows["16", "Татарстан", "Ещё один"] = [("В", 90300, "33")]
+            with self.assertRaisesRegex(ValueError, "Ambiguous city"):
+                vcfm.refresh(rows, regions, "2026-01-04")
+            self.assertEqual(json.loads(new_path.read_bytes()), after)

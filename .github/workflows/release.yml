@@ -21,7 +21,8 @@ jobs:
           if [ -n "$prev" ] && [[ "$date" < "${prev:1:10}" ]]; then echo "tag date is earlier than $prev"; exit 1; fi
           echo "REVISION=$date" >> "$GITHUB_ENV"
       - run: python3 -m unittest discover -s tests
-      - run: python3 scripts/catalog.py build dist "$REVISION"
+      - run: python3 scripts/catalog.py build dist "$REVISION" --tag "$GITHUB_REF_NAME"
+      - run: python3 scripts/catalog.py verify dist/catalog-full.json
       - env:
           GH_TOKEN: ${{ github.token }}
         run: |

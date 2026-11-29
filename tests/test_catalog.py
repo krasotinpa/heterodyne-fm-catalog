@@ -43,7 +43,6 @@ class Repository(unittest.TestCase):
     def test_area_archives_cover_every_city_once(self):
         files = {p.name: p for p in catalog.region_files()}
         areas = {p.parent.name for p in files.values() if p.parent != catalog.REGIONS}
-        areas.update(catalog.DEFAULT_AREAS.values())
         seen = set()
         with tempfile.TemporaryDirectory() as tmp:
             out = Path(tmp)
@@ -61,13 +60,12 @@ class Repository(unittest.TestCase):
                         for r in index["regions"]:
                             name = r["file"]
                             path = files[name]
-                            self.assertEqual(catalog.DEFAULT_AREAS.get(path.stem, path.parent.name), area)
+                            self.assertEqual(path.parent.name, area)
                             self.assertNotIn(name, seen)
                             self.assertEqual(z.read(name), path.read_bytes())
                             self.assertEqual(r["sha256"], hashlib.sha256(z.read(name)).hexdigest())
                             seen.add(name)
-        self.assertEqual(seen, {p.name for p in files.values()
-                                if p.parent != catalog.REGIONS or p.stem in catalog.DEFAULT_AREAS})
+        self.assertEqual(seen, set(files))
 
 
 if __name__ == "__main__":
